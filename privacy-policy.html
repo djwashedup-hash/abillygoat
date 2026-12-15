@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!--
+    CANONICAL PRIVACY POLICY — the only copy. Edit this file, nothing else.
+
+    Served by GitHub Pages (.github/workflows/pages.yml publishes docs/) at
+    https://abilli.app/privacy-policy.html, which is the URL registered in
+    App Store Connect, Google Play, the Plaid questionnaire (Q9) and the
+    in-app "Read full policy" button (lib/screens/settings_screen.dart).
+
+    Do not add a second copy. web/privacy-policy.html redirects here on purpose.
+    .github/workflows/privacy-policy-single-source.yml fails any PR that adds one.
+  -->
+  <title>billy and parley — Privacy Policy</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; max-width: 720px; margin: 0 auto; padding: 24px; color: #e0e0e0; background: #0E0E0E; line-height: 1.6; }
+    h1 { font-size: 24px; margin-bottom: 4px; color: #fff; }
+    h2 { font-size: 18px; margin-top: 28px; border-bottom: 1px solid #333; padding-bottom: 4px; color: #fff; }
+    h3 { font-size: 15px; margin-top: 16px; color: #fff; }
+    a { color: #45A870; }
+    .updated { color: #888; font-size: 14px; margin-bottom: 24px; }
+    .summary { background: #1a2a1f; border-left: 4px solid #45A870; padding: 12px 16px; margin-top: 24px; border-radius: 4px; font-weight: 600; color: #e0e0e0; }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 4px; }
+    table { width: 100%; border-collapse: collapse; margin-top: 12px; }
+    th, td { text-align: left; padding: 8px 12px; border-bottom: 1px solid #333; font-size: 14px; }
+    th { color: #888; font-size: 13px; text-transform: uppercase; letter-spacing: 0.5px; }
+  </style>
+</head>
+<body>
+  <h1>billy and parley &mdash; Privacy Policy</h1>
+  <p class="updated">Parallel Systems &middot; Last updated: November 30, 2026</p>
+
+  <h2>Key Principles</h2>
+
+  <h3>1. Local-First Design</h3>
+  <p>Your receipt scans and shopping list stay <strong>on your device</strong>. Receipt scanning and photos of written shopping lists are read with on-device OCR (Google ML Kit) &mdash; no images leave your phone, and the text stays on it unless you save your purchases to your account (below). If you add to your list by voice, billy listens only while you&rsquo;re speaking, and your speech is turned into words on your phone; if your phone can&rsquo;t do that on its own, billy tells you and does not send it anywhere. Your purchase history is stored on your device and works offline. If you say yes to &ldquo;Save my purchases to my billy account&rdquo;, billy also keeps a copy of your purchases on our server while you are signed in: what you bought, the amount, the date, the shop or company, and any note. That includes items from receipts you scan and lines from bank statements you import. It is off until you say yes. You can turn it off in Settings, and the copies you saved are then deleted from our server the next time you are signed in and online. Saved purchases are added into your community&rsquo;s totals, unless you turned off being counted there. They are also added, without your name, into the money spent at a company under boycott; that total shows only when at least five people are counted.</p>
+  <p>Earlier versions of billy, before October 4, 2026, saved a copy of each purchase (what you bought, the amount, the date, the shop or company, and any note) for signed-in members. We kept those copies, and only you can read yours. If you delete a purchase in the app, its copy is deleted too, the next time you are signed in and online, and deleting your account deletes all of them.</p>
+
+  <h3>2. Tiered Identity</h3>
+  <p>billy offers three levels of identity, each with different data handling:</p>
+  <table>
+    <tr><th>Tier</th><th>Identity</th><th>Data shared</th></tr>
+    <tr><td>Observer</td><td>No sign-in needed (anonymous session)</td><td>Your purchases, lists, and receipts stay on your device. Usage counts are recorded without your name, email or account: which screens you open, how long you spend on each, which steps of a task you go through, the app version and the type of phone, with a random number that changes each time. There is no switch to turn these off. Crash reports are saved in billy&rsquo;s own database, and are linked to your account only when you are signed in.</td></tr>
+    <tr><td>Participant</td><td>Google or Apple sign-in</td><td>An opaque participant ID for voting and proposals. Your money totals (see <a href="#money-totals">Your money totals</a> below). We use your email to sign you in, and to send you email you need to see (see <a href="#email">Email</a> below). It is never displayed to other members.</td></tr>
+    <tr><td>Verified (Pro)</td><td>Bank-linked via Plaid (optional)</td><td>For Pro members who choose to link a bank, we retrieve up to 24 months of transaction history (merchant, amount, date, category) to map your spending to corporate ownership data. Stored encrypted on your phone, never on our server. See <a href="#bank-connections">Bank account connections</a> below.</td></tr>
+  </table>
+
+  <h3>3. Anonymous Community Features</h3>
+  <p>When you vote on campaigns, endorse proposals, or participate in community coordination, your actions are linked to an <strong>opaque participant ID</strong>. We never display your name or email to other users, except your display name when you choose to share it or in the cases described below: when someone blocks you (under Deliberation), when you share your list with a code (the person with the code sees it), when you offer to lead a proposal (the proposer sees it, and once accepted it is on the proposal), and in parley (under parley). Most community data is shown in aggregate; the exception is the text of statements you post on reasons boards, which is visible to your community (see Deliberation below).</p>
+
+  <h3>4. Help local businesses (off until you say yes)</h3>
+  <p>If you are signed in and turn on <strong>&ldquo;Help local businesses serve your community&rdquo;</strong> in Settings, your phone sends billy what you look for and can&rsquo;t find nearby: which local options you look at, which swaps you tap, and which searches find nothing. These carry your community but not your name, email or account. billy adds them up, and local businesses see only the totals, so they can stock what people near them want. It is off until you say yes, and you can turn it off any time in Settings. If you say yes before signing in, nothing is sent until you sign in.</p>
+  <p>One exception: when you tell billy you switched to a local option (&ldquo;I switched&rdquo;), that is recorded with your account so it is counted once, and it does not depend on this setting. You need to be signed in to record a switch. Others see only how many people switched, from five up.</p>
+  <p>To see whether people come back, the app also sends a single count when it is opened (and when you join a campaign, back one, or start a switch) within a new window after you installed it &mdash; for example, &ldquo;installed in the week of September 21, opened again in its second week.&rdquo; That count carries only the day you installed and whether you opened the app or took an action: no account, no device ID, no time of day. Your phone remembers which windows it has already counted, so each is counted once.</p>
+  <p>So that no one can be picked out, a total is only shown once <strong>at least five people</strong> are in it. Below five, it is hidden entirely, not shown as a low number.</p>
+
+  <h3 id="money-totals">5. Your money totals</h3>
+  <p>If you are signed in, billy on your phone sends our server a few numbers about your spending, when they change:</p>
+  <ul>
+    <li>how much you spent this month at independent and local places,</li>
+    <li>how much you spent this month at larger companies,</li>
+    <li>your running total at places billy counts as local, and</li>
+    <li>how much you moved away from companies you chose to leave.</li>
+  </ul>
+  <p>These numbers are tied to your account, and no one else sees them. billy adds everyone&rsquo;s numbers together for the community counter, which is only shown once at least five people are in it. They hold no single purchase. This is on when you sign in. To turn it off, go to Settings, &ldquo;Share my totals&rdquo;; from then on you are not counted. Nothing is sent while you use billy without signing in.</p>
+  <p><strong>Your community&rsquo;s dashboard (off until you turn it on).</strong> If you have joined a community and turn on &ldquo;Share my totals on the community dashboard&rdquo; in Settings, your phone also sends, about once a day: this month&rsquo;s spending at local places, at other places, and at places billy couldn&rsquo;t identify, a split by kind of spending, and how many local businesses you used. These are tied to your account. Your community sees only the combined totals, from five people up. Turn it off in Settings and you are left out from then on.</p>
+  <p><strong>Pledges, asks and how urgent you think a boycott is.</strong> When you pledge to stop buying from a company, send a company an ask, or rate how urgent a boycott is, it is tied to your account so it counts once. It is never shown with your name, and others see only totals of five or more people.</p>
+
+  <h3>6. Deliberation: Reasons Boards</h3>
+  <p>When your community is thinking through a proposal, billy uses a Polis-style reasons board: people post short statements explaining their reasoning, and others react agree, disagree, or pass on each statement. The system surfaces which reasons cross groups and which divide them.</p>
+  <p>What we store on our servers when you participate:</p>
+  <ul>
+    <li><strong>Statements you post</strong> &mdash; the text itself, linked to your opaque participant ID. Statements are visible to other members of your community.</li>
+    <li><strong>Reactions you give</strong> &mdash; whether you reacted agree, disagree, or pass to each statement, linked to your opaque participant ID. Reactions are aggregated for display; individual reactions are not shown to other users.</li>
+    <li><strong>Vote weight</strong> &mdash; equal for all participants. Stewards have no extra weight; their only authority is corrective (the ability to flag a board for re-deliberation), and that authority is publicly logged.</li>
+  </ul>
+  <p>Statements you post are public to your community by their nature. We don't show your email or name alongside them &mdash; only your opaque participant ID &mdash; but the text is visible to others. One exception: if another member chooses to block you from a statement, billy shows them your display name to confirm, and in their list of blocked people. If you delete your account, your statements and reactions are removed from our servers within 30 days.</p>
+  <p>You can request deletion of a specific statement at any time by emailing <a href="mailto:privacy@abilli.app">privacy@abilli.app</a>.</p>
+
+  <h3>7. Offers to fill a gap</h3>
+  <p>If you offer to fill a gap your community asked for, what you type as &ldquo;how to reach me&rdquo; is shown with your offer to the members who can see that gap: everyone in its community, or everyone in billy when the gap isn&rsquo;t tied to one community. Only write contact details you are happy for them to see.</p>
+
+  <h3>8. Facts you send</h3>
+  <p>You can send billy a fact about who owns a company, who it buys from or what it is certified by, with a link to where it is shown. A fact you send is not shown to anyone until another member, acting as a reviewer, has checked it against its source. What we keep: the fact, its link, and its status. Who sent it and who reviewed it are kept separately, can&rsquo;t be read by other members, and are never shown next to the fact. You can see the facts you sent and where each one is. Deleting your account removes the record of who sent them; the facts themselves stay, with no one attached.</p>
+
+  <h2 id="bank-connections">Bank account connections (Plaid)</h2>
+  <p>Linking a bank is an <strong>optional, Pro-only</strong> feature, and it is separate from receipt scanning. Receipt scanning always stays on your device (see Local-First Design above). Bank linking passes through our server, but your transactions are not kept there. To link a bank you must first be signed in with a Google or Apple (OAuth) account.</p>
+  <ul>
+    <li><strong>What we retrieve:</strong> If you choose to link a bank through Plaid, we retrieve up to <strong>24 months</strong> of your transaction history &mdash; merchant, amount, date, and category &mdash; so we can show you where your money goes, mapped to corporate ownership data.</li>
+    <li><strong>How it is stored:</strong> Your transactions are stored <strong>encrypted on your phone, never on our server</strong>. They pass through our server (Supabase) on the way to your phone and are not saved there. The Plaid access token used to fetch them is stored <strong>server-side, encrypted, and is never exposed to the app</strong>.</li>
+    <li><strong>Sharing a spending range (coming, not yet in the app):</strong> When it arrives, you will be able to choose to share one monthly spending range with a campaign, such as &ldquo;$50&ndash;100&rdquo;, never a transaction or an exact amount, and withdraw it at any time.</li>
+    <li><strong>Never sold or shared:</strong> We never sell or share your spending data with anyone, including businesses listed in billy.</li>
+    <li><strong>Credentials:</strong> We <strong>never</strong> store your bank login credentials. Plaid handles authentication directly &mdash; your bank username and password are never seen by us.</li>
+    <li><strong>No selling, no advertisers:</strong> We do not sell this data and do not share it with advertisers.</li>
+    <li><strong>Disconnecting:</strong> You can disconnect at any time from Settings. Disconnecting (or deleting your account) <strong>deletes your transactions from your phone and revokes the Plaid access token</strong>. Signing out also removes your bank transactions from the phone.</li>
+    <li><strong>Data processor:</strong> Plaid acts as our data processor for bank connections. See <a href="https://plaid.com/legal/#end-user-privacy-policy">Plaid&rsquo;s end-user privacy policy</a>.</li>
+  </ul>
+
+  <h2>What We Collect</h2>
+  <ul>
+    <li><strong>On your device:</strong> Receipt scans, shopping list items, barcode scan results, bank statement imports, and bank transactions if you link a bank (encrypted). Your purchase history is stored here; a copy goes to your account only if you said yes to saving it (see Local-First Design above).</li>
+    <li><strong>On our servers (Supabase):</strong> Opaque participant ID (if signed in), community votes and proposals, deliberation statements and reactions you post on reasons boards, what you look for and can&rsquo;t find nearby if you turned on helping local businesses (no name or account attached), switches you record, your money totals (see <a href="#money-totals">Your money totals</a>), campaign participation, and usage counts and crash reports (linked to your account when you are signed in). Purchases you chose to save to your account, and copies kept from earlier versions (see Local-First Design). For Pro members who link a bank: an encrypted Plaid access token (your transactions stay on your phone) &mdash; see <a href="#bank-connections">Bank account connections</a> above.</li>
+    <li><strong>Location (optional):</strong> If you allow it, billy reads your approximate location on your device, or uses a postal code you type, to suggest a nearby community and to find your MP. billy keeps that approximate location on your device so it doesn't have to ask again. It is not stored on our servers. A rough spot about a kilometre wide goes to them, and is not kept, in two cases: to list the towns near you when you choose a community, and when you ask who represents you in the US Congress (below). When billy first reads it, it may ask OpenStreetMap for the name of the place, sending a rough spot about a kilometre wide, never your exact location (see the table below).</li>
+    <li><strong>Your MP (optional, only when you tap &ldquo;Find my MP&rdquo;):</strong> billy sends Open North, a Canadian non-profit, a rough spot about a kilometre wide (or the postal code you typed) to find your federal riding and its MP. Nothing else goes with it. billy keeps the MP&rsquo;s name and riding on your device and shows which companies it follows lobbied that MP, from Canada&rsquo;s public Registry of Lobbyists.</li>
+    <li><strong>Your members of Congress (optional, only when you tap to look them up):</strong> When you ask billy for your members of Congress, by your spot or a US ZIP code you type, billy sends its own database the rough spot about a kilometre wide (or the ZIP code) to find your congressional district in billy&rsquo;s copy of the US Census Bureau&rsquo;s district maps. No other company or government sees it, and billy does not store it. billy then shows your House member and senators, how they voted, and which companies it follows gave to their campaigns through a PAC, all from public records.</li>
+    <li><strong>Reminders near shops (optional, off unless you turn them on):</strong> You can save where a shop is, and billy will remind you of your list when you arrive there, even when billy is closed. This needs location permission &ldquo;all the time&rdquo;. Your phone watches only for the shops you saved and wakes billy when you arrive at one. billy keeps no record of where you go. The saved shops stay on your device, are never sent to our servers, and are forgotten when you turn reminders off.</li>
+    <li><strong>Never collected:</strong> Your name (unless you provide it), a record of where you go, contacts, browsing history, advertising identifiers, or any third-party / cross-app tracking.</li>
+  </ul>
+
+  <h2 id="parley">parley</h2>
+  <p>parley is a second app from the same people, for neighbours deciding and
+  doing things together. It is a separate download with its own name and icon,
+  and it shares one account and one database with billy. Everything above about
+  who we are, what we never collect, ads, data sales and your rights applies to
+  parley exactly as it applies to billy. What follows is what parley itself
+  holds.</p>
+
+  <h3>One account across both apps</h3>
+  <p>Signing in to either app signs you in to the same account. Deleting your
+  account in either app deletes it for both &mdash; there is no way to delete
+  one and keep the other. parley&rsquo;s delete button is on the You screen, under
+  &ldquo;Shared account&rdquo;. Signing <em>out</em> of parley signs you out of
+  parley only; it does not touch billy on the same phone, and it does not
+  remove you from your neighbourhood or any village.</p>
+
+  <h3>What parley collects</h3>
+  <ul>
+    <li><strong>The neighbourhood you join.</strong> One place, stored against
+    your account. You can change it, and changing it moves the one membership
+    both apps share.</li>
+    <li><strong>How you grade your neighbourhood.</strong> parley asks how
+    healthy you think your place is across eight kinds of wealth. Your own
+    grades are yours to see; what neighbours see is the group&rsquo;s figure,
+    and only once at least five people have answered.</li>
+    <li><strong>What you write.</strong> Reasons behind a grade, statements and
+    votes when a neighbourhood is working something out, proposals, notes and
+    offers inside a village. These are written to be read by the people you
+    share a place or a village with &mdash; that is the point of them.</li>
+    <li><strong>What you join and back.</strong> Villages you are a member of,
+    proposals you are behind, callings you claim, events you say you are coming
+    to.</li>
+    <li><strong>Your display name, when you handle a village&rsquo;s money or offer to
+    help.</strong> If you post a fundraiser link for a village, check one, add an
+    entry to the village&rsquo;s money log or ask a question about one, your
+    display name shows beside it to the members of that village and to
+    billy&rsquo;s admins. Any signed-in person can join a village, so think of it
+    as visible to anyone who joins. If you offer to be a village&rsquo;s steward,
+    that village&rsquo;s keeper sees your display name. The name is one you set
+    yourself, when you sign up with email, in billy&rsquo;s settings, or on your
+    parley keeper card; it is never taken from your Apple or Google sign-in. If
+    you have not set one, it says &ldquo;someone in the village&rdquo;. You can
+    also choose to show it: &ldquo;Be seen here&rdquo; in a village shows it to that
+    village&rsquo;s keeper and billy&rsquo;s admins and, if the village shows names
+    on thanks, to its members beside a thanks you send or receive; and a keeper card you make
+    public or a proposal you add your name to shows it to anyone who sees them.</li>
+    <li><strong>Usage counts and crash reports</strong>, the same as
+    billy.</li>
+  </ul>
+
+  <h3>Social, through Bluesky (optional)</h3>
+  <p>parley&rsquo;s Social tab shows public posts from Bluesky and lets you post
+  to your own Bluesky account.</p>
+  <ul>
+    <li><strong>Reading needs no account.</strong> Your phone asks Bluesky for
+    the posts directly, the way a web browser asks a website, so Bluesky sees
+    that request. It does not go through our server.</li>
+    <li><strong>Writing, following, muting and blocking</strong> need a Bluesky
+    account. You connect one of two ways. With <strong>Continue with
+    Bluesky</strong>, you sign in on Bluesky&rsquo;s own page, so parley never
+    sees your password. Or you use an app password you make in Bluesky; parley
+    uses it once to sign in and does not store it. Either way, the sign-in
+    Bluesky gives back is kept <strong>encrypted on your phone</strong>, never
+    on our server, and signing out of Social removes it.</li>
+    <li><strong>Posts you write go to Bluesky, not to us.</strong> They are
+    public, anyone on Bluesky can see them, and Bluesky&rsquo;s own privacy
+    policy covers them. Each one carries a hidden tag, &ldquo;parleyapp&rdquo;,
+    so parley can tell its own posts apart. parley does not keep copies of your
+    posts, your follows or your Bluesky profile.</li>
+    <li><strong>Mutes, blocks and reports</strong> are made on your Bluesky
+    account. A mute is private. A block is public on Bluesky, like a follow.
+    A report goes to Bluesky&rsquo;s moderators; the person is not told who
+    sent it. If you are not connected, you can hide a person on your phone;
+    that list stays on the phone.</li>
+    <li><strong>A village can have a public feed.</strong> Its keeper can give
+    it a tag, and anyone who posts with that tag posts to the village&rsquo;s
+    feed. We store the tag against the village. We do not store who posts
+    under it, and the feed never says who is in the village. Tagging a post
+    with a village is your choice, each time, and it is public.</li>
+  </ul>
+
+  <h3>Location</h3>
+  <p><strong>parley does not send your location anywhere.</strong> If you allow
+  it, parley reads your approximate location <em>once</em>, on your phone, to
+  put the neighbourhoods nearest you at the top of a list. That reading stays on
+  the phone and never reaches our servers.</p>
+  <p>Until 18 September 2026, checking in to grade your neighbourhood sent one
+  location reading to our servers, which compared it against the
+  neighbourhood&rsquo;s centre and kept only whether you were inside on that
+  date. The coordinates were never stored. That check has been removed, and
+  parley no longer asks the phone where it is for any purpose other than sorting
+  that list. If it is ever brought back, this policy will say so before it
+  ships.</p>
+
+  <h3>Counts of people</h3>
+  <p>parley never shows a number of people below five. Where fewer than five
+  people have done something, it says so in words rather than naming the number,
+  so that a figure can never point at one identifiable neighbour.</p>
+
+  <h3>What parley never collects</h3>
+  <p>No bank connections, no purchase history, no receipts, no barcode scans
+  &mdash; those belong to billy and stay there. And no continuous or background
+  location (billy&rsquo;s optional reminders near shops are billy&rsquo;s alone), no contacts, no browsing history, no advertising
+  identifiers, and no third-party or cross-app tracking.</p>
+
+  <h2 id="purchases">App Store and Google Play purchases</h2>
+  <p>You can buy billy Pro, Keeper, and $1 looks in the App Store or Google Play. Apple or Google handles the payment, not us. billy never sees your card or bank details. After you buy, the store gives billy a receipt. billy sends that receipt to our server, which checks it with Apple or Google and then marks your account as paid. We keep the purchase id and the plan you bought. For Google Play purchases, we also keep the purchase token, which we need to check renewals. We do not keep the payment details the store holds. Apple and Google keep their own records, and their privacy policies apply to the payment.</p>
+
+  <h2 id="app-updates">App updates (Shorebird)</h2>
+  <p>billy uses Shorebird to send small code fixes to your phone without a store update. When the app opens, it asks Shorebird&rsquo;s servers whether a fix is ready. That check sends at most the app version, your device type, and your IP address, as any web request does. It sends nothing about you as a member: no name, no email, no account id. Shorebird&rsquo;s privacy policy applies.</p>
+
+  <h2>Crash and error reports</h2>
+  <p>When billy crashes or hits an error, the app sends a short report to our own database. It is not sent to any outside company. The report has the error message, where in the app it happened, the app version, your phone&rsquo;s system version, and a random install id. If you are signed in, the report is linked to your account so we can find and fix the problem. If you are not signed in, it is not linked to your account.</p>
+
+  <h2>Third-Party Services</h2>
+  <table>
+    <tr><th>Service</th><th>Purpose</th><th>Data shared</th></tr>
+    <tr><td>Apple App Store and Google Play</td><td>Payments for billy Pro, Keeper and looks</td><td>The purchase id and the plan you bought (and, for Google Play, the purchase token). Apple or Google handles the payment itself.</td></tr>
+    <tr><td>Shorebird</td><td>Small code fixes sent to the app</td><td>At most the app version, your device type and your IP address</td></tr>
+    <tr><td>Supabase</td><td>Our server and database, for billy and parley</td><td>Everything listed under &ldquo;On our servers&rdquo; above. It is kept in Oregon, USA. See <a href="#where-data-is">Where your data is kept</a>.</td></tr>
+    <tr><td>Google Sign-In / Apple Sign-In</td><td>Authentication</td><td>Email address (to sign you in, never displayed)</td></tr>
+    <tr><td>Google ML Kit</td><td>On-device reading of receipts and written lists</td><td>None &mdash; processing is entirely on your device</td></tr>
+    <tr><td>Open Food Facts, Open Beauty Facts, Open Products Facts, Open Pet Food Facts</td><td>Product barcode lookup</td><td>Barcode numbers only</td></tr>
+    <tr><td>Google Fonts</td><td>Text styles, loaded from Google when the app first needs them</td><td>A request for the font, which tells Google your IP address</td></tr>
+    <tr><td>Google&rsquo;s logo service (favicons)</td><td>Company logos</td><td>The company&rsquo;s web address, and your IP address</td></tr>
+    <tr><td>Company and product websites</td><td>Logos and product pictures, loaded from the web addresses billy has for each company or product</td><td>A request for the picture, which tells that website your IP address</td></tr>
+    <tr><td>Open North (Represent)</td><td>Finding your federal riding and MP (optional, only when you ask)</td><td>A rough spot about a kilometre wide, or a postal code you type. See <a href="https://represent.opennorth.ca/">Represent by Open North</a>.</td></tr>
+    <tr><td>OpenStreetMap (Nominatim)</td><td>Naming a place from a location or postal code (optional)</td><td>A rough spot about a kilometre wide, or the postal code you typed, to return a place name. Never your exact location. See the <a href="https://osmfoundation.org/wiki/Privacy_Policy">OpenStreetMap Foundation&rsquo;s privacy policy</a>.</td></tr>
+    <tr><td>Bluesky</td><td>parley&rsquo;s Social tab (optional)</td><td>Only if you connect: your Bluesky sign-in, and the posts you choose to write, which are public. See <a href="https://bsky.social/about/support/privacy-policy">Bluesky&rsquo;s privacy policy</a>.</td></tr>
+    <tr><td>Plaid</td><td>Bank connection &amp; transaction history (Pro, optional)</td><td>Securely connects your bank and retrieves up to 24 months of transactions (merchant, amount, date, category). Plaid handles authentication; we never receive your bank login. See <a href="https://plaid.com/legal/#end-user-privacy-policy">Plaid&rsquo;s end-user privacy policy</a>.</td></tr>
+    <tr><td>Resend</td><td>Sends our emails (business listing checks, notices about your data)</td><td>The email address we are writing to and the text of the email. Resend handles this in the United States. See <a href="https://resend.com/legal/privacy-policy">Resend&rsquo;s privacy policy</a>.</td></tr>
+  </table>
+
+  <h2 id="where-data-is">Where your data is kept</h2>
+  <p>billy and parley keep their server data with Supabase, a company in the United States. Supabase runs our database on Amazon Web Services, in Oregon, USA. Our server data is not kept in Canada.</p>
+  <p>This covers everything listed under &ldquo;On our servers&rdquo; above. For example: the email you sign in with, your votes and posts, your money totals, and purchases you chose to save, including copies kept from earlier versions. What stays on your phone does not go there.</p>
+  <p>Because the data is in the United States, the courts, police and security agencies there may be able to get it under US law. Canadian privacy law still applies to how we handle it.</p>
+
+  <h2 id="email">Email (Resend)</h2>
+  <p>We use Resend to send email. Resend is a company in the United States. We send two kinds of email:</p>
+  <ul>
+    <li><strong>Business listing checks.</strong> When a business owner claims a listing, we email a one-time link to the address they give us. This person may not be a member.</li>
+    <li><strong>Notices about your data.</strong> If your data is ever exposed, we will email you, and we will also tell you in the app.</li>
+  </ul>
+  <p>Resend gets the address we are writing to and the words of the email. It does not get your bank login, your receipts or your location. We use it only to send email. We do not use it for ads, and we do not give it your address for any other reason. Because Resend works in the United States, that email travels outside Canada.</p>
+
+  <h2>Data Retention</h2>
+  <ul>
+    <li><strong>On-device data:</strong> Retained until you delete it or uninstall the app. Bank transactions are the exception on iPhone: see below.</li>
+    <li><strong>Community participation:</strong> Votes and proposals are retained as long as the associated campaign or proposal exists.</li>
+    <li><strong>Deliberation content:</strong> Statements you post and reactions you give on reasons boards are retained as long as the board exists. If a board is closed or archived, its statements remain visible for transparency. Deleting your account removes your statements and reactions within 30 days.</li>
+    <li><strong>What you look for nearby (if you said yes):</strong> Added up into totals, which are kept. The individual records are removed after 12 months.</li>
+    <li><strong>Saved purchases:</strong> Kept until you turn saving off, delete the purchase in the app, or delete your account.</li>
+    <li><strong>Purchase copies from earlier versions:</strong> Kept until you delete the purchase in the app or delete your account.</li>
+    <li><strong>Bank connections (Pro):</strong> Your transactions stay on your phone until you disconnect, sign out or delete your account. The encrypted Plaid access token is kept on our server only while your bank is linked; disconnecting or deleting your account revokes it immediately.</li>
+    <li><strong>Account deletion:</strong> You can delete your account and all associated server-side data through the Settings screen.</li>
+  </ul>
+
+  <h2>Your Rights</h2>
+  <ul>
+    <li>You can browse, scan, and track your spending without signing in.</li>
+    <li>You can view and delete all local data through the Settings screen.</li>
+    <li>You can delete your account and request deletion of all server-side data.</li>
+    <li>Your community contributions are shown under an opaque ID &mdash; never your email, and your name only in the cases described above &mdash; and individual contributions are not displayed to other users.</li>
+    <li>Uninstalling the app removes its local data from your device. On iPhone, bank transactions are kept in the phone&rsquo;s secure storage until you disconnect, sign out or delete your account.</li>
+  </ul>
+
+  <h2>Children</h2>
+  <p>billy and parley are not directed at children under 13. We do not knowingly collect any information from children.</p>
+
+  <h2>No Ads, No Data Sales</h2>
+  <p>billy and parley do not display advertisements. We do not sell, rent, or share your personal data with any third party for marketing purposes. Local businesses can support billy with a monthly payment. Apart from a line on the place&rsquo;s card saying so and a place on a public list of supporters, paying changes nothing billy shows, and listings stay free. Local businesses can see the totals described under &ldquo;Help local businesses&rdquo; above, never anything about you. Boycott information is never shared with businesses, and neither is anything from a linked bank.</p>
+
+  <h2>Changes to This Policy</h2>
+  <p>We may update this Privacy Policy from time to time. Significant changes will be communicated via the app. The &ldquo;Last updated&rdquo; date at the top reflects the most recent revision.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about privacy? Reach us at:</p>
+  <ul>
+    <li>Email: <a href="mailto:abilliapp@gmail.com">abilliapp@gmail.com</a></li>
+  </ul>
+
+  <p class="summary">Your receipts stay on your device. Your purchases stay on your device unless you choose to save them to your account. Helping local businesses is off until you say yes, and businesses only ever see totals of five or more people. Linking a bank (Pro, optional) keeps your transactions encrypted on your phone, never on our server. Community contributions are shown under opaque IDs &mdash; never your email, and your name only in the few cases described above. No ads, no data sales, no third-party tracking. Ever.</p>
+
+  <p style="margin-top: 24px; font-size: 14px; color: #888;">See also: <a href="methodology.html">methodology</a> &middot; <a href="corrections.html">corrections</a></p>
+
+  <p style="margin-top: 24px; font-size: 13px; color: #666;"><em>Parallel Systems &middot; British Columbia, Canada</em></p>
+</body>
+</html>

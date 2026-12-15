@@ -1,0 +1,4557 @@
+# ==============================================================
+#  THE WORDS ON abilli.app
+#
+#  Change any words under a [label] and save. The website shows
+#  whatever this file says, within about ten minutes.
+#
+#  Or: add ?edit to the end of any page's address (abilli.app/?edit),
+#  tap any words and type. Then press "copy the whole file" and paste
+#  it over this file on GitHub.
+#
+#  - Don't change the [labels] themselves. They tell the page
+#    where the words go. If you do, the page shows the label
+#    in brackets so you can see which one broke.
+#  - A blank line inside a block starts a new paragraph.
+#  - Lines starting with # are notes to you. The page ignores them.
+#  - Store links are just below. Other links live in the page.
+# ==============================================================
+
+
+# ---------------- store links ----------------
+# Paste a full store link, starting with https://
+# Anything else (like "soon") shows the button greyed out with "soon".
+# parley's Google Play link will be:
+#   https://play.google.com/store/apps/details?id=com.abilli.parley
+
+[store.apple]
+App Store
+
+[store.google]
+Google Play
+
+[link.billy.apple]
+https://apps.apple.com/app/id6766128365
+
+[link.billy.google]
+https://play.google.com/store/apps/details?id=com.abilli.app
+
+[link.parley.apple]
+https://apps.apple.com/us/app/parley-by-billy/id6808828003
+
+[link.parley.google]
+soon
+
+
+# ---------------- top of the page ----------------
+
+[nav.home]
+start here
+
+[nav.billy.deep]
+billy, in depth
+
+[nav.parley.deep]
+parley, in depth
+
+[nav.power]
+your power
+
+[hero.kicker]
+two apps · no ads · no investors
+
+[hero.title]
+The Future is Regenerative.
+
+# Your line (yes Nov 4, card 0e021953). Sits right under the headline.
+[hero.receipts]
+billy isn't a shopping guide. It's how a boycott counts its receipts.
+
+[hero.lede]
+billy shows where your money goes. parley helps neighbours look after each other and the land. Together: a humane future, not an extractive one.
+
+[why.kicker]
+regeneration is possible
+
+[why.title]
+Remember the ozone layer?
+
+[why.body]
+1987. A hole was opening in the ozone layer, the shield that protects all life from the sun. Countries agreed to stop the chemicals causing it, and every country in the UN has since joined: the first UN treaty to get everyone. The ozone layer is on track to heal by around 2040 over most of the world, if countries keep to the treaty.
+
+[why.source]
+WMO and UNEP, Scientific Assessment of Ozone Depletion: 2022 (highlights)
+
+[why.source2]
+UN Treaty Collection, Montreal Protocol
+
+[why.source3]
+US EPA, Montreal Protocol
+
+[loop.kicker]
+how it works
+
+[loop.title]
+See. Switch. Build.
+
+[loop.lede]
+Seven steps, from seeing who owns it to building alliances.
+
+[loop.s1.title]
+see
+
+[loop.s1.text]
+Who owns it, with the source and the date.
+
+[loop.s2.title]
+switch
+
+[loop.s2.text]
+Spend closer. Buy once. Get it fixed.
+
+[loop.s3.title]
+gather
+
+[loop.s3.text]
+Your neighbours, not your feed.
+
+[loop.s4.title]
+decide
+
+[loop.s4.text]
+Find what the whole room agrees on.
+
+[loop.s5.title]
+pool
+
+[loop.s5.text]
+Your money, your vote, every receipt public.
+
+[loop.s6.title]
+build
+
+[loop.s6.text]
+Tool libraries. Fridges. Repair nights.
+
+[loop.s7.title]
+build alliances
+
+[loop.s7.text]
+Town to town. Coming next.
+
+[door.billy.title]
+billy
+
+[door.billy.text]
+Type a brand. See who owns it, with the source. Find somewhere closer to buy.
+
+[door.billy.link]
+see billy ↓
+
+[door.parley.title]
+parley
+
+[door.parley.text]
+Ask your neighbours how your place is really doing. Then fix it together.
+
+[door.parley.link]
+see parley ↓
+
+
+# ---------------- billy ----------------
+
+[billy.title]
+Follow your money
+
+[billy.lede]
+We did away with kings because luck shouldn't decide how society works. billy shows who owns the brands you buy, from public records, with the source and the date. It shows who the owners lobby, what for, and how those politicians voted.
+
+[billy.n1.title]
+Billionaires
+
+[billy.n1.text]
+Oxfam says billionaires' wealth grew by $2.5 trillion in 2025, almost as much as the bottom half of humanity holds: 4.1 billion people.
+
+[billy.n1.src]
+Oxfam, January 2026
+
+[billy.n2.title]
+1% = two thirds
+
+[billy.n2.text]
+Oxfam, drawing on research by the Stockholm Environment Institute, estimates that in 2019 the richest 1% caused as much climate pollution as the poorest two thirds of the world, about 5 billion people. Oxfam says climate breakdown and inequality are "locked in a vicious cycle".
+
+[billy.n2.src]
+Oxfam and the Stockholm Environment Institute, 2023
+
+[billy.n3.title]
+Bunkers
+
+[billy.n3.text]
+Some of the richest are building underground bunkers to ride out the end of the world. That's not a future. It's a cell. We think the future is regenerative and diverse: many systems, built together, not one way out for a few.
+
+[billy.n3.src]
+Douglas Rushkoff, Survival of the Richest (2022)
+
+[billy.f1.title]
+Look behind the brand
+
+[billy.f1.text]
+Scan a brand. See who really owns it, who they lobby, and how politicians voted.
+
+[billy.f2.title]
+Redirect
+
+[billy.f2.text]
+Co-ops, worker-owned and local shops, right next to the big brand. parley's map adds repair shops, makerspaces, second-hand and refill.
+
+[billy.f3.title]
+Take Action
+
+[billy.f3.text]
+Show your receipts. Vote together on demands. Make extractive companies answer to you. It only works if we keep it going, together, and push companies to think generations ahead, not just to next quarter.
+
+[billy.try.title]
+try it. type a brand you bought this week.
+
+[billy.try.button]
+trace it
+
+[billy.try.hint]
+try:
+
+[billy.shot1.caption]
+scan it, snap a receipt, or type a brand
+
+[billy.shot2.caption]
+who they lobby, from the public record
+
+[billy.store.apple]
+[ app store ]
+
+[billy.store.google]
+[ google play ]
+
+[billy.pro]
+billy is free. Pro is $2.99 USD a month and adds bank linking, for people who want to see where their money actually went.
+
+
+# ---------------- parley ----------------
+
+[parley.title]
+Clarity Precedes Action
+
+[parley.lede]
+Money isn't the only wealth. Grade your place on care, trust, nature and more. Then tend to it, together.
+
+[parley.f1.title]
+Clarity
+
+[parley.f1.text]
+Care, money, trust, skills, nature, culture, spirit and agency. Grade each one for where you live. Only people there can see it, and nothing shows until five neighbours have graded.
+
+[parley.f2.title]
+Action
+
+[parley.f2.text]
+When we all focus on our community needs, action happens naturally. Regeneration starts here.
+# Check: is voting on statements in the store build of parley?
+
+[parley.f3.title]
+Alliances
+
+[parley.f3.text]
+Work within our communities and even other communities to help where we need help. You can pool community resources and decide on what to spend money on democratically.
+
+[parley.shot1.caption]
+how healthy is your place?
+
+[parley.shot2.caption]
+the commons near you
+
+[parley.store]
+On the App Store now. Google Play is coming soon.
+
+
+# ---------------- picture this ----------------
+# These are illustrations of the future, not real numbers.
+# Keep the tag so nobody mistakes them for today's figures.
+
+[pic.tag]
+Illustration, not real numbers yet
+
+[pic.billy.title]
+picture 20,000 members in one city
+
+[pic.billy.num]
+$1,240,000
+
+[pic.billy.numlabel]
+moved every month from big chains to local, independent and co-op shops
+
+[pic.billy.s1.title]
+a boycott that worked
+
+[pic.billy.s1.text]
+9,000 members left a grocery chain. It met both demands, and the campaign closed with the receipt.
+
+[pic.billy.s2.title]
+a bakery that doubled
+
+[pic.billy.s2.text]
+A family bakery showed up next to a chain brand, and its regulars doubled in three months.
+
+[pic.billy.s3.title]
+a co-op that opened
+
+[pic.billy.s3.text]
+Enough members promised to switch that a new grocery co-op opened on the east side.
+
+[pic.parley.title]
+picture one neighbourhood, a year in
+
+[pic.parley.num]
+14 projects
+
+[pic.parley.numlabel]
+funded and built by neighbours, and voted on in the open
+
+[pic.parley.s1.title]
+old cars, made electric
+
+[pic.parley.s1.text]
+Local mechanics swap the engines in old cars for electric motors. Neighbours keep the car they have and stop buying gas.
+
+[pic.parley.s2.title]
+solar over the parking lot
+
+[pic.parley.s2.text]
+Panels now roof the grocery store lot. Cars park in the shade, and the power runs the store and the street lights.
+
+[pic.parley.s3.title]
+a food forest
+
+[pic.parley.s3.text]
+An empty lot became fruit and nut trees. Anyone can pick, and the school down the street plants with them.
+
+
+# ---------------- support ----------------
+
+# The mission shows on all three pages: the start page (above the support words),
+# billy in depth (what we're working toward) and parley in depth (the treasury).
+[mission]
+We are a BC benefit company: committed in law to responsible, sustainable business and to the public benefits we name. Built to be run by the people who use it. Regeneration, not extraction.
+
+[support.title]
+The power is yours.
+
+[support.text]
+No venture capital. No ads. No selling your data. Members keep this alive, and members decide where the money goes.
+
+[support.button]
+chip in ♥
+
+[faq.q1]
+Is my data private?
+
+[faq.a1]
+Yes. You can look up any brand in billy without an account. A lookup sends the barcode or the name, nothing else. There are no ads and we don't sell your data. Bank linking is opt-in and handled through Plaid, so your banking login never touches us, and your data is deleted when you disconnect.
+
+[faq.q2]
+Who's behind this?
+
+[faq.a2]
+billy and parley are made by a small BC benefit company founded by Jason. They're built on public records with a public corrections policy. No advertisers or investors sit in the middle.
+
+[footer.line]
+© 2026 billy · most of the world's problems are systemic, so let's build different systems.
+
+[billy.deeper]
+dig deeper into billy →
+
+[parley.deeper]
+dig deeper into parley →
+
+[parley.wheel.hint]
+go on, grab a slice and pull it out. on a phone, press and hold it first.
+
+
+# ==============================================================
+#  DIG DEEPER: billy  (the page billy.html)
+# ==============================================================
+
+[bp.kicker]
+billy, in more detail
+
+[bp.title]
+Look behind your receipt
+
+[bp.lede]
+Public records. Sources. Dates. No scores, no spin. Who owns it, what's closer, what lasts, who can fix it. What you do about it is up to you.
+
+[bp.own.title]
+who owns it, with the source
+
+[bp.own.body]
+Every ownership line comes from a public record: US securities filings, companies' own reports and websites, Canada's lobbying register, and the global company register (GLEIF). Each one carries its source and the date we checked it. When we get something wrong, the corrections page says how to tell us. The full list of what we changed is coming.
+
+[bp.alt.title]
+somewhere closer to buy
+
+[bp.alt.body]
+Next to the brand you were about to buy, billy shows co-ops, employee-owned businesses and independent shops near you. We only show a place when we can show where we learned about it.
+
+[bp.alt.parley]
+nowhere closer to buy? Let's build it - that's parley →
+
+# Check each step below against what's in the store version of billy.
+[bp.last.title]
+buy once, fix it
+
+[bp.last.body]
+For example, a $15 kettle that dies in a year costs more than a $60 one that lasts ten. parley's commons map shows repair shops, makerspaces, bike repair, second-hand and refill shops near you. Right to repair is a fight worth joining.
+
+[bp.teeth.title]
+boycotts with teeth
+
+[bp.teeth.body]
+Imagine you and 200,000 people walking into the manager's office with the receipts: where your money went instead, and why you won't come back. That's a boycott with teeth.
+
+[bp.teeth.s1.title]
+one company, clear demands
+
+[bp.teeth.s1.text]
+A campaign names one company and says exactly what would end it. Not "don't buy this". Something checkable.
+
+[bp.teeth.s2.title]
+everyone votes on the demands
+
+[bp.teeth.s2.text]
+Members write the reasons and vote on them. The demands that hold across the whole group are the ones the campaign carries.
+
+[bp.teeth.s3.title]
+the money that moved
+
+[bp.teeth.s3.text]
+billy counts what members stopped spending there and spent somewhere else, this month against last. A number only shows once at least five people are in it. You are the bedrock of the economy and we will show you the numbers.
+
+[bp.teeth.s4.title]
+done when the record says so
+
+[bp.teeth.s4.text]
+A demand is met when a public source says the company did it, and the members agree. Then the campaign ends.
+
+[bp.teeth.shot]
+this month's boycott
+[bp.example.kicker]
+this month's boycott
+
+[bp.example.title]
+Bill C-39
+
+[bp.example.body]
+Bill C-39 would let the labour minister have a strike or lockout ended, after reading a mediator's report, if the minister thinks it may harm the "national interest", and the minister may take into account "any relevant considerations". The committee that studied the bill added a review after the fact: once the Board's order is carried out, the government must name a House committee to study it, and that committee must invite both sides and report back within seven sitting days of being named.
+
+[bp.example.cite]
+Bill C-39 as reported by committee, Nov 25 2026, clause 334, House of Commons
+
+[bp.pro.title]
+Pro, and why it costs $2.99
+
+[bp.pro.body]
+The whole app is free. Pro adds bank linking, so billy can show where your money actually went instead of you typing it in. Plaid charges us every month for every linked bank, so the people using it pay for it. We'll make it free when we can. If you can't or won't link a bank, take pictures of your receipts instead.
+
+Your bank login goes to Plaid, never to us. We collect as little as we can, never sell it and never show ads. Your transactions are yours alone. Others only see totals, and only once five people are counted. Disconnect or delete your account, and they're gone.
+# ==============================================================
+#  DIG DEEPER: parley  (the page parley.html)
+# ==============================================================
+
+[pp.kicker]
+parley, in more detail
+
+[pp.title]
+a town hall that fits in your pocket.
+
+[pp.lede]
+Take stock. Decide together. Pool what you've got. parley counts what actually matters.
+
+[pp.wheel.title]
+Community Health
+
+[pp.wheel.body]
+Money is only one way a place can be rich. parley asks where our communities are strong and fall short. Pull a slice out to say it's strong, push it in to say it's short. Switch between yours and everyone's to see how your neighbours see it.
+
+[pp.wheel.care]
+Care comes first, on purpose. It holds up every economy, and almost none of them count it.
+
+[pp.q1.title]
+money
+
+[pp.q1.text]
+Can people here get by, and does money stay local?
+
+[pp.q2.title]
+trust
+
+[pp.q2.text]
+Do people here know and look out for each other?
+
+[pp.q3.title]
+skills
+
+[pp.q3.text]
+Are skills and know-how shared here?
+
+[pp.q4.title]
+nature
+
+[pp.q4.text]
+Are the land, water and food here looked after? Is nature cared for and stewarded.
+
+[pp.q5.title]
+culture
+
+[pp.q5.text]
+Are the stories, languages and arts here alive?
+
+[pp.q6.title]
+spirit
+
+[pp.q6.text]
+Is there room here for meaning, rest and belonging?
+
+[pp.q7.title]
+agency
+
+[pp.q7.text]
+Do people here have a real say in what happens?
+
+[pp.q8.title]
+care
+
+[pp.q8.text]
+Is there care for children, elders and anyone who needs it?
+
+[pp.wheel.note]
+Only people in your place can see its wheel. It updates once a day, and a kind of wealth only fills in once five neighbours' grades count. Your own grades start counting a week after you first check in.
+
+# Check: how neighbourhoods work in the store version.
+[pp.hood.title]
+neighbourhoods
+
+[pp.hood.body]
+Check in where you live and you're part of that place's wheel and its commons map: repair shops, makerspaces, second-hand, refill and more. Groups can form around a street, a town or a cause, and anyone can join.
+
+[pp.social.title]
+Social, on Bluesky
+
+[pp.social.body]
+Talk with your neighbourhood without feeding a billionaire's algorithm. parley's Social runs on Bluesky, an open network: posts show in parley and in the Bluesky and Pinksky apps, newest first. Your account isn't locked in. Leave parley and it comes with you.
+
+[pp.decide.title]
+Building bridges with pol.is
+
+[pp.decide.body]
+Most votes pick a winner and leave everyone else out. parley looks for what people agree on across the room.
+
+[pp.decide.s1.title]
+everyone speaks in statements
+
+[pp.decide.s1.text]
+Anyone can add a short statement. Everyone votes agree, pass or disagree, one at a time.
+
+[pp.decide.s2.title]
+the room sorts itself
+
+[pp.decide.s2.text]
+People who vote alike land near each other, so you can see the real groups instead of guessing.
+
+[pp.decide.s3.title]
+what bridges, carries
+
+[pp.decide.s3.text]
+What moves forward is what both groups agree on. Not the loudest voice, not a bare majority.
+
+[pp.decide.note]
+In 2015, Taiwan used it on rules for Uber: Uber agreed, and the government pledged to act on the result (vTaiwan's own account). In 2018, about 2,000 people in Bowling Green, Kentucky used it to find local agreement (the account of the Computational Democracy Project, which makes pol.is).
+# Check: the treasury is planned, not in the first store version. Keep the words honest.
+
+[pp.proven.title]
+This isn't new. It has been studied.
+
+[pp.proven.body]
+Elinor Ostrom won the 2009 Nobel economics prize for showing how communities can manage shared resources themselves. Her eight rules, and how parley keeps them:
+
+[pp.proven.r1.title]
+1. clear boundaries
+
+[pp.proven.r1.text]
+Each neighbourhood has its own pot.
+
+[pp.proven.r2.title]
+2. local rules
+
+[pp.proven.r2.text]
+Each village writes its own.
+
+[pp.proven.r3.title]
+3. the people affected decide
+
+[pp.proven.r3.text]
+Everyone votes. Money never buys a bigger say.
+
+[pp.proven.r4.title]
+4. members watch
+
+[pp.proven.r4.text]
+Every receipt, posted.
+
+[pp.proven.r5.title]
+5. small penalties first
+
+[pp.proven.r5.text]
+No receipt, no next payout.
+
+[pp.proven.r6.title]
+6. cheap ways to settle disputes
+
+[pp.proven.r6.text]
+Pol.is finds common ground. A real dispute step is coming.
+
+[pp.proven.r7.title]
+7. the right to organise
+
+[pp.proven.r7.text]
+parley is made by a BC benefit company. Its purpose is written into the company's articles.
+
+[pp.proven.r8.title]
+8. groups inside groups
+
+[pp.proven.r8.text]
+Villages inside neighbourhoods. Linking towns is next.
+
+[pp.proven.gaps]
+Two of the eight aren't done yet. We'd rather say so.
+
+[pp.proven.coops]
+It works with real money too: Mondragon (a co-op group employing more than 71,000 people), Quebec's co-ops, Vancity.
+
+[pp.store]
+parley is on the App Store now. Google Play is coming soon.
+
+
+# ---------------- billy dig deeper: from the live site ----------------
+
+# Price: Jason's Oct 19 tiers, kept Nov 7 (card 552d7584): $10, $25 or $50 a month,
+# the business picks by size, no proof asked. Currency is set before the first sale.
+[bp.biz.title]
+for local businesses
+
+[bp.biz.body]
+Want to be found as an alternative? Want us to tell your story? billy Business is $10, $25 or $50 a month. You pick your own price and get the same features at every price. You're listed in the alternatives people see. Tell people what they should know about you. Rank is not for sale.
+
+[bp.biz.link]
+talk to us
+
+# ---------------- what we're working toward ----------------
+
+[bp.fund.title]
+what we're working toward
+
+[bp.fund.body]
+We're a very small company. We care about making a tool that's genuinely useful, and we want it to stay in the hands of the people who use it. Not investors. Not an ad company. You.
+
+Your data is secure. It's encrypted when it's stored and whenever it travels, and access rules decide who can see what. We want to future-proof it too, so no single company, country or outage can switch billy off, or push us into handing over who is organizing with whom.
+
+[bp.fund.raising]
+what we're raising for
+
+# The $3,000 is an estimate, not a quote.
+[bp.fund.i1.what]
+an outside security review
+
+[bp.fund.i1.amt]
+about $3,000
+
+[bp.fund.i1.text]
+Someone who doesn't work here checks who can reach what, what we keep that we shouldn't, and what we'd have to hand over if we were ever forced to. Most of the fix is usually deleting things, and deleting costs nothing.
+
+[bp.fund.i3.what]
+people to look after members
+
+[bp.fund.i3.amt]
+as we grow
+
+[bp.fund.i3.text]
+Real people who answer your questions, fix what's wrong, and help communities get started.
+
+[bp.fund.i4.what]
+people to build
+
+[bp.fund.i4.amt]
+as we grow
+
+[bp.fund.i4.text]
+Designers and developers, so billy and parley get better faster and work well for everyone, including people who use screen readers or larger text.
+
+[bp.fund.i5.what]
+people to find local places
+
+[bp.fund.i5.amt]
+as we grow
+
+[bp.fund.i5.text]
+Finding more co-ops, independent shops and employee-owned businesses in more towns, so there's always somewhere closer to buy.
+
+[bp.road.title]
+on the road map
+
+[bp.road.body]
+These aren't things we're raising for yet. They're where we're heading, so billy keeps working when the usual systems don't.
+
+[bp.road.n1.title]
+Open Collective, alongside pots
+
+[bp.road.n1.text]
+A public book for money from outside a village: a grant, a donor, a union backing a place. Every dollar in and out shows. It comes once we're registered to handle donations.
+
+[bp.road.n2.title]
+borrow it, before you buy it
+
+[bp.road.n2.text]
+When your village has a tool library, billy shows "borrow it" above "buy it closer". One drill gets shared instead of sitting in ten garages.
+
+[bp.road.r1.title]
+a self-hosting kit
+
+[bp.road.r1.text]
+Everything a community needs to run its own copy of billy, so the record of who they are lives on hardware they control.
+
+[bp.road.r2.title]
+ready for cyberdecks
+
+[bp.road.r2.text]
+A way to use billy and parley from a cyberdeck, a home-built portable computer, without going through an app store.
+
+[bp.road.r3.title]
+ten radios, one neighbourhood
+
+[bp.road.r3.text]
+Small radios that pair with a phone and carry short messages about a kilometre, with no cell signal and no internet. Enough for "the meeting moved".
+
+[bp.road.r4.title]
+our own servers, somewhere with strong privacy law
+
+[bp.road.r4.text]
+Further out, running the database ourselves, somewhere like Iceland, so no outside company holds it at all.
+
+[bp.faq.title]
+good questions, straight answers
+
+[bp.faq.q1]
+What's a boycott campaign?
+
+[bp.faq.a1]
+A campaign is a shared, public effort aimed at one company with specific, checkable demands — not a vague "don't buy this." Members write the reasons, vote on them, and the demands that hold across the group carry forward. billy tracks what's happening in the open.
+
+[bp.faq.q2]
+Is this only in Canada?
+
+[bp.faq.a2]
+The ownership data covers many Canadian and US companies, built from SEC EDGAR and SEDAR filings. Ownership lookups work wherever those brands are sold; local alternatives are most complete in Canada today and growing.
+
+
+# ---------------- your power (power.html) ----------------
+# What billy and parley let people do, one card each. Every card
+# ends with a tag saying which app it's in and whether it's there
+# today. Only call something "now" when members can use it in the
+# store version of the app.
+
+[pw.kicker]
+billy and parley, together
+
+[pw.title]
+What you can do about it
+
+[pw.lede]
+A vote every four years isn't enough. In between, you still have your money, your time, your voice and your neighbours. Here's what billy and parley let you do with each one, together and in the open.
+
+[pw.floor]
+What you do stays yours. Other people see totals, never you, and no count of people shows until at least five are in it. Each card says which app it's in, and whether it's there today.
+
+[pw.jump]
+on this page
+
+# The tags at the foot of each card.
+[pw.tag.billy]
+in billy now
+
+[pw.tag.parley]
+in parley now
+
+[pw.tag.coming]
+coming
+
+[pw.tag.planned]
+planned
+
+# Your money
+
+[pw.money.kicker]
+your money
+
+[pw.money.title]
+boycotts with teeth
+
+[pw.money.body]
+One person switching is a choice. All of us switching is pressure. A boycott in billy names a company, says what would end it, and counts what moves.
+
+[pw.money.c1.title]
+one company, a clear demand
+
+[pw.money.c1.text]
+Each boycott asks a company for something anyone can check, and says up front how it ends.
+
+[pw.money.c2.title]
+somewhere closer to buy
+
+[pw.money.c2.text]
+Next to the big brand, billy shows co-ops, employee-owned businesses and independent shops near you. Each one shows where we learned about it.
+
+[pw.money.c3.title]
+pledge, switch, get counted
+
+[pw.money.c3.text]
+Pledge to leave. Once you've moved, tap "I switched" on the place you moved to. Each company has a next goal, and goals that were met stay up with the day they were met.
+
+[pw.money.c4.title]
+the consumer union
+
+[pw.money.c4.text]
+People who shop together and ask for the same thing at the same time. Do what the Union asks, then tap "I did it". You sign in first, so each account counts once.
+
+[pw.money.link]
+how a boycott works →
+
+# Your receipts
+
+[pw.receipts.kicker]
+your receipts
+
+[pw.receipts.title]
+keep the receipts, and show them
+
+[pw.receipts.body]
+A boycott is only as strong as its proof. billy keeps the record. You choose what to share.
+
+[pw.receipts.c1.title]
+post your proof
+
+[pw.receipts.c1.text]
+From any boycott, make a card for social media or a group chat: the boycott, your switch, a goal that was met, or an ask you sent. billy never posts for you, and your name, place and amounts are never on the card.
+
+[pw.receipts.c2.title]
+the group's receipt
+
+[pw.receipts.c2.text]
+billy adds up what members spent at the company in the last 30 days against the 30 days before, from the receipts they logged and the banks they linked. Nothing shows until at least five people are counted.
+
+[pw.receipts.c3.title]
+our receipts too
+
+[pw.receipts.c3.text]
+Every fact in billy shows its source and the date it was checked. If something's wrong, tell us. The corrections page says what we changed.
+
+[pw.receipts.c4.title]
+counts you can trust
+
+# Checked Dec 2 in the code: pledge_count counts only members whose tier is not
+# 'observer' (recompute_pledge_activation, migration 142), and a trigger keeps
+# every account made without signing up at 'observer' (migration 120).
+[pw.receipts.c4.text]
+A boycott's pledge count only includes people who made an account. Using billy without one is fine; it just doesn't add to the count. That stops anyone padding it in seconds.
+
+[pw.receipts.link]
+corrections →
+
+# Your time
+
+[pw.time.kicker]
+your time
+
+[pw.time.title]
+social media boycotts
+
+[pw.time.body]
+Apps paid for by ads make money from your attention. You can leave with your eyes, not just your wallet.
+
+[pw.time.c1.title]
+boycott with your attention
+
+[pw.time.c1.text]
+A boycott can name a company that sells your attention to advertisers. Where the company's own filings give a figure, billy shows what that time is worth to it, with the sum shown.
+
+[pw.time.c2.title]
+see your own time
+
+[pw.time.c2.text]
+In Simple billy, press and hold the scan button to read a Screen Time screenshot. billy shows your hours next to the company that owns each app. It stays on your phone, and nothing is kept.
+
+[pw.time.c3.title]
+a social media blackout
+
+[pw.time.c3.text]
+One day a month when we go quiet together, and a shared count of the time we took back. Totals only, never one person's screen time.
+
+# Your voice
+
+[pw.voice.kicker]
+your voice
+
+[pw.voice.title]
+the people you elect, on speed dial
+
+[pw.voice.body]
+Calling, writing and signing petitions put pressure on the people we elect. billy and parley take the hunting out of it, so more of us do it at once.
+
+[pw.voice.c1.title]
+call your representative
+
+[pw.voice.c1.text]
+billy finds your MP, or your members of Congress in the US. One tap opens your phone's dialer with their office number, and you press call. For an MP, billy also shows the lobbying meetings and calls filed with Canada's Registry of Lobbyists by companies billy follows.
+
+[pw.voice.c2.title]
+ask someone who can act
+
+[pw.voice.c2.text]
+A boycott can name the people with a say over a company: your pension plan, your credit union, your MP. billy gives you the facts and their sources. You write it in your own words, send it however you like, and tap "I sent it" so it counts.
+
+[pw.voice.c3.title]
+the speed dial protocol
+
+[pw.voice.c3.text]
+One neighbour writes a petition or a letter to an official and shares it with the neighbourhood. Everyone else can sign, call or write in one tap. The count shows once five have signed, and your name goes on the copy that's handed in only if you choose.
+
+# Change this to "in parley now" once parley's next update is in the stores.
+[pw.voice.c3.tag]
+in parley's next update
+
+[pw.voice.c4.title]
+follow the public money
+
+[pw.voice.c4.text]
+billy shows which companies hold Canada's federal government contracts, and how much, from the government's own open data. US contracts are partly loaded. Turn on Show everything in Settings to find it.
+
+# Asking for what's missing
+
+[pw.ask.kicker]
+asking for what's missing
+
+[pw.ask.title]
+say what you'd buy if someone near you made it
+
+[pw.ask.body]
+When enough neighbours want the same thing, that's a reason for someone local to make it, sell it or fix it.
+
+[pw.ask.c1.title]
+your list and your wish list
+
+[pw.ask.c1.text]
+Keep your shopping list in billy and see who owns each thing, with a local swap where there is one. Add what you wish you could buy closer to home.
+
+[pw.ask.c2.title]
+share what you want, as totals
+
+[pw.ask.c2.text]
+Switch on sharing, and local businesses and people starting one see what neighbours are looking for, like "people nearby want a repair shop". Totals only, never what one person bought, and nothing until five people are counted. Off until you turn it on.
+
+[pw.ask.c3.title]
+for local businesses
+
+[pw.ask.c3.text]
+A local, independent or co-op business can claim its listing in billy for free and tell its own story. Paying never moves anyone up or down.
+
+[pw.ask.link]
+claim your listing →
+
+# Deciding together
+
+[pw.decide.kicker]
+deciding together
+
+[pw.decide.title]
+find what the whole room agrees on
+
+[pw.decide.body]
+Most votes pick a winner and leave everyone else out. Both apps use the idea behind pol.is: anyone adds a short statement, and everyone answers agree, disagree or pass, one at a time. What people agree on rises to the top.
+
+[pw.decide.c1.title]
+what would bring you back
+
+[pw.decide.c1.text]
+On a boycott, members suggest asks of the company and answer agree, disagree or pass. The asks every group agrees on show first. The boycott's demand stays with the people who called it.
+
+[pw.decide.c3.title]
+next month's boycott
+
+[pw.decide.c3.text]
+When a vote is open, help pick next month's boycott, or put your own idea forward for everyone to answer. The result is advice to the people who set it.
+
+[pw.decide.c4.title]
+your neighbourhood's questions
+
+[pw.decide.c4.text]
+People who vote alike land near each other, so you can see the real groups instead of guessing. What bridges them is what carries.
+
+[pw.decide.link]
+how parley finds common ground →
+
+# parley's regenerative economy
+
+[pw.regen.kicker]
+parley's regenerative economy
+
+[pw.regen.title]
+build what's missing, together
+
+[pw.regen.body]
+Extractive companies take money out of a place. When there's nowhere closer to buy, parley is where neighbours take stock, decide, and build it themselves.
+
+[pw.regen.c1.title]
+take stock of your place
+
+[pw.regen.c1.text]
+Grade where you live on care, money, trust, skills, nature, culture, spirit and agency. Nothing shows until five neighbours have graded.
+
+[pw.regen.c2.title]
+the commons near you
+
+[pw.regen.c2.text]
+Repair shops, makerspaces, bike repair, second-hand and refill, on one map. Buy once, and get it fixed.
+
+[pw.regen.c3.title]
+talk without the algorithm
+
+[pw.regen.c3.text]
+parley's Social runs on Bluesky, an open network. Your account isn't locked in: leave parley and it comes with you.
+
+[pw.regen.c4.title]
+fund it together
+
+[pw.regen.c4.text]
+Neighbours can link a fundraiser for something they're building. Giving happens outside parley: it never holds or touches the money, and paying never buys a bigger say.
+
+[pw.regen.c5.title]
+name what your place needs
+
+[pw.regen.c5.text]
+A tool library, a community fridge, a repair night. Name it, and neighbours can back it or offer a skill to build it.
+
+[pw.regen.c6.title]
+town to town
+
+[pw.regen.c6.text]
+Neighbourhoods back each other's petitions, share what worked, and help where help is needed.
+
+[pw.regen.link]
+dig deeper into parley →
+
+# It's worked before. Each line is from the Oct 20 2026 fact check
+# (data/research/2026-10-20_cultural_lens/peoples_levers_fact_check.md),
+# without numbers that only a news story backs.
+
+[pw.past.kicker]
+it's worked before
+
+[pw.past.title]
+people have done this before
+
+[pw.past.body]
+None of this is new. Here are six times people used what they had, together. Each one links to where we read it.
+
+[pw.past.h1.title]
+stop buying
+
+[pw.past.h1.text]
+Black residents of Montgomery, Alabama stayed off the city buses from Dec 5, 1955, to Dec 20, 1956. A carpool got people to work.
+
+[pw.past.h1.src]
+Stanford King Institute
+
+[pw.past.h2.title]
+a day off
+
+[pw.past.h2.text]
+On Oct 24, 1975, organisers estimate 90% of women in Iceland stopped work for the day.
+
+[pw.past.h2.src]
+Women's History Archives, Iceland
+
+[pw.past.h3.title]
+move your money
+
+[pw.past.h3.text]
+In February 2017, Seattle's council voted to limit the city's contracts with Wells Fargo. The city's letter cites enforcement actions against the bank; the bill's author cited the Dakota Access pipeline.
+
+[pw.past.h3.src]
+City of Seattle letter to Wells Fargo, Mar 10 2017
+
+[pw.past.h3.src2]
+Councilmember Sawant, Feb 8 2017
+
+[pw.past.h4.title]
+your data
+
+[pw.past.h4.text]
+On Apr 4, 2023, a Dutch appeals court ordered Uber to explain how it uses drivers' personal data in their pay and work. Drivers brought the case, backed by Worker Info Exchange, a data trust.
+
+[pw.past.h4.src]
+TechCrunch, April 2023
+
+[pw.past.h5.title]
+build it together
+
+[pw.past.h5.text]
+In April 1959, Inuit hunters at George River in northern Quebec started a co-op of their own. Inuit own and run co-ops today.
+
+[pw.past.h5.src]
+The Canadian Encyclopedia
+
+[pw.past.h6.title]
+across borders
+
+[pw.past.h6.text]
+On May 15, 2013, after the Rana Plaza collapse in Bangladesh, global brands and unions signed the Bangladesh Accord on factory safety.
+
+[pw.past.h6.src]
+International Accord
+
+[pw.past.note]
+Sources read October 20 and December 3, 2026.
+
+# The end of the page
+
+[pw.end.title]
+Start with one thing you bought this week.
+
+[pw.end.body]
+Look it up in billy. If there's somewhere closer, switch. If there isn't, take it to your neighbours in parley.
+
+
+# ---------------- the freedom page ----------------
+
+# --- panel ---
+[fd.panel.x]
+Close
+
+
+# --- kicker ---
+[v2.kicker]
+Freedom and Dignity
+
+
+# --- thesis ---
+[v2.thesis.h1]
+Make Real Life Great Again.
+
+
+# --- header ---
+[fd.header.jlab]
+Jason's words
+
+
+# --- thesis ---
+[v2.thesis.sub]
+But this time for everybody, not just a few. Reverse the Struggle one move at a time. Collective Action for Human Dignity and Worth.
+
+
+# --- header ---
+[fd.header.jump]
+See the two paths ↓
+
+[fd.header.hint]
+Tap a step on the hill, or any number below, to read deeper, see the source, disagree or add a study.
+
+
+# --- struggle ---
+[fd.struggle.n]
+Step 1, the base
+
+[fd.struggle.h2]
+Struggle
+
+[fd.struggle.jlab]
+Jason's words
+
+
+# --- lead ---
+[struggle.lead]
+Time goes on and agency keeps diminishing. The basics keep taking more of our pay, our time, our health and our public money. In Canada, in the US, and across the world.
+
+
+# --- m_mani ---
+[v2.m_mani.ctag]
+US and India
+
+[v2.m_mani.big]
+Money worry
+
+[v2.m_mani.text]
+When poorer people were asked to think about money, they did worse on thinking tests; better-off people did not. The same farmers in India thought less clearly before harvest, when money was tight, than after.
+
+[v2.m_mani.src-text]
+Science, 2013
+
+[v2.m_mani.mark]
+Peer reviewed
+
+[v2.m_mani.tk]
+Disagree?
+
+[v2.m_mani.tk.2]
+Add a study
+
+
+# --- struggle ---
+[fd.struggle.h3]
+Prices, October 2020 to October 2026
+
+
+# --- m_prices_ca ---
+[v2.m_prices_ca.ctag]
+Canada
+
+[v2.m_prices_ca.big]
++31.9% vs +23.9%
+
+[v2.m_prices_ca.text]
+Groceries (food bought in stores) against all prices, October 2020 to October 2026.
+
+[v2.m_prices_ca.src-text]
+Statistics Canada, 2026
+
+[v2.m_prices_ca.mark]
+Official, our math
+
+[v2.m_prices_ca.tk]
+Disagree?
+
+[v2.m_prices_ca.tk.2]
+Add a study
+
+
+# --- m_prices_us ---
+[v2.m_prices_us.ctag]
+United States
+
+[v2.m_prices_us.big]
++28.2% vs +29.6%
+
+[v2.m_prices_us.text]
+Groceries (food bought at home) against all prices, October 2020 to October 2026.
+
+[v2.m_prices_us.src-text]
+US Bureau of Labor Statistics, 2026
+
+[v2.m_prices_us.mark]
+Official, our math
+
+[v2.m_prices_us.tk]
+Disagree?
+
+[v2.m_prices_us.tk.2]
+Add a study
+
+
+# --- struggle ---
+[fd.struggle.h3.2]
+Children below half the typical household income
+
+
+# --- m_pov_ca ---
+[v2.m_pov_ca.ctag]
+Canada
+
+[v2.m_pov_ca.big]
+Under 10%
+
+[v2.m_pov_ca.text]
+Of children in Canada live below half the middle (median) household income, after taxes and benefits and adjusted for household size (2021). The OECD average is 12.2%.
+
+[v2.m_pov_ca.src-text]
+OECD, child poverty
+
+[v2.m_pov_ca.mark]
+Official (OECD)
+
+[v2.m_pov_ca.tk]
+Disagree?
+
+[v2.m_pov_ca.tk.2]
+Add a study
+
+
+# --- m_pov_us ---
+[v2.m_pov_us.ctag]
+United States
+
+[v2.m_pov_us.big]
+Over 20%
+
+[v2.m_pov_us.text]
+Of children in the US live below half the middle (median) household income, after taxes and benefits and adjusted for household size (2022). The OECD average is 12.2%.
+
+[v2.m_pov_us.src-text]
+OECD, child poverty
+
+[v2.m_pov_us.mark]
+Official (OECD)
+
+[v2.m_pov_us.tk]
+Disagree?
+
+[v2.m_pov_us.tk.2]
+Add a study
+
+
+# --- struggle ---
+[fd.struggle.against-text]
+The US Census Bureau's official child poverty rate hit a record low of 13.4% in 2025. Where a country has no matching figure, the card says so.
+
+[fd.struggle.b]
+What cuts against this
+
+
+# --- theft ---
+[fd.theft.n]
+Step 2
+
+[fd.theft.h2]
+Theft
+
+[v2.theft.lead]
+The richest fifth in Canada and the richest tenth in the US hold most of the wealth.
+
+
+# --- t_inv ---
+[v2.t_inv.ctag]
+United States
+
+[v2.t_inv.big]
+10×
+
+[v2.t_inv.text]
+Children from the richest 1% of US families were ten times as likely to grow up to be inventors as children from families below the middle.
+
+[v2.t_inv.src-text]
+Quarterly Journal of Economics, 2019
+
+[v2.t_inv.mark]
+Peer reviewed
+
+[v2.t_inv.tk]
+Disagree?
+
+[v2.t_inv.tk.2]
+Add a study
+
+
+# --- theft ---
+[fd.theft.h3]
+Who holds the wealth
+
+
+# --- t_w_ca ---
+[v2.t_w_ca.ctag]
+Canada
+
+[v2.t_w_ca.big]
+3.0%
+
+[v2.t_w_ca.text]
+Of household wealth held by the poorest 40% of households, end of 2025. The richest fifth held 65.7%.
+
+[v2.t_w_ca.src-text]
+Statistics Canada, 2026
+
+[v2.t_w_ca.mark]
+Official, our math
+
+[v2.t_w_ca.tk]
+Disagree?
+
+[v2.t_w_ca.tk.2]
+Add a study
+
+
+# --- t_w_us ---
+[v2.t_w_us.ctag]
+United States
+
+[v2.t_w_us.big]
+2.4%
+
+[v2.t_w_us.text]
+Of household wealth held by the poorest half of US households, end of 2025. The richest 10% held 68.3% (our math), a narrower group than Canada's richest fifth.
+
+[v2.t_w_us.src-text]
+Federal Reserve, 2026
+
+[v2.t_w_us.mark]
+Official, our math
+
+[v2.t_w_us.tk]
+Disagree?
+
+[v2.t_w_us.tk.2]
+Add a study
+
+
+# --- theft ---
+[fd.theft.h3.2]
+Who gets heard (different measures)
+
+
+# --- t_lob_ca ---
+[v2.t_lob_ca.ctag]
+Canada
+
+[v2.t_lob_ca.big]
+1,282 to 15
+
+[v2.t_lob_ca.text]
+Reports of meetings with federal officials, 1 Jan 2025 to 16 Oct 2026: nine oil and gas groups, then three geothermal companies. It counts reports, not dollars, and not people.
+
+[v2.t_lob_ca.src-text]
+Commissioner of Lobbying, open data
+
+[v2.t_lob_ca.mark]
+Official records, our count
+
+[v2.t_lob_ca.tk]
+Disagree?
+
+[v2.t_lob_ca.tk.2]
+Add a study
+
+
+# --- t_lob_us ---
+[v2.t_lob_us.ctag]
+United States
+
+[v2.t_lob_us.big]
+Over $2 billion
+
+[v2.t_lob_us.text]
+Spent lobbying on US climate change legislation, 2000 to 2016: 3.9% of all lobbying spending. The author writes that spending by fossil fuel and transportation corporations, utilities and their trade associations "dwarf those of environmental organizations and renewable energy corporations". Dollars, not report counts: a different measure from Canada's.
+
+[v2.t_lob_us.src-text]
+Climatic Change, 2018
+
+[v2.t_lob_us.mark]
+Peer reviewed
+
+[v2.t_lob_us.tk]
+Disagree?
+
+[v2.t_lob_us.tk.2]
+Add a study
+
+
+# --- theft ---
+[fd.theft.h3.3]
+Who pays tax
+
+[fd.theft.ctag]
+Canada
+
+[fd.theft.p]
+No matching Canadian figure yet.
+
+
+# --- t_tax_us ---
+[v2.t_tax_us.ctag]
+United States
+
+[v2.t_tax_us.big]
+About 14%
+
+[v2.t_tax_us.text]
+Of the worldwide pretax profit they reported: what large profitable US corporations paid in federal income tax, 2008 to 2012. In 2012, 19.5% paid none.
+
+[v2.t_tax_us.src-text]
+US Government Accountability Office, 2016
+
+[v2.t_tax_us.mark]
+Official
+
+[v2.t_tax_us.tk]
+Disagree?
+
+[v2.t_tax_us.tk.2]
+Add a study
+
+
+# --- theft ---
+[fd.theft.h3.4]
+Grocers' profits
+
+
+# --- t_groc_ca ---
+[v2.t_groc_ca.ctag]
+Canada
+
+[v2.t_groc_ca.big]
+$2.4B → $3.6B
+
+[v2.t_groc_ca.text]
+Profits of Canada's three largest grocers, 2019 to 2022, across everything they sell (pharmacy and other non-food too), not food alone. Their food gross margins rose "by one or two percentage points since 2017", roughly $1 to $2 on each $100 spent on groceries.
+
+[v2.t_groc_ca.src-text]
+Competition Bureau, 2023
+
+[v2.t_groc_ca.mark]
+Official (a regulator)
+
+[v2.t_groc_ca.tk]
+Disagree?
+
+[v2.t_groc_ca.tk.2]
+Add a study
+
+
+# --- theft ---
+[fd.theft.ctag.2]
+United States
+
+[fd.theft.p.2]
+No matching US figure yet.
+
+[fd.theft.h3.5]
+Who sells your attention
+
+
+# --- t_ads ---
+[v2.t_ads.ctag]
+United States
+
+[v2.t_ads.big]
+97.6%
+
+[v2.t_ads.text]
+Of a large social media company's 2025 revenue came from advertising. Its own filing lists "decreases in user engagement, including time spent on our products" among the factors that can hurt its advertising revenue.
+
+[v2.t_ads.src-text]
+Company filing, 2026
+
+[v2.t_ads.mark]
+Company filing, our math
+
+[v2.t_ads.tk]
+Disagree?
+
+[v2.t_ads.tk.2]
+Add a study
+
+
+# --- t_habit ---
+[v2.t_habit.ctag]
+United States
+
+[v2.t_habit.big]
+About 31%
+
+[v2.t_habit.text]
+Of social media use, in the authors' model, comes from self-control problems. The model was fitted to a randomized trial.
+
+[v2.t_habit.src-text]
+American Economic Review, 2022
+
+[v2.t_habit.mark]
+Peer reviewed, a model
+
+[v2.t_habit.tk]
+Disagree?
+
+[v2.t_habit.tk.2]
+Add a study
+
+
+# --- theft ---
+[fd.theft.slab]
+Our argument, not yet tested
+
+[fd.theft.p.3]
+We reach for our phones more when we're struggling, and that's what they sell.
+
+[fd.theft.cut]
+What cuts against it: the US Census Bureau's official child poverty rate (children under 18) hit a record low of 13.4% in 2025.
+
+[fd.theft.slab.2]
+Jason's words
+
+[fd.theft.p.4]
+AI companies training on human data without permission is theft.
+
+
+# --- t_bartz ---
+[fd.theft.cut.2]
+The companies' side: training on human work is fair use, and some judges have agreed. The cases are still being fought.
+
+[fd.theft.against-text]
+In Canada the richest fifth's share was 68.9% in 2010, so it has not kept growing here. "Theft" is about who sets the terms. billy does not call any named company a thief.
+
+[fd.theft.b]
+What cuts against this
+
+
+# --- cost ---
+[fd.cost.n]
+What it costs us
+
+[fd.cost.h2]
+The cost
+
+[v2.cost.lead]
+Reading is falling in the US, and fastest for the weakest readers. Our argument: a struggling mind can't do its best learning. The cards show the fall, not its cause.
+
+
+# --- c_weak ---
+[v2.c_weak.ctag]
+United States
+
+[v2.c_weak.big]
+332
+
+[v2.c_weak.text]
+Reading score of America's weakest tenth of 15-year-olds in 2025, down from 356 in 2022. The strongest tenth held steady (648 to 644, not a significant change).
+
+[v2.c_weak.src-text]
+PISA 2025, US data
+
+[v2.c_weak.mark]
+Official
+
+[v2.c_weak.tk]
+Disagree?
+
+[v2.c_weak.tk.2]
+Add a study
+
+
+# --- cost ---
+[fd.cost.h3]
+15-year-olds reading below the baseline, 2025
+
+
+# --- c_base_ca ---
+[v2.c_base_ca.ctag]
+Canada
+
+[v2.c_base_ca.big]
+21.8%
+
+[v2.c_base_ca.text]
+Of Canadian 15-year-olds read below Level 2 in the PISA reading test in 2025.
+
+[v2.c_base_ca.src-text]
+PISA 2025, NCES data
+
+[v2.c_base_ca.mark]
+Official
+
+[v2.c_base_ca.tk]
+Disagree?
+
+[v2.c_base_ca.tk.2]
+Add a study
+
+
+# --- c_base_us ---
+[v2.c_base_us.ctag]
+United States
+
+[v2.c_base_us.big]
+25.7%
+
+[v2.c_base_us.text]
+Of 15-year-olds read below Level 2 in the PISA reading test in 2025.
+
+[v2.c_base_us.src-text]
+PISA 2025, US data
+
+[v2.c_base_us.mark]
+Official
+
+[v2.c_base_us.tk]
+Disagree?
+
+[v2.c_base_us.tk.2]
+Add a study
+
+
+# --- cost ---
+[fd.cost.h3.2]
+What lead costs our minds (different measures)
+
+
+# --- c_lead_ca ---
+[v2.c_lead_ca.ctag]
+Canada
+
+[v2.c_lead_ca.big]
+$1.5–9.4 billion
+
+[v2.c_lead_ca.text]
+A year in lost lifetime earnings from lead's harm to young children's minds: Health Canada's estimate (present value, 2010 dollars).
+
+[v2.c_lead_ca.src-text]
+Health Canada, 2013
+
+[v2.c_lead_ca.mark]
+Official, a model
+
+[v2.c_lead_ca.tk]
+Disagree?
+
+[v2.c_lead_ca.tk.2]
+Add a study
+
+
+# --- c_lead_us ---
+[v2.c_lead_us.ctag]
+United States
+
+[v2.c_lead_us.big]
+824 million
+
+[v2.c_lead_us.text]
+IQ points researchers estimate lead cost Americans alive in 2015.
+
+[v2.c_lead_us.src-text]
+PNAS, 2022
+
+[v2.c_lead_us.mark]
+Peer reviewed, a model
+
+[v2.c_lead_us.tk]
+Disagree?
+
+[v2.c_lead_us.tk.2]
+Add a study
+
+
+# --- c_lead_w ---
+[v2.c_lead_w.ctag]
+Worldwide
+
+[v2.c_lead_w.big]
+US$6.0 trillion
+
+[v2.c_lead_w.text]
+What lead cost the world in 2019, 6.9% of world GDP. 23% of it is lost future income from lower IQ; 77% is a value put on adult heart deaths.
+
+[v2.c_lead_w.src-text]
+Lancet Planetary Health, 2023
+
+[v2.c_lead_w.mark]
+Peer reviewed, a model
+
+[v2.c_lead_w.tk]
+Disagree?
+
+[v2.c_lead_w.tk.2]
+Add a study
+
+
+# --- c_green_dk ---
+[v2.c_green_dk.ctag]
+Denmark
+
+[v2.c_green_dk.big]
+up to 55%
+
+[v2.c_green_dk.text]
+Higher risk of some psychiatric disorders later, for Danish children raised with the least green space near home, against those with the most. About a million people followed.
+
+[v2.c_green_dk.src-text]
+PNAS, 2019
+
+[v2.c_green_dk.mark]
+Peer reviewed
+
+[v2.c_green_dk.tk]
+Disagree?
+
+[v2.c_green_dk.tk.2]
+Add a study
+
+
+# --- cost ---
+[fd.cost.h3.3]
+Who lives with less green
+
+
+# --- c_green_ca ---
+[v2.c_green_ca.ctag]
+Canada
+
+[v2.c_green_ca.big]
+0.40–0.43 vs 0.46–0.47
+
+[v2.c_green_ca.text]
+Greenery around home in Canadian cities was lower for immigrants, some visible-minority groups, lower-income households and tenants than for higher-income households and White non-immigrants.
+
+[v2.c_green_ca.src-text]
+Statistics Canada Health Reports, 2021
+
+[v2.c_green_ca.mark]
+Official
+
+[v2.c_green_ca.tk]
+Disagree?
+
+[v2.c_green_ca.tk.2]
+Add a study
+
+
+# --- c_green_us ---
+[v2.c_green_us.ctag]
+United States
+
+[v2.c_green_us.big]
+0.36 vs 0.47
+
+[v2.c_green_us.text]
+Greenery in 2010 in US neighbourhoods the 1930s lending maps marked "hazardous", against those marked best. Raw averages; comparing like with like, the gap is smaller.
+
+[v2.c_green_us.src-text]
+Environmental Health Perspectives, 2021
+
+[v2.c_green_us.mark]
+Peer reviewed
+
+[v2.c_green_us.tk]
+Disagree?
+
+[v2.c_green_us.tk.2]
+Add a study
+
+
+# --- cost ---
+[fd.cost.sub3]
+AI: the snake eating its tail
+
+[fd.cost.slab]
+Jason's argument
+
+[fd.cost.p]
+AI has already scraped the whole internet, and the internet is just getting more sloppy every day. A snake eating its own tail. People stuck in menial jobs give it less new human work.
+
+
+# --- c_shum ---
+[v2.c_shum.ctag]
+Worldwide
+
+[v2.c_shum.big]
+Each round worse
+
+[v2.c_shum.text]
+AI trained on AI-made text gets worse each round: "indiscriminate use of model-generated content in training causes irreversible defects". The authors add that real human data will be "increasingly valuable".
+
+[v2.c_shum.src-text]
+Nature, 2024
+
+[v2.c_shum.mark]
+Peer reviewed
+
+[v2.c_shum.tk]
+Disagree?
+
+[v2.c_shum.tk.2]
+Add a study
+
+
+# --- c_so ---
+[v2.c_so.ctag]
+Worldwide
+
+[v2.c_so.big]
+−25%
+
+[v2.c_so.text]
+Activity on Stack Overflow, where programmers answer each other's questions, within six months of ChatGPT's release, against forums where ChatGPT was hard to get. The authors call it "a lower bound".
+
+[v2.c_so.src-text]
+PNAS Nexus, 2024
+
+[v2.c_so.mark]
+Peer reviewed
+
+[v2.c_so.tk]
+Disagree?
+
+[v2.c_so.tk.2]
+Add a study
+
+
+# --- c_mit ---
+[v2.c_mit.ctag]
+United States
+
+[v2.c_mit.big]
+Weakest
+
+[v2.c_mit.text]
+Brain connectivity of people writing essays with ChatGPT, against search-engine users and people writing on their own. AI users "struggled to accurately quote their own work".
+
+[v2.c_mit.src-text]
+MIT Media Lab, 2025
+
+[v2.c_mit.mark]
+Early study, not peer reviewed
+
+[v2.c_mit.tk]
+Disagree?
+
+[v2.c_mit.tk.2]
+Add a study
+
+
+# --- cost ---
+[fd.cost.cut]
+What cuts against it: a preprint found that keeping the real human data alongside AI-made data stops the collapse (Gerstgrasser and others, arXiv 2404.01413, 2024). So "AI needs new human work to keep coming" is our argument, not their finding.
+
+[fd.cost.against-text]
+None of these studies shows that struggle or phones caused the fall in reading. The AI brain-scan study is early and small. The green-space and time-in-nature facts show links, not proof.
+
+[fd.cost.b]
+What cuts against this
+
+
+# --- agency ---
+[fd.agency.n]
+Step 3
+
+[fd.agency.h2]
+Agency
+
+[v2.agency.lead]
+Canada and the US have changed course before. Here is the record.
+
+[fd.agency.hk]
+Power moving toward people (yellow, above the line) and away from them (black, below): moments from billy's public records, Canada and the US, 1935 to 2025
+
+[fd.agency.src-text]
+28 checked moments, each with its official source. Tap a dot to read it. A selection, not a count of everything.
+
+[fd.agency.mark]
+checked
+
+[fd.agency.h3]
+Health care and clean blood
+
+
+# --- a_sask ---
+[v2.a_sask.ctag]
+Canada
+
+[v2.a_sask.big]
+1962
+
+[v2.a_sask.text]
+Saskatchewan's public medical care law took effect on 1 July 1962, and most of the province's doctors went on strike for 23 days. Parks Canada's page quotes the nominator: by 1971 every province had a plan.
+
+[v2.a_sask.src-text]
+Parks Canada
+
+[v2.a_sask.mark]
+Official
+
+[v2.a_sask.tk]
+Disagree?
+
+[v2.a_sask.tk.2]
+Add a study
+
+
+# --- a_lead_us ---
+[v2.a_lead_us.ctag]
+United States
+
+[v2.a_lead_us.big]
+−78%
+
+[v2.a_lead_us.text]
+Average blood lead fell 78% (our math: 12.8 to 2.8 µg/dL), 1976-80 to 1988-91, while lead was removed from petrol and soldered cans. The paper says removing leaded petrol was the most likely main cause.
+
+[v2.a_lead_us.src-text]
+JAMA, 1994
+
+[v2.a_lead_us.mark]
+Peer reviewed, our math
+
+[v2.a_lead_us.tk]
+Disagree?
+
+[v2.a_lead_us.tk.2]
+Add a study
+
+
+# --- agency ---
+[fd.agency.h3.2]
+Union members, 2025
+
+
+# --- a_union_ca ---
+[v2.a_union_ca.ctag]
+Canada
+
+[v2.a_union_ca.big]
+28.5%
+
+[v2.a_union_ca.text]
+Of employees in Canada were union members in 2025.
+
+[v2.a_union_ca.src-text]
+Statistics Canada, 2026
+
+[v2.a_union_ca.mark]
+Official
+
+[v2.a_union_ca.tk]
+Disagree?
+
+[v2.a_union_ca.tk.2]
+Add a study
+
+
+# --- a_union_us ---
+[v2.a_union_us.ctag]
+United States
+
+[v2.a_union_us.big]
+10.0%
+
+[v2.a_union_us.text]
+Of US wage and salary workers were union members in 2025, about half the 20.1% of 1983.
+
+[v2.a_union_us.src-text]
+US Bureau of Labor Statistics, 2026
+
+[v2.a_union_us.mark]
+Official
+
+[v2.a_union_us.tk]
+Disagree?
+
+[v2.a_union_us.tk.2]
+Add a study
+
+
+# --- a_ozone ---
+[v2.a_ozone.ctag]
+Worldwide
+
+[v2.a_ozone.big]
+198
+
+[v2.a_ozone.text]
+Parties have joined the treaty that saved the ozone layer (as of 23 Oct 2026). Its fund approved US$4.49 billion to help poorer countries switch, to 2025.
+
+[v2.a_ozone.src-text]
+Ozone Secretariat
+
+[v2.a_ozone.mark]
+Official
+
+[v2.a_ozone.tk]
+Disagree?
+
+[v2.a_ozone.tk.2]
+Add a study
+
+
+# --- agency ---
+[fd.agency.sub3]
+Land, fire and power, on the record
+
+[fd.agency.cut]
+Each card says only what its record shows, and names the Nation where the source does.
+
+[fd.agency.h3.3]
+Fire on the land
+
+
+# --- a_bcburn ---
+[v2.a_bcburn.ctag]
+Canada
+
+[v2.a_bcburn.big]
+1,647 → 6,351 ha
+
+[v2.a_bcburn.text]
+Cultural and planned burning in BC grew almost fourfold, 2022 to 2025. First Nations led 23 of the 76 projects in 2025.
+
+[v2.a_bcburn.src-text]
+BC Wildfire Service, 2026
+
+[v2.a_bcburn.mark]
+Official, our math
+
+[v2.a_bcburn.tk]
+Disagree?
+
+[v2.a_bcburn.tk.2]
+Add a study
+
+
+# --- a_fire_w ---
+[v2.a_fire_w.ctag]
+Worldwide
+
+[v2.a_fire_w.big]
+79%
+
+[v2.a_fire_w.text]
+Of the applicable studies in a world review found more plant and animal life where Indigenous peoples tend the land with fire. Every study found the burning was done outside the season of fires that cannot be controlled.
+
+[v2.a_fire_w.src-text]
+PNAS, 2021
+
+[v2.a_fire_w.mark]
+Peer reviewed
+
+[v2.a_fire_w.tk]
+Disagree?
+
+[v2.a_fire_w.tk.2]
+Add a study
+
+
+# --- agency ---
+[fd.agency.h3.4]
+Land and water, run together
+
+
+# --- a_haida ---
+[v2.a_haida.ctag]
+Canada
+
+[v2.a_haida.big]
+Shared rule
+
+[v2.a_haida.text]
+The Haida Nation and Canada have managed Gwaii Haanas together, from mountaintops to the seafloor: more than 5,000 square kilometres of land and sea.
+
+[v2.a_haida.src-text]
+Parks Canada, 2018
+
+[v2.a_haida.mark]
+Official
+
+[v2.a_haida.tk]
+Disagree?
+
+[v2.a_haida.tk.2]
+Add a study
+
+
+# --- a_guardians ---
+[v2.a_guardians.ctag]
+Canada
+
+[v2.a_guardians.big]
+A quarter
+
+[v2.a_guardians.text]
+Of First Nations in Canada run Guardians programs, people paid to watch over their own land, water and ice. Over 230 projects were funded by January 2024.
+
+[v2.a_guardians.src-text]
+Environment and Climate Change Canada, 2023 and 2024
+
+[v2.a_guardians.mark]
+Official
+
+[v2.a_guardians.tk]
+Disagree?
+
+[v2.a_guardians.tk.2]
+Add a study
+
+
+# --- a_cleanpower ---
+[v2.a_cleanpower.ctag]
+Canada
+
+[v2.a_cleanpower.big]
+66 of 130
+
+[v2.a_cleanpower.text]
+Clean-power projects funded by one federal program have Indigenous owners: about half.
+
+[v2.a_cleanpower.src-text]
+Natural Resources Canada, 2026
+
+[v2.a_cleanpower.mark]
+Official
+
+[v2.a_cleanpower.tk]
+Disagree?
+
+[v2.a_cleanpower.tk.2]
+Add a study
+
+
+# --- agency ---
+[fd.agency.against-text]
+Union membership has fallen in both countries since its peak. Wins like these took years, laws and public money, not one push.
+
+[fd.agency.b]
+What cuts against this
+
+
+# --- freedom ---
+[fd.freedom.n]
+Step 4, the top
+
+[fd.freedom.h2]
+Freedom
+
+[v2.freedom.lead]
+Our argument: There is no excuse. Enough exists for everyone's needs to be met, and then tech can be our ally.
+
+[fd.freedom.slab]
+Jason's words
+
+[fd.freedom.p]
+There is no excuse for everyone's needs not being met.
+
+[fd.freedom.slab.2]
+Jason's words
+
+[fd.freedom.p.2]
+Tech should be an ally, not entertainment.
+
+[fd.freedom.slab.3]
+Jason's words
+
+[fd.freedom.p.3]
+Creativity should be done by humans, not robots.
+
+[fd.freedom.slab.4]
+Our argument
+
+[fd.freedom.p.4]
+Security has worth even when it produces nothing.
+
+
+# --- f_kallis ---
+[v2.f_kallis.ctag]
+Worldwide
+
+[v2.f_kallis.big]
+About $15,000
+
+[v2.f_kallis.text]
+A person a year (GDP, 2011 US purchasing-power dollars): where a 2025 review says the first seven UN Sustainable Development Goals are achieved under existing arrangements. It adds that gains in social outcomes are driven mainly by factors other than income, such as public health programmes and other public services.
+
+[v2.f_kallis.src-text]
+Lancet Planetary Health, 2025
+
+[v2.f_kallis.mark]
+Peer reviewed (an expert overview)
+
+[v2.f_kallis.tk]
+Disagree?
+
+[v2.f_kallis.tk.2]
+Add a study
+
+
+# --- f_kenya ---
+[v2.f_kenya.ctag]
+Kenya
+
+[v2.f_kenya.big]
+About $2.50
+
+[v2.f_kenya.text]
+Of local spending for every $1 of one-off cash (about US$1,000 each) given to over 10,500 poor households in 653 villages in rural Kenya. Average prices rose 0.1%. The authors saw no meaningful change in total labor supply among recipient households.
+
+[v2.f_kenya.src-text]
+Econometrica, 2022; corrected 2026
+
+[v2.f_kenya.mark]
+Peer reviewed
+
+[v2.f_kenya.tk]
+Disagree?
+
+[v2.f_kenya.tk.2]
+Add a study
+
+
+# --- f_ireland ---
+[v2.f_ireland.ctag]
+Ireland
+
+[v2.f_ireland.big]
+11 hours more
+
+[v2.f_ireland.text]
+A week on their art, for 2,000 artists picked at random to get €325 a week, against artists who weren't picked (the report calls the groups very similar). Fewer of them went without basics ("enforced deprivation"): almost 30%, against 50%.
+
+[v2.f_ireland.src-text]
+Irish government, 2025
+
+[v2.f_ireland.mark]
+Official evaluation
+
+[v2.f_ireland.tk]
+Disagree?
+
+[v2.f_ireland.tk.2]
+Add a study
+
+
+# --- f_doshi ---
+[v2.f_doshi.ctag]
+Online study
+
+[v2.f_doshi.big]
+More alike
+
+[v2.f_doshi.text]
+Writers given AI story ideas had stories rated more creative, most of all the less creative writers; the stories were more alike.
+
+[v2.f_doshi.src-text]
+Science Advances, 2024
+
+[v2.f_doshi.mark]
+Peer reviewed
+
+[v2.f_doshi.tk]
+Disagree?
+
+[v2.f_doshi.tk.2]
+Add a study
+
+
+# --- f_nature ---
+[v2.f_nature.ctag]
+England
+
+[v2.f_nature.big]
+2+ hours
+
+[v2.f_nature.text]
+In nature in the past week. In a survey of 19,806 people, those who spent at least two hours (as estimated from their answers) more often reported good health and high well-being than those who spent none.
+
+[v2.f_nature.src-text]
+Scientific Reports, 2019
+
+[v2.f_nature.mark]
+Peer reviewed
+
+[v2.f_nature.tk]
+Disagree?
+
+[v2.f_nature.tk.2]
+Add a study
+
+
+# --- freedom ---
+[fd.freedom.against-text]
+The $15,000 review is by advocates of one view. Kenya and Ireland are not Canada or the US. What works there has to be tried here.
+
+[fd.freedom.b]
+What cuts against this
+
+
+# --- road ---
+[fd.road.n]
+The road
+
+[v2.road.h2]
+Two paths
+
+[v2.road.lead]
+The path we're on, and the path we could be on. Same problems, two ways they can go. Each piece has been tried somewhere; some are models, and the card says which.
+
+[fd.road.text]
+THE PATH WE'RE ON
+
+[fd.road.text.2]
+THE PATH WE COULD BE ON
+
+
+# --- rows ---
+[v2.rows.lead]
+On the left, what official plans and scenarios show. On the right, what people have already built. Tap any number to read deeper.
+
+[fd.rows.h3]
+Disasters
+
+[fd.rows.b]
+The path we're on
+
+
+# --- r_dfaa ---
+[v2.r_dfaa.ctag]
+Canada
+
+[v2.r_dfaa.big]
+3.2 to 1
+
+[v2.r_dfaa.text]
+In Ottawa's 2026-27 plan, one disaster-aid line (the Disaster Financial Assistance Arrangements) is about 3.2 times the Disaster Mitigation and Adaptation Fund (our math: $1,106.9M / $350.0M).
+
+[v2.r_dfaa.src-text]
+Main Estimates 2026-27
+
+[v2.r_dfaa.mark]
+Official plan, our math
+
+[v2.r_dfaa.tk]
+Disagree?
+
+[v2.r_dfaa.tk.2]
+Add a study
+
+
+# --- r_cost ---
+[v2.r_cost.ctag]
+Canada
+
+[v2.r_cost.big]
+$3–8 billion
+
+[v2.r_cost.text]
+A year by 2030, "at a minimum": what climate impacts will cost the federal government, by its own estimate.
+
+[v2.r_cost.src-text]
+Government of Canada, 2026
+
+[v2.r_cost.mark]
+Official forecast
+
+[v2.r_cost.tk]
+Disagree?
+
+[v2.r_cost.tk.2]
+Add a study
+
+
+# --- rows ---
+[fd.rows.b.2]
+The path we could be on
+
+
+# --- r_nibs ---
+[v2.r_nibs.ctag]
+United States
+
+[v2.r_nibs.big]
+$6 and $11
+
+[v2.r_nibs.text]
+Saved for each $1: US federal disaster-prevention grants ($27 billion spent, about $160 billion saved), and adopting the latest building codes.
+
+[v2.r_nibs.src-text]
+National Institute of Building Sciences, 2019
+
+[v2.r_nibs.mark]
+A model (funded by federal agencies and private sponsors)
+
+[v2.r_nibs.tk]
+Disagree?
+
+[v2.r_nibs.tk.2]
+Add a study
+
+
+# --- r_strabo ---
+[v2.r_strabo.ctag]
+United States
+
+[v2.r_strabo.big]
+$3.73
+
+[v2.r_strabo.text]
+In benefits for each $1 spent reducing the fuel in forests, across the Western United States.
+
+[v2.r_strabo.src-text]
+Science, 2026
+
+[v2.r_strabo.mark]
+Peer reviewed
+
+[v2.r_strabo.tk]
+Disagree?
+
+[v2.r_strabo.tk.2]
+Add a study
+
+
+# --- rows ---
+[fd.rows.h3.2]
+Energy
+
+[fd.rows.b.3]
+The path we're on
+
+
+# --- r_cer ---
+[v2.r_cer.ctag]
+Canada
+
+[v2.r_cer.big]
+4.8–6.5 million
+
+[v2.r_cer.text]
+Barrels of crude oil a day Canada still produces in 2050, across all four of the energy regulator's scenarios, even its net-zero one (about 5 million).
+
+[v2.r_cer.src-text]
+Canada Energy Regulator, 2026
+
+[v2.r_cer.mark]
+Official forecast
+
+[v2.r_cer.tk]
+Disagree?
+
+[v2.r_cer.tk.2]
+Add a study
+
+
+# --- rows ---
+[fd.rows.b.4]
+The path we could be on
+
+
+# --- r_watay ---
+[v2.r_watay.ctag]
+Canada
+
+[v2.r_watay.big]
+51%
+
+[v2.r_watay.text]
+Of Wataynikaneyap Power, a transmission line connecting remote First Nations in northwestern Ontario, is owned by 24 First Nation communities.
+
+[v2.r_watay.src-text]
+Indigenous Services Canada, 2025
+
+[v2.r_watay.mark]
+Official
+
+[v2.r_watay.tk]
+Disagree?
+
+[v2.r_watay.tk.2]
+Add a study
+
+
+# --- r_germany ---
+[v2.r_germany.ctag]
+Germany
+
+[v2.r_germany.big]
+A quarter
+
+[v2.r_germany.text]
+Of the German solar capacity assigned to an operator type was run by households by September 2026.
+
+[v2.r_germany.src-text]
+Bundestag research service, 2026
+
+[v2.r_germany.mark]
+Official, our math
+
+[v2.r_germany.tk]
+Disagree?
+
+[v2.r_germany.tk.2]
+Add a study
+
+
+# --- rows ---
+[fd.rows.h3.3]
+Public money
+
+[fd.rows.b.5]
+The path we're on
+
+
+# --- r_debt ---
+[v2.r_debt.ctag]
+Canada
+
+[v2.r_debt.big]
+$60.2B vs $57.4B
+
+[v2.r_debt.text]
+In 2026-27 Ottawa projects paying more in interest on its debt ("public debt charges") than it sends the provinces for health care.
+
+[v2.r_debt.src-text]
+Budget 2026
+
+[v2.r_debt.mark]
+Official forecast
+
+[v2.r_debt.tk]
+Disagree?
+
+[v2.r_debt.tk.2]
+Add a study
+
+
+# --- rows ---
+[fd.rows.b.6]
+The path we could be on
+
+
+# --- r_paris ---
+[v2.r_paris.ctag]
+France
+
+[v2.r_paris.big]
+€768 million
+
+[v2.r_paris.text]
+Of city money Paris residents have voted into 1,345 projects since 2014.
+
+[v2.r_paris.src-text]
+Ville de Paris, 2024
+
+[v2.r_paris.mark]
+Official
+
+[v2.r_paris.tk]
+Disagree?
+
+[v2.r_paris.tk.2]
+Add a study
+
+
+# --- rows ---
+[fd.rows.h3.4]
+Our minds and AI
+
+[fd.rows.b.7]
+The path we're on
+
+
+# --- r_plain ---
+[v2.r_plain.ctag]
+Turkey
+
+[v2.r_plain.big]
++48%, then −17%
+
+[v2.r_plain.text]
+Nearly a thousand high-school maths students. While a plain AI helper was available, it raised practice grades 48%. When it was taken away, they scored 17% lower than students who never had it.
+
+[v2.r_plain.src-text]
+PNAS, 2025
+
+[v2.r_plain.mark]
+Peer reviewed
+
+[v2.r_plain.tk]
+Disagree?
+
+[v2.r_plain.tk.2]
+Add a study
+
+
+# --- rows ---
+[fd.rows.b.8]
+The path we could be on
+
+
+# --- r_tutor ---
+[v2.r_tutor.ctag]
+Turkey
+
+[v2.r_tutor.big]
+Largely avoided
+
+[v2.r_tutor.text]
+The loss, in the same trial, with a tutor version of the AI that had safeguards. The paper says: "These negative learning effects are largely mitigated by the safeguards in GPT Tutor." It adds: "we still do not observe a positive effect".
+
+[v2.r_tutor.src-text]
+PNAS, 2025
+
+[v2.r_tutor.mark]
+Peer reviewed
+
+[v2.r_tutor.tk]
+Disagree?
+
+[v2.r_tutor.tk.2]
+Add a study
+
+
+# --- r_harvard ---
+[v2.r_harvard.ctag]
+United States
+
+[v2.r_harvard.big]
+More, in less time
+
+[v2.r_harvard.text]
+Physics students taught by a purpose-built AI tutor learned significantly more, in less time, than in an active-learning class. The paper reports median learning gains "over double".
+
+[v2.r_harvard.src-text]
+Scientific Reports, 2025
+
+[v2.r_harvard.mark]
+Peer reviewed
+
+[v2.r_harvard.tk]
+Disagree?
+
+[v2.r_harvard.tk.2]
+Add a study
+
+
+# --- goath ---
+[road.goath]
+How we cross over
+
+
+# --- goatlead ---
+[road.goatlead]
+Our goat doesn't wait for permission. These are the tools in the pack, and you can use them today or soon.
+
+
+# --- goat ---
+[fd.goat.tn]
+1
+
+
+# --- tool0 ---
+[road.tool0.h]
+See who owns it
+
+[road.tool0.p]
+Scan what you buy. billy shows the company behind it, from public records, with the source and the date.
+
+
+# --- goat ---
+[fd.goat.app]
+billy
+
+[fd.goat.tn.2]
+2
+
+
+# --- tool1 ---
+[road.tool1.h]
+Spend somewhere better
+
+[road.tool1.p]
+billy shows local, independent and co-op places near you, so your money builds the road you want.
+
+
+# --- goat ---
+[fd.goat.app.2]
+billy
+
+[fd.goat.tn.3]
+3
+
+
+# --- tool2 ---
+[road.tool2.h]
+Boycott together
+
+[road.tool2.p]
+One company at a time, picked in the open. Everyone sees the count grow.
+
+
+# --- goat ---
+[fd.goat.app.3]
+billy
+
+[fd.goat.tn.4]
+4
+
+
+# --- tool3 ---
+[road.tool3.h]
+Decide together
+
+[road.tool3.p]
+Your group talks an idea through, hears the strongest case against it, and decides together.
+
+
+# --- goat ---
+[fd.goat.app.4]
+parley
+
+[fd.goat.tn.5]
+5
+
+
+# --- tool4 ---
+[road.tool4.h]
+Send one voice up
+
+[road.tool4.p]
+parley sends your group's ask to your MP or your member of Congress, as one voice.
+
+
+# --- goat ---
+[fd.goat.app.5]
+parley
+
+
+# --- regen ---
+[fd.regen.n]
+Where the road goes
+
+[fd.regen.jlab]
+Jason's words
+
+
+# --- h2 ---
+[regen.h2]
+Regeneration is more fruitful than extraction.
+
+
+# --- lead ---
+[regen.lead]
+If a relationship keeps you impoverished, insecure and exhausted, it's toxic. Our economy does that to most of us. It takes from our pay, our time, our minds and the land, then calls that growth. A regenerative economy builds back what it uses, so there is more left for the next people, not less.
+
+
+# --- regen ---
+[fd.regen.jlab.2]
+Our argument
+
+
+# --- p1 ---
+[regen.p1]
+Reconciliation is part of this road. Not only repairing the past, but making room again for the ways of knowing, governing and living that were pushed aside. When those are lost, all of us lose something, and no budget counts it.
+
+
+# --- regen ---
+[fd.regen.jlab.3]
+Our argument
+
+
+# --- p2 ---
+[regen.p2]
+That work belongs to Indigenous nations, led by them, on their own terms. No two Nations are the same. Their rights need no economic case. Where they choose to share what they know, the rest of us can learn, and stop taking.
+
+
+# --- proof ---
+[regen.proof]
+Beaches people made richer, and what taking them cost
+
+
+# --- g_clam ---
+[v2.g_clam.ctag]
+Canada
+
+[v2.g_clam.big]
+4 times
+
+[v2.g_clam.text]
+The butter clams on Quadra Island beaches with ancient rock-walled clam gardens, compared with beaches without walls. Over twice the littleneck clams too.
+
+[v2.g_clam.src-text]
+PLOS ONE, 2014
+
+[v2.g_clam.mark]
+Peer reviewed
+
+[v2.g_clam.tk]
+Disagree?
+
+[v2.g_clam.tk.2]
+Add a study
+
+
+# --- g_seal ---
+[v2.g_seal.ctag]
+Canada
+
+[v2.g_seal.big]
+−74%
+
+[v2.g_seal.text]
+The clam catch per digger on the K'ómoks First Nation's Seal Island fell 74% (the paper's own figure: 272 kg to 71 kg), 1942 to 1950, after a commercial clam industry took over BC beaches. The K'ómoks were refused leases.
+
+[v2.g_seal.src-text]
+Philosophical Transactions B, 2025
+
+[v2.g_seal.mark]
+Peer reviewed
+
+[v2.g_seal.tk]
+Disagree?
+
+[v2.g_seal.tk.2]
+Add a study
+
+
+# --- g_forest ---
+[v2.g_forest.ctag]
+Canada
+
+[v2.g_forest.big]
+150+ years
+
+[v2.g_forest.text]
+At old village sites in British Columbia, forest gardens still hold more kinds of plants, and more kinds of plant traits, than the forest around them, more than 150 years after people stopped managing them.
+
+[v2.g_forest.src-text]
+Ecology and Society, 2021
+
+[v2.g_forest.mark]
+Peer reviewed
+
+[v2.g_forest.tk]
+Disagree?
+
+[v2.g_forest.tk.2]
+Add a study
+
+
+# --- p3 ---
+[regen.p3]
+Every step on this hill was built by people, and people can build it differently. Reverse the struggle one move at a time.
+
+
+# --- close ---
+[regen.close]
+Make Real Life Great Again. This time for everybody.
+
+
+# --- regen ---
+[fd.regen.jump]
+Back to the top ↑
+
+
+# --- notes ---
+[fd.notes.h3]
+Every source on this page
+
+[fd.notes.p]
+Tap a source to open it, or "read more" to jump to its fact.
+
+[fd.notes.h3.2]
+This is a dialogue
+
+[fd.notes.p.2]
+Check our work, critique it, add to it. Every card has "Disagree?" and "Add a study". What you send goes by email to corrections@abilli.app, and a person reads it. Nothing on the page changes until a person checks it.
+
+[fd.notes.p-text]
+, argue with them, or send your own.
+
+[fd.notes.b]
+Have a better idea?
+
+[fd.notes.a]
+See the open list of ideas
+
+[fd.notes.p.3]
+Strength labels: peer reviewed (checked by other scientists before publishing), official (a government, regulator, court or UN body), official forecast (their projection, labelled theirs), our math (our arithmetic on numbers we read), early study (not yet peer reviewed; used for AI, a young field), company filing. Lines in black boxes are Jason's words or our argument, not findings.
+
+
+
+# ---------------- the ideas page ----------------
+
+# --- header ---
+[id.header.kicker-text]
+· Ideas
+
+[id.header.a]
+Freedom and Dignity
+
+[id.header.h1]
+Better ideas, out in the open.
+
+[id.header.lead]
+An open list of ideas for an economy that works for everybody. Each one shows where it has been tried, the strongest case against it, and where it stands.
+
+[id.header.li-text]
+Send an idea, a better version, or the strongest case against one.
+
+[id.header.span]
+1
+
+[id.header.li-text.2]
+A person checks the facts and the sources before anything goes up.
+
+[id.header.span.2]
+2
+
+[id.header.li-text.3]
+Coming next: billy members argue each idea out in parley and vote on the best version.
+
+[id.header.span.3]
+3
+
+[id.header.li-text.4]
+Coming next: ideas people adopt together go on the road to the future we could have.
+
+[id.header.span.4]
+4
+
+[id.header.btn]
+Send a better idea
+
+
+# --- health ---
+[id.health.h2]
+Health care for everyone, paid for together
+
+[id.health.h3]
+Where it's been tried
+
+[id.health.li-text]
+Saskatchewan's public medical care law took effect on 1 July 1962, and most of the province's doctors went on strike for 23 days. Parks Canada's page quotes the nominator: by 1971 every province had a plan.
+
+[id.health.fig]
+1962
+
+[id.health.where]
+Canada
+
+[id.health.src-text]
+· Official · Read at the source on Nov 14 2026
+
+[id.health.a]
+Parks Canada: The Saskatchewan doctors' strike
+
+[id.health.limit-text]
+The 1971 line is the nominator's text that Parks Canada quotes, not Parks Canada's own voice.
+
+[id.health.b]
+What the record doesn't show:
+
+[id.health.h3.2]
+The strongest case against
+
+[id.health.p]
+It met hard pushback: when Saskatchewan's plan began in 1962, most of the province's doctors went on strike for 23 days.
+
+[id.health.note]
+Our summary, from the records above.
+
+[id.health.h3.3]
+Where it stands
+
+[id.health.p.2]
+Tried in Saskatchewan, then across Canada. Not yet put to billy members.
+
+[id.health.btn]
+Make it better
+
+[id.health.btn.2]
+Argue against it
+
+
+# --- budget ---
+[id.budget.h2]
+Residents vote on part of their city's budget
+
+[id.budget.h3]
+Where it's been tried
+
+[id.budget.li-text]
+Of city money Paris residents have voted into 1,345 projects since 2014.
+
+[id.budget.fig]
+€768 million
+
+[id.budget.where]
+France
+
+[id.budget.src-text]
+· Official · Read at the source on Nov 22 2026
+
+[id.budget.a]
+Ville de Paris, participatory budget (Dec 12 2024)
+
+[id.budget.limit-text]
+The city reporting its own programme.
+
+[id.budget.b]
+What the record doesn't show:
+
+[id.budget.h3.2]
+The strongest case against
+
+[id.budget.p]
+It covers part of a budget, not all of it, and the record here is the city reporting on its own program.
+
+[id.budget.note]
+Our summary, from the records above.
+
+[id.budget.h3.3]
+Where it stands
+
+[id.budget.p.2]
+Tried in Paris since 2014. Not yet put to billy members.
+
+[id.budget.btn]
+Make it better
+
+[id.budget.btn.2]
+Argue against it
+
+
+# --- power ---
+[id.power.h2]
+Communities own their own power
+
+[id.power.h3]
+Where it's been tried
+
+[id.power.li-text]
+Of Wataynikaneyap Power, a transmission line connecting remote First Nations in northwestern Ontario, is owned by 24 First Nation communities.
+
+[id.power.fig]
+51%
+
+[id.power.where]
+Canada
+
+[id.power.src-text]
+· Official · Read Dec 4 2026
+
+[id.power.a]
+Indigenous Services Canada, news release, Jan 29 2025
+
+[id.power.limit-text]
+A government news release about a project it helped fund.
+
+[id.power.b]
+What the record doesn't show:
+
+[id.power.li-text.2]
+Clean-power projects funded by one federal program have Indigenous owners: about half.
+
+[id.power.fig.2]
+66 of 130
+
+[id.power.where.2]
+Canada
+
+[id.power.src-text.2]
+· Official · Read Nov 23 2026
+
+[id.power.a.2]
+Natural Resources Canada, Smart Renewables and Electrification Pathways program
+
+[id.power.limit-text.2]
+One program. The page does not define "ownership" by share size.
+
+[id.power.b.2]
+What the record doesn't show:
+
+[id.power.li-text.3]
+Of the German solar capacity assigned to an operator type was run by households by September 2026.
+
+[id.power.fig.3]
+A quarter
+
+[id.power.where.3]
+Germany
+
+[id.power.src-text.3]
+· Official, our math · Read Nov 27 2026
+
+[id.power.a.3]
+German Bundestag research service (Oct 2026)
+
+[id.power.limit-text.3]
+Energy companies run more (about 38%), and the count is of operators, not owners.
+
+[id.power.b.3]
+What the record doesn't show:
+
+[id.power.h3.2]
+The strongest case against
+
+[id.power.p]
+Others still own a big share: energy companies run more German solar than households do (our math, and it counts operators, not owners), and other investors own the rest of the Wataynikaneyap line.
+
+[id.power.note]
+Our summary, from the records above.
+
+[id.power.h3.3]
+Where it stands
+
+[id.power.p.2]
+Tried in northwestern Ontario, in projects funded by one federal program in Canada (66 of 130), and in Germany. Not yet put to billy members.
+
+[id.power.btn]
+Make it better
+
+[id.power.btn.2]
+Argue against it
+
+
+# --- prevent ---
+[id.prevent.h2]
+Spend to prevent disasters, not only to clean up after
+
+[id.prevent.h3]
+Where it's been tried
+
+[id.prevent.li-text]
+In Ottawa's 2026-27 plan, one disaster-aid line (the Disaster Financial Assistance Arrangements) is about 3.2 times the Disaster Mitigation and Adaptation Fund (our math: $1,106.9M / $350.0M).
+
+[id.prevent.fig]
+3.2 to 1
+
+[id.prevent.where]
+Canada
+
+[id.prevent.src-text]
+· Official plan, our math · Read Nov 29 2026
+
+[id.prevent.a]
+Treasury Board, Main Estimates 2026-27
+
+[id.prevent.limit-text]
+The fund is one prevention line, not all prevention. 2024-25 is money spent, 2026-27 is a plan.
+
+[id.prevent.b]
+What the record doesn't show:
+
+[id.prevent.li-text.2]
+Saved for each $1: US federal disaster-prevention grants ($27 billion spent, about $160 billion saved), and adopting the latest building codes.
+
+[id.prevent.fig.2]
+$6 and $11
+
+[id.prevent.where.2]
+United States
+
+[id.prevent.src-text.2]
+· A model (funded by federal agencies and private sponsors) · Read Dec 4 2026 (summary)
+
+[id.prevent.a.2]
+National Institute of Building Sciences, Natural Hazard Mitigation Saves 2019 Report
+
+[id.prevent.limit-text.2]
+Every ratio is a model. We read the summary report and fact sheets, not the full technical report.
+
+[id.prevent.b.2]
+What the record doesn't show:
+
+[id.prevent.li-text.3]
+In benefits for each $1 spent reducing the fuel in forests, across the Western United States.
+
+[id.prevent.fig.3]
+$3.73
+
+[id.prevent.where.3]
+United States
+
+[id.prevent.src-text.3]
+· Peer reviewed · Read Dec 4 2026, in the published abstract
+
+[id.prevent.a.3]
+Strabo, Bryan and Reimer, Wildfire damages and the cost-effective role of forest fuel treatments, Science 392 (2026)
+
+[id.prevent.limit-text.3]
+Read in the abstract, which does not say whose land or which costs are counted. We found no Canadian wildfire figure after three searches.
+
+[id.prevent.b.3]
+What the record doesn't show:
+
+[id.prevent.h3.2]
+The strongest case against
+
+[id.prevent.p]
+The savings shown are estimates, not counted money, and the building-sciences ones come from a model.
+
+[id.prevent.note]
+Our summary, from the records above.
+
+[id.prevent.h3.3]
+Where it stands
+
+[id.prevent.p.2]
+Ottawa's 2026-27 plan puts more into one disaster-aid line than into one prevention fund. US studies estimate the savings. Not yet put to billy members.
+
+[id.prevent.btn]
+Make it better
+
+[id.prevent.btn.2]
+Argue against it
+
+
+# --- cash ---
+[id.cash.h2]
+Give cash straight to people who need it
+
+[id.cash.h3]
+Where it's been tried
+
+[id.cash.li-text]
+Of local spending for every $1 of one-off cash (about US$1,000 each) given to over 10,500 poor households in 653 villages in rural Kenya. Average prices rose 0.1%. The authors saw no meaningful change in total labor supply among recipient households.
+
+[id.cash.fig]
+About $2.50
+
+[id.cash.where]
+Kenya
+
+[id.cash.src-text]
+· Peer reviewed · Read at the source on Dec 4 2026
+
+[id.cash.a]
+Egger, Haushofer, Miguel, Niehaus and Walker, General Equilibrium Effects of Cash Transfers, Econometrica 2022
+
+[id.cash.limit]
+A randomized study. The authors "estimate a local transfer multiplier of 2.5". One author, Niehaus, is a co-founder, former president and chairman of the board of GiveDirectly, the programme that made the transfers.
+
+[id.cash.limit-text]
+Kenya, not Canada or the US. A 2026 correction fixed errors in how the study worked out its uncertainty, and in some weights. The authors' income-based estimate fell from 2.5 to 2.3, and the average of their two estimates from 2.52 to 2.44. The doubt that the effect is below $1 grew a little (p = 0.07, which the paper called marginal, is now 0.1). The 2.5 above is their spending-based estimate; none of the 7 correction pages we read changes it. The authors say the substantive findings are unchanged.
+
+[id.cash.b]
+What the record doesn't show:
+
+[id.cash.h3.2]
+The strongest case against
+
+[id.cash.p]
+Two questions: does cash cut work, and does it raise prices? In this one study, in rural Kenya, the authors saw no meaningful change in total work, and average prices rose 0.1%. It is not Canada or the US.
+
+[id.cash.note]
+Our summary, from the records above.
+
+[id.cash.h3.3]
+Where it stands
+
+[id.cash.p.2]
+Tried in rural Kenya, in a randomized study. Not yet put to billy members.
+
+[id.cash.btn]
+Make it better
+
+[id.cash.btn.2]
+Argue against it
+
+
+# --- footer ---
+[id.footer.p-text]
+Every fact here is one we read at its source, with the date. The numbers come from the same records as the
+
+[id.footer.p-text.2]
+page. We change our minds when someone shows us something better.
+
+[id.footer.a]
+Freedom and Dignity
+
+[id.footer.a.2]
+billy home
+
+[id.footer.a.3]
+Corrections
+
+
+
+# ---------------- the prosper page ----------------
+
+# --- header ---
+[pr.header.kicker]
+Project
+
+[pr.header.h1]
+Live long and prosper.
+
+[pr.header.quote-text]
+"A lively world is better than a bunker."
+
+[pr.header.small]
+Jason, who started billy and parley
+
+[pr.header.status-text]
+No money moves through this yet, and nothing here asks you to give to it. It needs a lawyer's read and a yes from a local money holder first.
+
+[pr.header.b]
+An idea. Not built.
+
+[pr.header.btn]
+Chip in to the build ♥
+
+[pr.header.btn.2]
+How it would work ↓
+
+[pr.header.chipnote]
+Chipping in pays for building billy and parley. It's a payment to the company that makes them, not a donation, so there's no tax receipt. It doesn't go to households.
+
+
+# --- sec ---
+[pr.sec.kicker]
+Step 1 · Everyone deserves to be secure
+
+[pr.sec.h2]
+Most of the wealth sits with the richest.
+
+[pr.sec.lead]
+Security is worth having for its own sake, whether or not it pays anyone back. Today, very little of it reaches the people with the least. This is a plan for the whole world. These are the two countries whose records we have read so far.
+
+[pr.sec.ours]
+Security has worth in itself: our value, not a finding
+
+[pr.sec.where]
+Canada
+
+[pr.sec.big]
+3.0%
+
+[pr.sec.p]
+Of household wealth held by the poorest 40% of households at the end of 2025. The richest fifth held 65.7%.
+
+[pr.sec.src-text]
+. Official, our math. Read Nov 29 2026.
+
+[pr.sec.a]
+Statistics Canada, table 36-10-0660-01
+
+[pr.sec.not]
+What it doesn't show: the richest fifth's share has fallen since 2010, when it was 68.9%.
+
+[pr.sec.where.2]
+United States
+
+[pr.sec.big.2]
+68.3%
+
+[pr.sec.p.2]
+Of household wealth held by the richest 10% at the end of 2025. The poorest half held 2.4%. By mid-2026 the richest 1% alone held 32.5%, the most since the Federal Reserve began counting in 1989.
+
+[pr.sec.src-text.2]
+. Official, our math. Read Nov 23 2026; sums re-run Dec 4 2026.
+
+[pr.sec.a.2]
+Federal Reserve, Distributional Financial Accounts
+
+[pr.sec.not.2]
+What it doesn't show: the Fed's groups aren't Statistics Canada's, so the two countries can't be compared line for line.
+
+[pr.sec.where.3]
+Worldwide
+
+[pr.sec.big.3]
+34–45%
+
+[pr.sec.p.3]
+Of household greenhouse gas emissions come from the 10% of households with the highest emissions per person. The half of households with the lowest emissions per person cause 13–15%.
+
+[pr.sec.src-text.3]
+, paragraph B.3.4. Official. Read Dec 6 2026.
+
+[pr.sec.a.3]
+IPCC, Sixth Assessment Report, Working Group III, Summary for Policymakers, 2022
+
+[pr.sec.not.3]
+What it doesn't show: it counts what households buy and use, not companies' own emissions. Groups are by emissions per person, not by wealth. The range is wide because the top group spends very different amounts and studies use different methods.
+
+[pr.sec.kicker.2]
+Step 2 · And talent goes to waste
+
+[pr.sec.h2.2]
+Children from the richest families are ten times as likely to invent.
+
+[pr.sec.lead.2]
+Our reading: talent is spread everywhere, and too much of it never gets used.
+
+[pr.sec.ours.2]
+Our reading, not a finding
+
+[pr.sec.where.4]
+United States
+
+[pr.sec.big.4]
+10×
+
+[pr.sec.p.4]
+Children from the highest-income 1% of families were ten times as likely to become inventors as children from families below the middle.
+
+[pr.sec.src-text.4]
+. Peer reviewed. Read in the published abstract, Dec 6 2026.
+
+[pr.sec.a.4]
+Bell, Chetty, Jaravel, Petkova and Van Reenen, Quarterly Journal of Economics, 2019
+
+[pr.sec.where.5]
+United States
+
+[pr.sec.big.5]
+Same scores
+
+[pr.sec.p.5]
+The gap stays even among children who had similar math test scores in early childhood.
+
+[pr.sec.src]
+Same paper, in its published abstract.
+
+[pr.sec.not.4]
+What it doesn't show: test scores measure ability imperfectly, and the study doesn't test whether giving money closes the gap.
+
+[pr.sec.kicker.3]
+Step 3 · Why the very rich should care
+
+[pr.sec.h2.3]
+A lively world is a better bet than a wall.
+
+[pr.sec.lead.3]
+Money can build a shelter. It can't buy a breakthrough nobody has found yet. Those come from people, and a world where more people get their chance is safer for everyone, the very rich included.
+
+[pr.sec.ours.3]
+Our argument, not a finding
+
+[pr.sec.where.6]
+Canada
+
+[pr.sec.big.6]
+1,282 to 15
+
+[pr.sec.p.6]
+Reports of meetings with federal officials, Jan 1 2025 to Oct 16 2026: nine oil and gas groups, then three geothermal companies. It counts reports, not dollars, and not people.
+
+[pr.sec.src-text.5]
+. Official records, our count, recounted Nov 27 2026.
+
+[pr.sec.a.5]
+Commissioner of Lobbying, open data
+
+[pr.sec.not.5]
+What it doesn't show: reports show who meets officials, not influence. We picked the nine oil and gas groups; counting any mention of geothermal gives 28.
+
+[pr.sec.where.7]
+Kenya
+
+[pr.sec.big.7]
+About $2.50
+
+[pr.sec.p.7]
+For every $1 given to poor households in rural Kenya, local spending rose by about $2.50, the authors' main estimate. Their 2026 correction leaves that figure standing but makes it less certain: their second estimate, from income, fell to $2.30, so the average of the two is $2.44. Each household got about US$1,000, which bought what about US$1,870 buys in the US. Prices rose about 0.1% on average.
+
+[pr.sec.src-text.6]
+. Peer reviewed. The authors' correction (Nov 2026 issue) read Dec 6 2026, pages 1 to 7.
+
+[pr.sec.a.6]
+Egger, Haushofer, Miguel, Niehaus and Walker, Econometrica 2022
+
+[pr.sec.not.6]
+What it doesn't show: the estimate is uncertain. The authors can't rule out that the true figure is 1 or lower. It covers the first 29 months after the first payment, in one area of Kenya (Siaya County). It is local spending, not a measure of benefit for the cost. One author co-founded and chaired GiveDirectly, which made the transfers.
+
+[pr.sec.kicker.4]
+Step 4 · Human minds come first
+
+[pr.sec.h2.4]
+Today's AI was built on our work.
+
+[pr.sec.lead.4]
+The AI we use today learned a great deal from what people wrote, made and found. A world that wastes human minds wastes the thing it depends on.
+
+[pr.sec.ours.4]
+Our argument, not a finding
+
+[pr.sec.p.8]
+"But a prosperous enough society doesn't require all human intelligence. It's opt in. But again a position of honour like it ought to be."
+
+[pr.sec.p.9]
+"We aim to culturally change the world from recognizing that being against human intelligence is dishonourable. We need it to survive and explore the universe."
+
+[pr.sec.cite]
+Jason, who started billy and parley
+
+[pr.sec.b]
+By choice
+
+[pr.sec.span]
+The aim: once people's needs are met, thinking, making and finding out would be a choice, not something forced.
+
+[pr.sec.b.2]
+Honoured and paid
+
+[pr.sec.span.2]
+Scientists, teachers, artists and the people who keep the systems running would be paid. An honour, not power. Who pays is not decided.
+
+[pr.sec.b.3]
+Chosen in the open
+
+[pr.sec.span.3]
+Would be chosen through open proposals, the strongest case against each, and peers who review the work.
+
+
+# --- slide ---
+[pr.slide.kicker]
+Step 5 · The water slide
+
+[pr.slide.h2]
+Money would run downhill, straight to people.
+
+[pr.slide.lead]
+Anywhere in the world, two groups would sign up: the very rich willing to give, and the people in a place who want to receive. Each side has a line. No money moves in a place until both lines are reached. Then it goes down to people through a money holder they already trust, with no spending rules from givers. Whether it affects anyone's benefits is a question for a lawyer first.
+
+[pr.slide.tag]
+Idea
+
+[pr.slide.h3]
+The givers' line
+
+[pr.slide.li]
+Enough givers sign up for one place before anything moves.
+
+[pr.slide.li.2]
+Our lean: a public list of givers who agree to be on it, in the order they joined, never ranked by amount. We'd treat being on it as an honour.
+
+[pr.slide.li.3]
+We'd show who joined, and never list who didn't.
+
+[pr.slide.tag.2]
+Idea
+
+[pr.slide.h3.2]
+The people's line
+
+[pr.slide.li.4]
+Enough people in a place sign up to receive.
+
+[pr.slide.li.5]
+Never named in public. We show how many, and only once there are at least five.
+
+[pr.slide.li.6]
+A country joins only when it has local people to lead, its own records, a language, a lawyer's read of its laws, and our yes.
+
+[pr.slide.honest-text]
+In a real fundraising test, saying a lead giver had already put in half the goal raised 71% more than an appeal asking for the same amount without one. Against an appeal for the full goal with no lead gift, the gain was 18%. About 35 people gave in each group (
+
+[pr.slide.honest-text.2]
+). In another, raising the money announced as already given from 10% to 67% of the goal brought in nearly six times as much, and promising refunds if the goal wasn't met added a smaller 20%, which was less certain (
+
+[pr.slide.honest-text.3]
+). Both peer reviewed, read Dec 6 2026. What they don't show: neither tested very rich givers, the groups were small, and in the first test no appeal reached its line.
+
+[pr.slide.b]
+The first ones in pull others in.
+
+[pr.slide.a]
+Rondeau and List, 2008
+
+[pr.slide.a.2]
+List and Lucking-Reiley, 2002
+
+[pr.slide.open-text]
+how many givers make the line, and whether one giver may carry more than a set share of a place. Whether and how the givers' list is shown. Who in a place can receive: everyone there who signs up, or a check of need.
+
+[pr.slide.b.2]
+Not decided yet:
+
+[pr.slide.peace-text]
+"It's really deep down a world peace plan."
+
+[pr.slide.cite]
+Jason, who started billy and parley: his view, not a finding
+
+[pr.slide.text]
+LINE 1: ENOUGH GIVERS
+
+[pr.slide.text.2]
+LINE 2: ENOUGH PEOPLE SIGNED UP
+
+[pr.slide.tag.3]
+Idea
+
+[pr.slide.h3.3]
+Household security
+
+[pr.slide.p]
+Money would be paid straight to households. Who is eligible is not decided. The rules would be set in the open before it opens.
+
+[pr.slide.tag.4]
+Idea
+
+[pr.slide.h3.4]
+The shared pot
+
+[pr.slide.p.2]
+Money for what a neighbourhood builds together. Neighbours would decide in parley, one person, one voice, however much anyone gave.
+
+[pr.slide.b.3]
+Interest
+
+[pr.slide.span]
+A giver says they'd take part. Not a promise yet.
+
+[pr.slide.b.4]
+Checked pledge
+
+[pr.slide.span.2]
+The money holder confirms the giver can pay.
+
+[pr.slide.b.5]
+Money cleared
+
+[pr.slide.span.3]
+Both lines are reached and the money is really there.
+
+[pr.slide.b.6]
+Delivered
+
+[pr.slide.span.4]
+It reaches people, and the totals are published.
+
+[pr.slide.p.3]
+Until a lawyer has drafted the terms, a pledge would be a statement of interest, not a contract. No money holder has been asked yet.
+
+[pr.slide.span.5]
+Worth $100 million
+
+[pr.slide.span.6]
+$100,000
+
+[pr.slide.span.7]
+Worth $1 billion
+
+[pr.slide.span.8]
+$1 million
+
+[pr.slide.span.9]
+Worth $10 billion
+
+[pr.slide.span.10]
+$10 million
+
+[pr.slide.span.11]
+Worth $100 billion
+
+[pr.slide.span.12]
+$100 million
+
+[pr.slide.sum]
+Ten people worth $10 billion each, giving 0.1% once: $100 million.
+
+[pr.slide.lbl]
+A made-up example, our math. Not a pledge, and not a measured need.
+
+[pr.slide.span.13]
+A made-up $100 million, once, at $1,000 per household
+
+[pr.slide.span.14]
+100,000 households
+
+[pr.slide.span-text]
+About the size of each one-off gift in the Kenya cash study (
+
+[pr.slide.span-text.2]
+), at the exchange rate; it bought what about US$1,870 buys in the US
+
+[pr.slide.a.3]
+Econometrica 2022
+
+[pr.slide.span.15]
+about US$1,000
+
+[pr.slide.span.16]
+To give it every year
+
+[pr.slide.span.17]
+$100 million again each year
+
+[pr.slide.span.18]
+Every year for five years
+
+[pr.slide.span.19]
+$500 million in all
+
+[pr.slide.sum.2]
+Our view: steady money is more secure. Which lasts longer, one gift or steady payments, isn't known yet. We'd test both.
+
+[pr.slide.lbl.2]
+All in US dollars. Our math on the made-up $100 million: $100 million ÷ $1,000 = 100,000 households; $100 million × 5 = $500 million. Before any tax, delivery costs or effects on benefits. Not a pledge, and not a measured need.
+
+[pr.slide.h3.5]
+Rules it would need before any money moves
+
+[pr.slide.li-text]
+The point where a promise becomes binding.
+
+[pr.slide.b.7]
+When a pledge counts.
+
+[pr.slide.li-text.2]
+If the line isn't reached in time, every pledge is cancelled.
+
+[pr.slide.b.8]
+An end date.
+
+[pr.slide.li-text.3]
+Funds checked by the money holder, not promised.
+
+[pr.slide.b.9]
+Real money.
+
+[pr.slide.li-text.4]
+Delivery costs counted inside the line.
+
+[pr.slide.b.10]
+The full cost.
+
+[pr.slide.li-text.5]
+Published before the first payment.
+
+[pr.slide.b.11]
+How long it lasts.
+
+[pr.slide.li-text.6]
+What happens if the money holder fails.
+
+[pr.slide.b.12]
+A backup.
+
+[pr.slide.li-text.7]
+Checked so the money doesn't cut anyone's existing support.
+
+[pr.slide.b.13]
+No harm to benefits.
+
+
+# --- sec ---
+[pr.sec.kicker.5]
+Step 6 · From money to lasting strength
+
+[pr.sec.h2.5]
+parley listens, not only counts.
+
+[pr.sec.lead.5]
+A vote shows what most people want. It doesn't show who gets hurt, or what happens to the land. parley would show those beside the vote, and help places learn from each other. It would never override the vote.
+
+[pr.sec.honest-text]
+Villages were given facts on how their clinic's staff were doing, and met to talk about it. Clinics were used more, staff appeared to work harder, fewer children died and children weighed more. In a longer follow-up the gains were still there. A cheaper version that only encouraged people to take part, with no facts on staff, had no effect on care or health (
+
+[pr.sec.honest-text.2]
+; peer reviewed, read at the journals' abstracts Dec 6 2026). A similar programme in Indonesia and Tanzania had no significant effect (Arkedis and others, World Development, 2021), and village meetings elsewhere in Uganda didn't improve public services in general (Mogues and others, World Development, 2023); both read at the abstract. Our reading: the facts mattered. So parley would put the facts beside the vote, and name who has the power to act on them.
+
+[pr.sec.b.4]
+In one Uganda test, listening worked when it came with facts.
+
+[pr.sec.a.7]
+Björkman and Svensson, 2009
+
+[pr.sec.a.8]
+Björkman Nyqvist and others, 2017
+
+[pr.sec.text]
+Feel
+
+[pr.sec.text.2]
+Why
+
+[pr.sec.text.3]
+Agree
+
+[pr.sec.text.4]
+Find
+
+[pr.sec.text.5]
+Connect
+
+[pr.sec.text.6]
+Act
+
+[pr.sec.text.7]
+Check
+
+[pr.sec.b.5]
+Feel
+
+[pr.sec.span.4]
+Emotional Weather: people would say how life feels where they live, if they want to. Built, then mostly taken off the screens in September. It would come back as part of the loop.
+
+[pr.sec.tag]
+Built, not yet used
+
+[pr.sec.b.6]
+Why
+
+[pr.sec.span.5]
+The Wealth Wheel: each person grades eight kinds of wealth (used by a few people so far). Written reasons are built; none yet.
+
+[pr.sec.tag.2]
+Built and used
+
+[pr.sec.b.7]
+Agree
+
+[pr.sec.span.6]
+Common ground voting finds what people agree on across their differences. 43 statements so far.
+
+[pr.sec.tag.3]
+Built and used
+
+[pr.sec.b.8]
+Find
+
+[pr.sec.span.7]
+A Community Potential Report: needs, strengths and what's in the way, with no score.
+
+[pr.sec.tag.4]
+Idea
+
+[pr.sec.b.9]
+Connect
+
+[pr.sec.span.8]
+Alliances: has another place already solved this?
+
+[pr.sec.tag.5]
+Built, not yet used
+
+[pr.sec.b.10]
+Act
+
+[pr.sec.span.9]
+The shared pot, the water slide, and help between places.
+
+[pr.sec.tag.6]
+Idea
+
+[pr.sec.b.11]
+Check
+
+[pr.sec.span.10]
+Did it help? People say, and the loop starts again.
+
+[pr.sec.tag.7]
+Idea
+
+[pr.sec.span.11]
+Money
+
+[pr.sec.span.12]
+Trust
+
+[pr.sec.span.13]
+Skills
+
+[pr.sec.span.14]
+Nature
+
+[pr.sec.span.15]
+Culture
+
+[pr.sec.span.16]
+Spirit
+
+[pr.sec.span.17]
+Agency
+
+[pr.sec.span.18]
+Care
+
+[pr.sec.honest-text.3]
+Gains that last after help stops, that grow when combined, that reach beyond the first group, and that a second group repeats at a cost it writes down. None of that is shown yet.
+
+[pr.sec.b.12]
+What would show it works.
+
+[pr.sec.kicker.6]
+Step 7 · The pipes
+
+[pr.sec.h2.6]
+What would carry it.
+
+[pr.sec.h3]
+A money holder people already trust
+
+[pr.sec.p.10]
+A credit union, a fund host, mobile money or another accountable institution already in the area. parley never holds it.
+
+[pr.sec.tag.8]
+Idea
+
+[pr.sec.h3.2]
+Real people, kept private
+
+[pr.sec.p.11]
+Proving "one real person" for free and in private can't be fully solved, only limited. The plan: only people who were members before a vote opened can vote, new accounts wait three days, then neighbours vouch, with other routes for people who know no one. Never ID scans, iris scans or bank logins.
+
+[pr.sec.tag.9]
+Not built
+
+[pr.sec.h3.3]
+Everyone can reach it, from the start
+
+[pr.sec.p.12]
+Phones, text messages for basic phones, a screen in a library or hall, and a way to take part offline.
+
+[pr.sec.tag.10]
+Idea
+
+[pr.sec.h3.4]
+Books anyone can trust
+
+[pr.sec.p.13]
+Built: a village money log where entries lock after a day and fixes go in as new lines. Not built: checking it against the money holder's own records. The public would see totals only, never who received what, and no total small enough to point to one household.
+
+[pr.sec.tag.11]
+Built, not yet used
+
+[pr.sec.h3.5]
+Open to copy
+
+[pr.sec.p.14]
+Written rules and open tools, so another place can join or copy it without asking us. The licence isn't chosen yet.
+
+[pr.sec.tag.12]
+Idea
+
+[pr.sec.kicker.7]
+Step 8 · Techno Communalism
+
+[pr.sec.h2.7]
+Get there with what we already have.
+
+[pr.sec.lead.6]
+Each rung uses something that exists today, so we can start now.
+
+[pr.sec.tag.13]
+"Techno Communalism" is Jason's name for it
+
+[pr.sec.num]
+1
+
+[pr.sec.b.13]
+See who holds power
+
+[pr.sec.span.19]
+billy shows who owns what, from public records, with source and date.
+
+[pr.sec.tag.14]
+Built and used
+
+[pr.sec.num.2]
+2
+
+[pr.sec.b.14]
+See our own strengths
+
+[pr.sec.span.20]
+The Wealth Wheel: eight kinds of wealth, graded by each person, with no score.
+
+[pr.sec.tag.15]
+Built and used
+
+[pr.sec.num.3]
+3
+
+[pr.sec.b.15]
+Find common ground
+
+[pr.sec.span.21]
+parley's villages and common-ground voting.
+
+[pr.sec.tag.16]
+Built and used
+
+[pr.sec.num.4]
+4
+
+[pr.sec.b.16]
+Choose where our money goes
+
+[pr.sec.span.22]
+billy shows local, independent and co-op choices.
+
+[pr.sec.tag.17]
+Built and used
+
+[pr.sec.num.5]
+5
+
+[pr.sec.b.17]
+Help each other across places
+
+[pr.sec.span.23]
+Alliances, offers and needs between villages.
+
+[pr.sec.tag.18]
+Built, not yet used
+
+[pr.sec.num.6]
+6
+
+[pr.sec.b.18]
+Invite the top
+
+[pr.sec.span.24]
+The water slide.
+
+[pr.sec.tag.19]
+Idea
+
+[pr.sec.num.7]
+7
+
+[pr.sec.b.19]
+Honour minds, and let machines carry the load
+
+[pr.sec.span.25]
+Pay for research, teaching and art, chosen in the open. Machines do the drudgery.
+
+[pr.sec.tag.20]
+Idea
+
+[pr.sec.legend-text]
+Built and used means in use today; the Wealth Wheel and villages have few users so far. The water slide, the loop and the money log haven't been tried outside the team, and their safeguards have only been tested by us.
+
+[pr.sec.tag.21]
+Built and used
+
+[pr.sec.tag.22]
+Built, not yet used
+
+[pr.sec.tag.23]
+Idea
+
+
+# --- road ---
+[pr.road.kicker]
+The road map
+
+[pr.road.h2]
+What comes next.
+
+[pr.road.h3]
+First
+
+[pr.road.li-text]
+How parley runs, and how anyone could take over.
+
+[pr.road.b]
+The rules, written down.
+
+[pr.road.li-text.2]
+Of the pledges, the title and paying households. Not started.
+
+[pr.road.b.2]
+A lawyer's read.
+
+[pr.road.li-text.3]
+And a second person with access to the code, so parley doesn't depend on one person.
+
+[pr.road.b.3]
+A backup person named.
+
+[pr.road.li-text.4]
+None has yet.
+
+[pr.road.b.4]
+One village reaches five members.
+
+[pr.road.h3.2]
+Next
+
+[pr.road.li-text.5]
+Its costs set the line.
+
+[pr.road.b.5]
+One group, one real need.
+
+[pr.road.b.6]
+A money holder says yes.
+
+[pr.road.li-text.6]
+Built and tested.
+
+[pr.road.b.7]
+The real-person checks.
+
+[pr.road.li-text.7]
+Feel, why, agree, using parts parley already has.
+
+[pr.road.b.8]
+The loop, wired up.
+
+[pr.road.h3.3]
+Later
+
+[pr.road.li-text.8]
+Nobody pays until both lines are reached.
+
+[pr.road.b.9]
+The first givers sign up.
+
+[pr.road.li-text.9]
+Each one only when its own people lead it, with its records, its language and a lawyer's read of its laws.
+
+[pr.road.b.10]
+More countries.
+
+[pr.road.li-text.10]
+And we publish what happened, mistakes included.
+
+[pr.road.b.11]
+The first money reaches people.
+
+[pr.road.li-text.11]
+Someone who did it helps the next group start.
+
+[pr.road.b.12]
+People helping the next place.
+
+
+# --- sec ---
+[pr.sec.kicker.8]
+So it never hardens
+
+[pr.sec.h2.8]
+Things no vote can take away.
+
+[pr.sec.li]
+Each person's dignity, privacy and basic support. A majority can't vote these away.
+
+[pr.sec.li.2]
+A fair hearing, a way to appeal, and the right to leave with your records.
+
+[pr.sec.li.3]
+No score of anyone's feelings, need or worth. Sharing a feeling is always optional.
+
+[pr.sec.li.4]
+No AI decides anyone's rights, eligibility or a village's choice.
+
+[pr.sec.li.5]
+parley never holds water slide money, never takes a cut of it, and a big gift buys no say.
+
+[pr.sec.li.6]
+Looking after the system is an honour, not power. The aim: nobody is needed forever, the founder included.
+
+[pr.sec.li.7]
+Each village, and each steward in their own area, decides its own matters, inside these protections.
+
+[pr.sec.note]
+Some of these are already parley's rules. The rest would go into the written rules in the road map's first step.
+
+[pr.sec.kicker.9]
+What critics say
+
+[pr.sec.h2.9]
+And our answer.
+
+[pr.sec.q-text]
+You show the rich hold the wealth, then ask them to give. Doesn't that keep the power with them?
+
+[pr.sec.lab]
+They ask
+
+[pr.sec.lab.2]
+Our answer
+
+[pr.sec.p-text]
+The gift is only one part. Beside it, billy holds companies and officials to account, and parley builds ways for neighbours to decide without the rich. A big gift would buy no say.
+
+[pr.sec.p-text.2]
+The research backs both halves. In Sierra Leone, village grants left buildings and more market activity that were still there eleven years later. About a third of the early gain in economic welfare had faded, and the change in trust, groups and how villages act together was small (
+
+[pr.sec.p-text.3]
+, peer reviewed, full text read Dec 6 2026). Money made lasting gains. Changing who decides takes more: the facts in the open, and a real way to act on them. That's the part billy and parley add.
+
+[pr.sec.a.9]
+Casey and others, 2023
+
+[pr.sec.q-text.2]
+Gifts are tiny next to the wealth gap.
+
+[pr.sec.lab.3]
+They ask
+
+[pr.sec.lab.4]
+Our answer
+
+[pr.sec.p.15]
+Agreed: in our view, gifts won't close the wealth gap. The aim is to show that money given straight to people works in one real place, and to publish what happened, mistakes included.
+
+[pr.sec.q-text.3]
+Where has this worked?
+
+[pr.sec.lab.5]
+They ask
+
+[pr.sec.lab.6]
+Our answer
+
+[pr.sec.p-text.4]
+Nobody has tried our exact plan yet. Pieces of it have been studied, with mixed answers on whether help lasts. In India, a 'big-push' programme gave the poorest households a large asset transfer. In a randomised trial that followed them for ten years, they were better off on consumption, food security, income and health; the gains grew for the first seven years and held to year ten (
+
+[pr.sec.p-text.5]
+). In Sierra Leone, village grants left buildings and markets that held after eleven years, but about a third of the early gain in economic welfare faded, and the change in how villages make decisions was small (
+
+[pr.sec.p-text.6]
+). In Uganda, $400 grants to young people raised earnings at first; by year nine the earnings gap was gone, though grantees kept more durable assets and skilled work (
+
+[pr.sec.p-text.7]
+). All peer reviewed. We read the full text for Sierra Leone, and the journal's abstract for India and Uganda. Read Dec 6 2026. As of Dec 6 2026, no parley village has five members (our check of parley's own records). So we start smaller: one village reaching five real members, with the tools it already has. That costs no one's money.
+
+[pr.sec.a.10]
+Banerjee, Duflo and Sharma, 2021
+
+[pr.sec.a.11]
+Casey and others, 2023
+
+[pr.sec.a.12]
+Blattman and others, 2020
+
+[pr.sec.q-text.4]
+It all depends on one person.
+
+[pr.sec.lab.7]
+They ask
+
+[pr.sec.lab.8]
+Our answer
+
+[pr.sec.p.16]
+Today it does. As of Dec 6 2026, one person runs parley with no backup. Naming a backup person and giving a second person access to the code are in the road map's first step.
+
+[pr.sec.q-text.5]
+Your own research doesn't show that giving people security pays for itself.
+
+[pr.sec.lab.9]
+They ask
+
+[pr.sec.lab.10]
+Our answer
+
+[pr.sec.p.17]
+It doesn't, and we won't claim it. We'd lead with dignity: in our view, people deserve security whether or not it pays anyone back. We'd write down ahead of time what would show it works, like gains that last after the help stops.
+
+[pr.sec.q-text.6]
+How would you know it worked? Big numbers like total spending might even go down.
+
+[pr.sec.lab.11]
+They ask
+
+[pr.sec.lab.12]
+Our answer
+
+[pr.sec.p.18]
+Our view: watch many public records side by side, and never trust one number. A money figure counts dollars moving. It can't see whether life got better.
+
+[pr.sec.p.19]
+Take child care in British Columbia. A family in a $10-a-day space pays hundreds of dollars less a month. A spending figure shows only where the money moved. Other records, like time, health and work, could show what it meant for a family. We haven't checked them here.
+
+[pr.sec.where.8]
+British Columbia, Canada
+
+[pr.sec.big.8]
+$1,120 → $200
+
+[pr.sec.p.20]
+A month for full-time infant care in a centre: the government's average cost, and its figure for a $10-a-day space. In its words, "saving families an average of approximately $920 a month per child."
+
+[pr.sec.src-text.7]
+, Feb 9 2024, the government on its own program. Official. Read Dec 6 2026.
+
+[pr.sec.a.13]
+BC government news release 2024ECC0001-000009
+
+[pr.sec.not.7]
+What it doesn't show: only families who get a $10-a-day space pay $200. Our reading, which the release doesn't say: the rest of the cost is paid by government. That a single money figure misses what changed is our argument, not a finding.
+
+[pr.sec.ours.5]
+We'd show every record on its own, with its source and date. We'd never roll them into one score.
+
+[pr.sec.kicker.10]
+The strongest case against
+
+[pr.sec.h2.10]
+Where it could fail.
+
+[pr.sec.lead.7]
+Each risk, and the guard we plan for it. Most guards aren't built yet.
+
+[pr.sec.b.20]
+Givers lose interest
+
+[pr.sec.span-text]
+Goodwill isn't a tax.
+
+[pr.sec.span-text.2]
+say how long it lasts before it starts.
+
+[pr.sec.i]
+Guard:
+
+[pr.sec.b.21]
+Big money leans in
+
+[pr.sec.span-text.3]
+Pressure works even without a vote.
+
+[pr.sec.span-text.4]
+gifts with strings refused, open totals.
+
+[pr.sec.i.2]
+Guard:
+
+[pr.sec.b.22]
+Insiders take over
+
+[pr.sec.span-text.5]
+Keepers, the people who look after a village, could favour friends.
+
+[pr.sec.span-text.6]
+things no vote can take away, and appeals.
+
+[pr.sec.i.3]
+Guard:
+
+[pr.sec.b.23]
+People get left out
+
+[pr.sec.span-text.7]
+No phone, no ID, no one to vouch.
+
+[pr.sec.span-text.8]
+other routes, offline, from the start.
+
+[pr.sec.i.4]
+Guard:
+
+[pr.sec.b.24]
+Money can't make things appear
+
+[pr.sec.span-text.9]
+More cash doesn't build more homes.
+
+[pr.sec.span-text.10]
+pair money with what's really missing.
+
+[pr.sec.i.5]
+Guard:
+
+[pr.sec.b.25]
+The builders take control
+
+[pr.sec.span-text.11]
+Whoever runs the code holds quiet power.
+
+[pr.sec.span-text.12]
+open rules and outside checks. Today one person runs parley with no backup yet; fixing that is on the road map.
+
+[pr.sec.i.6]
+Guard:
+
+[pr.sec.b.26]
+parley runs out of money
+
+[pr.sec.span-text.13]
+Even while the pot is full.
+
+[pr.sec.span-text.14]
+two pots, never mixed.
+
+[pr.sec.i.7]
+Guard:
+
+[pr.sec.b.27]
+It hardens into an institution
+
+[pr.sec.span-text.15]
+Surviving becomes the goal.
+
+[pr.sec.span-text.16]
+nobody needed forever; others can copy it.
+
+[pr.sec.i.8]
+Guard:
+
+[pr.sec.b.28]
+More buying hurts the planet
+
+[pr.sec.span-text.17]
+nature is one of the eight kinds of wealth, watched beside money.
+
+[pr.sec.i.9]
+Guard:
+
+[pr.sec.b.29]
+Tired people get more work
+
+[pr.sec.span-text.18]
+Meetings are labour.
+
+[pr.sec.span-text.19]
+keep it simple, and plan to pay those who look after it.
+
+[pr.sec.i.10]
+Guard:
+
+
+# --- fund ---
+[pr.fund.kicker]
+Chip in
+
+[pr.fund.h2]
+Two pots. Never mixed.
+
+[pr.fund.tag]
+Open now
+
+[pr.fund.h3]
+The build
+
+[pr.fund.p]
+Pays for building billy and parley, the research behind them, and keeping them safe. A payment to a company, not a donation, so there is no tax receipt.
+
+[pr.fund.btn]
+Chip in ♥
+
+[pr.fund.tag.2]
+Not open
+
+[pr.fund.h3.2]
+The water slide
+
+[pr.fund.p.2]
+Would go straight to people, held by a money holder in the area, never parley. It opens only after a lawyer's read, a money holder's yes and a first group's real costs.
+
+
+# --- footer ---
+[pr.footer.span]
+Project Live Long and Prosper · by the people who make billy and parley
+
+[pr.footer.a]
+Freedom and Dignity
+
+[pr.footer.a.2]
+Get parley
+
+[pr.footer.a.3]
+Back to top ↑
+
+# ---------------- the path between the pages ----------------
+# Landing-page footers link to the movement pages; each movement page ends with a link to the next.
+
+[foot.freedom]
+freedom and dignity
+
+[fd.next]
+Next: ideas that have worked elsewhere →
+
+[id.next]
+Next: the plan we're starting →
+
+[pr.next.lead]
+Next, the tools:
+
+[pr.next.billy]
+billy
+
+[pr.next.parley]
+parley

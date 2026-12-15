@@ -1,0 +1,63 @@
+# billy and parley
+
+> Two apps from PARALLEL SYSTEMS CORP., a small BC benefit company. billy
+> shows who owns the brands you buy, taken from public records, with the
+> source and the date it was checked. parley helps the people in a place
+> decide together what to do about it. No ads, no investors, no data sold.
+
+billy and parley are on the App Store; billy is also on Google Play.
+
+## What billy does
+
+- Type or scan a brand and the ownership chain unfolds: the company, its
+  parent, and who ultimately owns it.
+- Every ownership line carries its source and the date it was checked.
+  Sources are public records: US SEC filings, companies' own reports and
+  websites, Canada's lobbying register, and the global company register
+  (GLEIF).
+- Next to the brand, billy shows co-operatives, employee-owned businesses and
+  independent shops nearby. A place is only shown when we can say where we
+  learned about it.
+- Boycott campaigns name one company and state exactly what would end the
+  campaign. Members write and vote on the demands. A campaign closes when a
+  public source shows the company did it and the members agree.
+
+## What parley does
+
+- A wheel of eight kinds of wealth. People grade how their own place is doing,
+  and the answers are pooled.
+- Neighbours put questions to each other and find where they actually agree,
+  rather than where they shout loudest.
+
+## Rules this project holds itself to
+
+- Where billy does not have a record, it says nothing rather than guessing.
+  Every ownership line and every record behind a score carries its source and
+  the date it was checked.
+- No number describing people is shown until at least five people are in it.
+- When something is wrong, the corrections page says how to tell us and what
+  changed.
+- PARALLEL SYSTEMS CORP. is a BC benefit company.
+
+## Pages
+
+- [Start here](https://abilli.app/): both apps, and which one you want.
+- [Your power](https://abilli.app/power.html): what billy and parley let
+  people do with their money, time, voice and neighbours, and which parts are
+  in the apps today.
+- [billy, in depth](https://abilli.app/billy.html): ownership, alternatives,
+  boycotts with teeth, and what Pro costs.
+- [parley, in depth](https://abilli.app/parley.html): the wheel, deciding
+  together, and neighbourhoods.
+- [Methodology](https://abilli.app/methodology.html): how an ownership claim
+  is sourced and checked.
+- [Corrections](https://abilli.app/corrections.html): how to report an error
+  and what was changed.
+- [Community guidelines](https://abilli.app/community-guidelines.html)
+- [Support](https://abilli.app/support.html)
+- [Privacy policy](https://abilli.app/privacy-policy.html)
+- [Terms of service](https://abilli.app/terms-of-service.html)
+
+## Contact
+
+abilliapp@gmail.com
