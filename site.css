@@ -269,5 +269,11 @@ h1,h2,h3,.feat p,.lede{overflow-wrap:break-word;}
   .mast .tabs a{flex:0 0 auto;white-space:nowrap;}
   section[id],.part[id]{scroll-margin-top:124px;}
 }
+/* On the narrowest phones the four tabs fit without scrolling, so none is
+   cut off at the edge (390px showed "parley, in d..."). */
+@media (max-width:440px){
+  .mast .tabs{gap:2px;}
+  .mast .tabs a{padding:5px 4px;font-size:.8rem;}
+}
 .dark .door-billy{color:var(--ink);}
 .card .src{margin-top:auto;align-self:flex-start;font-family:var(--sans);font-size:.9rem;opacity:.8;text-underline-offset:4px;}

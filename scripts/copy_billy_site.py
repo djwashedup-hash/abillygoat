@@ -25,7 +25,7 @@ from pathlib import Path, PurePosixPath
 
 HERE = Path(__file__).resolve().parent.parent
 KEEP = {"CNAME", "lil-i", "scripts", ".git", "README.md"}
-SEEDS = ["index.html", "404.html", "robots.txt", "sitemap.xml", "llms.txt",
+SEEDS = ["index.html", "ideas.html", "404.html", "robots.txt", "sitemap.xml", "llms.txt",
          "favicon.ico", "favicon.png", "apple-touch-icon.png", "words.txt", ".nojekyll"]
 PUBLIC_EXT = {".html", ".css", ".js", ".png", ".jpg", ".jpeg", ".svg", ".webp", ".gif",
               ".ico", ".txt", ".xml", ".json", ".woff", ".woff2", ".ttf", ".mp4", ".webm", ""}
@@ -33,6 +33,9 @@ PUBLIC_EXT = {".html", ".css", ".js", ".png", ".jpg", ".jpeg", ".svg", ".webp", 
 # business/ signs people in and returns them to the page they came from; sign-in is set up for abilli.app,
 # so those pages stay there and links to them point at abilli.app.
 APP_ONLY = ("b/", "v/", "n/", "parley/", ".well-known/", "business/")
+# Pages Jason has not made part of this site (Lead Crucible, Dec 14): not copied;
+# links to them point at abilli.app so nothing breaks.
+SKIP = ("freedom.html", "prosper.html")
 OLD, NEW = "https://abilli.app", "https://abillygoat.com"
 
 
@@ -91,7 +94,7 @@ def main():
             t = "/".join(parts)
             if t.endswith("/") or (t and not PurePosixPath(t).suffix and exists(t + "/index.html")):
                 t = t.rstrip("/") + "/index.html"
-            if t.startswith(APP_ONLY):
+            if t.startswith(APP_ONLY) or t in SKIP:
                 continue
             if exists(t) and PurePosixPath(t).suffix.lower() in PUBLIC_EXT:
                 todo.append(t)
@@ -114,7 +117,7 @@ def main():
             t = re.sub(r'(<link\s+rel=["\']canonical["\']\s+href=["\'])' + re.escape(OLD), r"\g<1>" + NEW, t, flags=re.I)
             t = re.sub(r'(<meta\s+property=["\']og:(?:url|image)["\']\s+content=["\'])' + re.escape(OLD), r"\g<1>" + NEW, t, flags=re.I)
             t = re.sub(r'("(?:url|logo|@id)":\s*")' + re.escape(OLD) + r'(/(?![bvn]/|parley/))', r"\g<1>" + NEW + r"\g<2>", t)
-            t = re.sub(r'((?:href|src)=["\'])/?((?:' + "|".join(re.escape(a) for a in APP_ONLY) + r')[^"\']*)', r"\g<1>" + OLD + r"/\g<2>", t)
+            t = re.sub(r'((?:href|src)=["\'])/?((?:' + "|".join(re.escape(a) for a in APP_ONLY + SKIP) + r')[^"\']*)', r"\g<1>" + OLD + r"/\g<2>", t)
             data = t.encode("utf-8")
         elif p in ("sitemap.xml", "robots.txt"):
             data = data.decode("utf-8").replace(OLD, NEW).encode("utf-8")
