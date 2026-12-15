@@ -2,7 +2,7 @@
 
 Fetches billy's origin/main, runs copy_billy_site.py from it, and if any file
 changed, commits on main here and pushes. Nothing changed: does nothing.
-Log: C:/Users/jason/abillygoat/scripts/nightly_sync.log (last 200 runs kept).
+Log: C:/Users/jason/abillygoat/.git/nightly_sync.log (last 200 runs kept).
 Set up Dec 14 2026 (Lead Crucible, Jason: "you do it all").
 """
 import datetime
@@ -12,7 +12,8 @@ import sys
 
 HERE = pathlib.Path(__file__).resolve().parent.parent
 BILLY = pathlib.Path("C:/Users/jason/economic_influence")
-LOG = HERE / "scripts" / "nightly_sync.log"
+# Inside .git: never committed, and the copy (which rewrites .gitignore) never touches it.
+LOG = HERE / ".git" / "nightly_sync.log"
 
 
 def run(cmd, cwd):
