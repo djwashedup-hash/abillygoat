@@ -24,7 +24,7 @@ function streetsPage(local){
  const linksList=all.map(([name],j)=>`<a href="#${prefix}-${j}" class="key" data-mark="${j}"><span class="num" style="--fill:${tone[j]}">${num(j+1)}</span>${name}<span>↗</span></a>`).join('')
  if(local)return parleyPage()
  show('01   /   Consumer Union',streets(false),'Choose a place on the map or by name.',
-  `<div class="eyebrow lc">Consumer Union</div><h1>What could we change together?</h1><p>Choose a building to see how a boycott works. Try a vote, follow the money and see what neighbours could build with it.</p><div class="keys">${linksList}</div>${action('union','Vote on the next real boycott','secondary')+action('campaign','This month’s boycott')}
+  `<div class="eyebrow lc">Consumer Union</div><h1>What could we change together?</h1><p>Choose a building to see how a boycott works. Try a vote, follow the money and see what neighbours could build with it.</p><div class="keys">${linksList}</div>${action('numbers','What if we moved our money together?')}${action('union','Vote on the next real boycott','secondary')+action('campaign','This month’s boycott')}
   <div class="tags"><a href="#union">The real vote</a><a href="#talk-0">Let’s find out what we have in common</a><a href="#results">What changed?</a></div>`,'map')
 }
 function updateEstimate(t){
@@ -257,7 +257,7 @@ function extraRoutes(i){
  guide:['All features','city',()=>catalogue()],
  ...Object.fromEntries(sections.map((s,k)=>['guide'+k,[s.title,'guide',()=>catalogue(k)]])),
  apps:['Get the apps','city',()=>show('06   /   The apps',shopping(),'Demo choices stay in this guide.',`<h1>Get the apps</h1><p>The real vote is here on the web and in the billy app. The practice account stays in this guide.</p>${appLinks}${action('guide','Compare features')}`)],
- numbers:['Practice numbers','practice',numbersPage],
+ numbers:['What we could move','union',numbersPage],
  proud:['Ask a neighbourhood','parley',pridePage],
  updates:['Following','city',updatesPage]
  }

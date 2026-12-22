@@ -75,49 +75,6 @@ function houseBlock(c){
  return `<div id="house">${houseBody()}</div>`
 }
 
-const SCALE={people:214,each:39,town:4500}
-const townShare=n=>Math.ceil(n*35/1000)
-const crowdStep=()=>[1,2,5,10,20,50,100,200,500,1000,2000,5000,10000].find(k=>SCALE.people<=120*k)
-const readyNumbers=()=>Number.isInteger(SCALE.people)&&SCALE.people>=1&&SCALE.people<=1000000&&SCALE.each>0&&SCALE.each<=CAP
-function crowdArt(){
- if(!readyNumbers())return textAt(310,250,'Check the numbers.',word(22))
- const step=crowdStep(),dots=Math.ceil(SCALE.people/step),total=money(SCALE.people*SCALE.each)
- return sheet(500,textAt(310,51,'EACH MONTH · PRACTICE',word(17))+textAt(310,120,total,total.length>12?46:62,'middle','#194887','Book')+
- loop(120,i=>`<g transform="translate(${93+i%15*31} ${161+Math.floor(i/15)*36})" fill="${i<dots?'#194887':'none'}" stroke="${i<dots?'#194887':'#14373055'}"><circle r="5"/><path d="M-10 19v-4a10 10 0 0 1 20 0v4Z"/></g>`)+
- textAt(310,482,whole(SCALE.people)+' people × '+money(SCALE.each),word(22)))
-}
-const crowdHint=()=>!readyNumbers()?'':crowdStep()===1?'One figure for each person.':'Each figure stands for up to '+whole(crowdStep())+' people.'
-function numbersOut(){
- const ok=readyNumbers(),sum=SCALE.people*SCALE.each,share=100*sum/cur.aim
- $('numWarn').textContent=ok?'':'Enter 1 to 1,000,000 people, and a monthly amount up to '+money(CAP)+'.'
- $('numTotal').textContent=ok?money(sum)+' a month':'—'
- $('numBar').style.width=ok?Math.min(100,share)+'%':'0'
- $('numGoal').textContent=ok?(share<1?'Less than 1':whole(Math.round(share)))+'% of the made-up aim of '+money(cur.aim)+' a month.':''
- $('numTowns').innerHTML=ok?[1000,4500,25000,100000,1000000].map(n=>`<tr><th scope="row">${whole(n)}</th><td>${whole(townShare(n))}</td><td>${money(townShare(n)*SCALE.each)}</td></tr>`).join(''):''
- if(ok){$('numSlide').value=Math.round(100*Math.log10(SCALE.people));$('numSlide').setAttribute('aria-valuetext',whole(SCALE.people)+' people')}
- $('hint').textContent=crowdHint()
- draw(crowdArt())
-}
-function numbersPage(){
- const alts=cur.products.flatMap(p=>p.alts.map(a=>({...a,what:p.what})))
- show('01   /   Practice numbers',crowdArt,crowdHint(),
- `${cu}<div class="eyebrow">Practice · made-up company and amounts</div><h1>What if we all switched?</h1>
- <p>Choose how many people take part, and what each would move away from ${cur.company} in a month.</p>
- <label for="numPeople">People taking part</label><input id="numPeople" type="number" min="1" max="1000000" step="1" value="${SCALE.people}">
- <input type="range" id="numSlide" min="0" max="600" value="${Math.round(100*Math.log10(SCALE.people))}" aria-label="People taking part, from 1 to 1 million">
- <label for="numEach">Monthly spending each</label><input id="numEach" inputmode="decimal" autocomplete="off" maxlength="8" value="${SCALE.each}">
- <p id="numWarn" role="alert"></p>
- <div class="aim"><small>Revenue ${cur.company} could lose</small><b id="numTotal" aria-live="polite"></b><span class="bar"><i id="numBar"></i></span><span class="sub" id="numGoal"></span></div>
- <p class="note">A spending estimate. Shops keep part of the price, and some people buy later instead.</p>
- <h2>Try it in your town</h2>
- <label for="numTown">People in your town</label><input id="numTown" type="number" min="1" max="28000000" step="1" value="${SCALE.town}">
- <div class="controls"><button class="choice" id="numShare">Try 3.5% of your town</button></div>
- <details><summary>3.5% in towns of other sizes</summary><table class="towns"><thead><tr><th scope="col">Town</th><th scope="col">3.5%</th><th scope="col">Each month</th></tr></thead><tbody id="numTowns"></tbody></table></details>
- <p class="note">We round up to whole people. The 3.5% comes from Erica Chenoweth’s research on mass movements against governments. It counts the share of a country’s people taking part at a movement’s peak, not a town’s. She calls it a tendency, not a law. It was not a study of boycotts, and no percentage guarantees that one will work. <a href="https://www.hks.harvard.edu/sites/default/files/2024-05/Erica%20Chenoweth_2020-005.pdf" target="_blank" rel="noopener noreferrer">Harvard Kennedy School, 2020 (PDF)</a></p>
- <h2>Where it could go instead (made-up shops)</h2><ul class="plain">${alts.map(a=>`<li><b>${esc(a.name)}</b> <span class="sub">${esc(a.what)} · ${esc(KIND[a.kind])} · ${money(a.price)}</span></li>`).join('')}</ul>
- ${action('basket','See the switch in billy')}${action('pool','What could a neighbourhood do with it?','secondary')}${action('pledge','Make a practice pledge','secondary')}`)
- numbersOut()
-}
 
 const WISHES=['A place to fix things instead of throwing them out.','Streets where kids can walk to school safely.','A shared garden we all look after.','More local shops on the main street.','A free place to meet that isn’t a café.']
 const PRIDE={at:0,said:[]}
@@ -143,20 +100,11 @@ function pridePage(){
 document.addEventListener('input',e=>{
  const t=e.target
  if(t.id==='mpFind'){HOUSE.q=t.value.slice(0,60);$('mpOut').innerHTML=HOUSE.q.trim()?houseMatches():''}
- if(t.id==='numPeople'){SCALE.people=Number(t.value);numbersOut()}
- if(t.id==='numSlide'){SCALE.people=Math.round(10**(t.value/100));$('numPeople').value=SCALE.people;numbersOut()}
- if(t.id==='numEach'){const a=readAmount(t.value);SCALE.each=a.err?0:a.n;numbersOut()}
 })
 document.addEventListener('click',e=>{
  const b=e.target.closest('button')
  if(!b)return
  if(b.id==='houseRetry'){HOUSE.state='idle';houseLoad(HOUSE.bill);if($('house'))$('house').innerHTML=houseBody()}
- if(b.id==='numShare'){
-  const n=Number($('numTown').value)
-  if(!Number.isInteger(n)||n<1||n>28000000){$('numWarn').textContent='Enter a town size from 1 to 28,000,000.';return}
-  SCALE.town=n;SCALE.people=townShare(n);$('numPeople').value=SCALE.people;numbersOut()
-  $('spoken').textContent=whole(SCALE.people)+' people, '+$('numTotal').textContent
- }
  if(b.dataset.wish||b.id==='prideAgain'){
   if(b.dataset.wish)PRIDE.said[PRIDE.at++]=b.dataset.wish
   else{PRIDE.at=0;PRIDE.said=[]}

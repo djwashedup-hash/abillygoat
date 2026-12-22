@@ -178,3 +178,19 @@ html #art .tb.tb-6.opening,html #art .tb.tb-6.opening:hover{transform:translate(
 #bt-move input{width:100%;min-height:44px}
 #bt-move output{font-weight:700}
 #wmoney .aim{margin-top:14px}
+
+
+#joinOut{display:block;font-weight:650;margin:0 0 4px}
+#panel #moveTotal b,#panel #moveCould b{font:400 34px/1.1 Book,Georgia,serif}
+.movesteps{list-style:none;counter-reset:m;margin:0 0 20px;padding:0;border-top:1px solid var(--line)}
+.movesteps li{counter-increment:m;margin:0;border-bottom:1px solid var(--line)}
+.movesteps a{display:grid;grid-template-columns:34px 1fr;padding:12px 0;text-decoration:none;color:inherit}
+.movesteps a::before{content:counter(m);grid-row:span 2;font:400 26px/1 Book,Georgia,serif}
+.movesteps a b{text-decoration:underline;text-underline-offset:3px}
+.movesteps a:hover{background:var(--yellow)}
+#moveCould{margin-top:14px}
+#panel[data-page=numbers] .controls{align-items:stretch}
+#panel #moveBill b{font:400 34px/1.1 Book,Georgia,serif}
+.movequote{margin:0 0 24px;font:400 22px/1.3 Book,Georgia,serif}
+.movequote cite{display:block;margin-top:8px;font:400 15px/1.4 Archivo,sans-serif}
+#moveBill{margin-top:14px}

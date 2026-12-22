@@ -93,7 +93,7 @@ function union(){
  <span class="sub">${money(pledgedNow())} pledged by ${membersNow()} people so far.</span>
  ${pledge?action('mine','My '+campaign.month+' pledge','secondary'):action('pledge','Pledge to switch','secondary')}
  <a class="under" href="#call">Who to call about ${cur.company}</a></div></details>
- ${action('numbers','What if we all switched?','secondary')}
+ ${action('numbers','What if we moved our money together?','secondary')}
  <h1>Practice: who should we boycott next?</h1>
  <p>Vote once for ${campaign.nextMonth}. Choose a bar to read the demand. Move or withdraw your vote at any time.</p><a class="under" href="#talk-0">Try it out · Pol.is</a>
  <div class="rows cands">${rows}</div>
@@ -483,7 +483,7 @@ panel.oninput=e=>{
  }
  if(e.target.id==='range'){ratings[sector]=Number(e.target.value);updateWheel();persist()}
 }
-const PRACTICE_SCREENS=['practice','case','talk','compare','gap','plan','signin','pledge','review','mine','call','numbers','proposals','updates','basket','coffee','neighbourhood']
+const PRACTICE_SCREENS=['practice','case','talk','compare','gap','plan','signin','pledge','review','mine','call','proposals','updates','basket','coffee','neighbourhood']
 const realDoor=()=>!PRACTICE_SCREENS.includes(screen)
 function highlight(e,active){
  const row=e.target.closest('[data-case]')

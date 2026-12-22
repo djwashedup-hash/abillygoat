@@ -169,7 +169,7 @@ function livePage(){
   <div class="livelist ballot" role="group" aria-label="Ballot for ${esc(month)}">${LIVE.rows.map(liveOne).join('')}</div>
   <p id="voteMsg" role="status">${LIVE.saving?(LIVE.saving.who===account.id()?(LIVE.saving.checking?CHECKING:'Saving your vote…'):'Finishing an earlier vote. One moment.'):esc(liveNoticeText())}</p>
   ${typeof account!=='undefined'&&account.signedIn()?'<p class="sub">Signed in with your billy account. <a href="#account">Your account</a></p>':''}
-  ${action('parley','What neighbours could build with it','secondary')}${action('apps','Get the billy app')}<p class="sub">Want to try the steps first? <a href="#practice">The practice ballot</a> uses made-up names.</p>`
+  ${action('numbers','What if we moved our money together?','secondary')}${action('parley','What neighbours could build with it','secondary')}${action('apps','Get the billy app')}<p class="sub">Want to try the steps first? <a href="#practice">The practice ballot</a> uses made-up names.</p>`
  show('Ballot  /  The real vote',buildingDetail(6),'Real boycotts, read from billy when you opened this page.',body+action('city','Back to the city'))
  panel.querySelectorAll('img.livelogo').forEach(img=>img.addEventListener('error',()=>{const r=document.createElement('span');r.className='livering';r.setAttribute('aria-hidden','true');r.textContent=img.dataset.letter;img.replaceWith(r)},{once:true}))
  panel.querySelectorAll('[data-realvote]').forEach(b=>b.onclick=async()=>{
