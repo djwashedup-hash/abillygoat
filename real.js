@@ -192,9 +192,9 @@ async function parleyLoad(){
  if(n.state==='idle'||n.state==='failed'){
   n.state='loading'
   try{
-   const rows=await liveTable('community_nodes?select=id,name,region,governance_model&is_active=eq.true&id=not.in.('+[...PW_LEFT_OUT].join(',')+')&order=name&limit=200')
+   const rows=await liveTable('community_nodes?select=id,name,region,governance_model&is_active=eq.true&order=name&limit=200')
    if(!Array.isArray(rows))throw new Error('shape')
-   n.rows=rows.filter(x=>x.name&&LIVE_ID.test(x.id)&&!PW_LEFT_OUT.has(x.id));n.state=n.rows.length?'found':'none'
+   n.rows=rows.filter(x=>x.name&&LIVE_ID.test(x.id));n.state=n.rows.length?'found':'none'
   }catch{n.state='failed'}
  }
  if(r.state==='idle'||r.state==='failed'){

@@ -1,7 +1,6 @@
 const PW_ORDER=[1,0,2,3,4,5,6]
 const pwAt=i=>PW_ORDER.indexOf(i)
 const PW={stop:1,shown:-1,raf:0}
-const PW_LEFT_OUT=new Set(['21e63d16-de41-433f-a778-2f63444d98d4'])
 const PW_NAMES=['Neighbourhood','Wealth Wheel','Villages','Town hall','Common ground','Treasury','Bluesky']
 const PW_WHERE=[
  'In the app · Neighbourhoods tab',
@@ -106,7 +105,7 @@ function pwFound(){
  const q=pwPlain(PARLEY.find)
  if(!q)return []
  const rank=x=>{const n=pwPlain(x.name);return n.startsWith(q)?0:n.split(/[\s-]+/).some(w=>w.startsWith(q))?1:pwPlain(x.region).split(/[\s,]+/).some(w=>w.startsWith(q))||pwPlain(x.region).startsWith(q)?2:9}
- return PARLEY.nodes.rows.filter(x=>!PW_LEFT_OUT.has(x.id)).map(x=>[rank(x),x]).filter(p=>p[0]<9).sort((a,b)=>a[0]-b[0]||a[1].name.localeCompare(b[1].name)).map(p=>p[1])
+ return PARLEY.nodes.rows.map(x=>[rank(x),x]).filter(p=>p[0]<9).sort((a,b)=>a[0]-b[0]||a[1].name.localeCompare(b[1].name)).map(p=>p[1])
 }
 function pwMatches(){
  const all=pwFound(),q=(PARLEY.find||'').trim()
@@ -117,7 +116,7 @@ function pwMatches(){
 function pwRecord(i){
  const n=PARLEY.nodes,r=PARLEY.rules
  if(n.state==='idle'||r.state==='idle')parleyLoad()
- const rows=n.rows.filter(x=>!PW_LEFT_OUT.has(x.id))
+ const rows=n.rows
  const sel=rows.find(x=>x.id===PARLEY.pick)
  let info=null
  if(sel){if(!PARLEY.info[sel.id])parleyInfo(sel.id);info=PARLEY.info[sel.id]}
