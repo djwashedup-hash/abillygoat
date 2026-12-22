@@ -32,12 +32,12 @@ function wheel(){
  const arc=Math.PI/4
  return loop(4,i=>`<circle cx="310" cy="255" r="${84+34*i}" fill="none" stroke="${ink}" stroke-dasharray="2 5" opacity=".6"/>`)+
  loop(8,i=>{
-  const a=arc*i, R=144, start=a-arc/2+.025
+  const a=arc*i, n=screen==='wheel'?myGrade(i):null, R=n===null?144:68+n*1.25, start=a-arc/2+.025
   const point=(k,j)=>xy(start+(arc-.05)*j/5,51+(R-51)*k/4)
   const [x,y]=xy(a,225)
   const parts=loop(4,k=>loop(5,j=>{
    const A=point(k,j),B=point(k+1,j),C=point(k+1,j+1),D=point(k,j+1)
-   const color=i===sector&&screen==='wheel'?'#f4ce64':'#cfe1a6'
+   const color=n!==null?['#997ac9','#8da7e2','#70c5be','#a5cb73','#e5cd57'][Math.min(4,Math.floor(n/20))]:i===sector&&screen==='wheel'?'#f4ce64':'#cfe1a6'
    return poly([A,B,C],ink,.85,1,blend(color,paper,((j+k)%4)*.11))+poly([A,D,C],ink,.85,1,blend(color,ink,.075*((j+k)%3)))
   }))
   return `<g class="sector" data-sector="${i}">${poly([xy(start,45),...Array.from({length:6},(_,j)=>xy(start+(arc-.05)*j/5,208)),xy(start+arc-.05,45)],'none',0,1,'transparent')}${parts}</g><g data-form="${i}" style="cursor:pointer">${textAt(x,y+6,forms[i][0],i===sector?21:17,'middle',i===sector?'#183fc1':ink,i===sector?'Book':'Mono')}</g>`

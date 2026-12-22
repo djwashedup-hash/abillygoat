@@ -1,4 +1,4 @@
-let sector=0,screen
+let sector=0,screen,tried=Array(8).fill(null) // the visitor's own grades, kept in this tab; null is not set
 const STORE='interactive-guide-dec19-v1'
 const panel=$('panel'),art=$('art'),reduced=matchMedia('(prefers-reduced-motion: reduce)')
 const go=hash=>{if(location.hash==='#'+hash)render(false);else location.hash=hash}
@@ -14,13 +14,14 @@ function goneTo(hash){
 }
 function persist(){
  updateBadge()
- try{sessionStorage.setItem(STORE,JSON.stringify({notebook}))}catch{$("spoken").textContent="This browser could not save your choices. Keep this tab open."}
+ try{sessionStorage.setItem(STORE,JSON.stringify({notebook,tried}))}catch{$("spoken").textContent="This browser could not save your choices. Keep this tab open."}
 }
 function restore(){
  try{
   const s=JSON.parse(sessionStorage.getItem(STORE))
   if(!s)return
   notebook={...startBook(),...s.notebook}
+  if(Array.isArray(s.tried)&&s.tried.length===8)tried=s.tried.map(n=>Number.isInteger(n)&&n>=0&&n<=100?n:null)
   notebook.following=(Array.isArray(notebook.following)?notebook.following:[]).filter(x=>x&&typeof x.route==='string'&&!goneTo(x.route))
    .map(x=>x.route.startsWith('book:principles')&&x.label?{...x,route:'book:pr:'+x.label}:x)
  }catch{}
@@ -48,12 +49,12 @@ function wheelPage(){
  wheelPlacesLoad()
  if(!account.signedIn()||MYW.state!=='found'||MYW.who!==account.id())mywLoad();else mywReasons()
  if(REAL.month.state==='idle')realMonth()
- show('02   /   parley',wheel(),'Choose a slice, or press and hold the middle to join the Union.',
+ show('02   /   parley',wheel(),'Drag a slice to grade it, or press and hold the middle to join the Union.',
  `${pwHeading()}${pwStops(1)}
  <section class="pw-detail" id="pw-detail" aria-label="Stop ${pwAt(1)+1} of ${PW_NAMES.length}">
  <p class="pw-where">Real places</p><h2 id="pw-title" tabindex="-1">${forms[sector][1]}</h2>
  <div class="line"><select id="sector" aria-label="Choose a slice">${forms.map(([name],i)=>`<option value="${i}" ${i===sector?'selected':''}>${num(i+1)} · ${name}</option>`).join('')}</select></div>
- ${account.signedIn()?'':'<p class="sub" id="wsame">Every slice is the same size here. <a href="#account">Sign in</a> to grade your own neighbourhood.</p>'}
+ <div id="wtry">${wheelTry()}</div>
  <div id="wmoney">${moneyWheel()}</div>
  <div id="wstory">${WHEEL_STORY[sector]?.()||''}</div>
  <div id="wplaces">${wheelPlaces()}</div>
@@ -129,7 +130,7 @@ function render(focus=true,from=null){
 }
 function clearAll(){
  notebook=startBook();lookup=featureQuery=""
- sector=0
+ sector=0;tried=Array(8).fill(null)
 }
 const accountLabel=()=>{$('acct').textContent=account.signedIn()?'Your billy account':'Sign in'}
 function chooseSlice(i){
@@ -137,6 +138,39 @@ function chooseSlice(i){
  history.replaceState(null,'','#wheel-'+i)
  render(false)
 }
+const myGrade=i=>{const k=WHEEL_KEYS[i],n=gradingReal()?MYW.draft[k]??MYW.ring.mine?.[k]:null;return Number.isInteger(n)?n:tried[i]}
+const gradingReal=()=>account.signedIn()&&MYW.state==='found'&&MYW.who===account.id()&&!!MYW.ring?.checked_in
+const gradeWord=i=>myGrade(i)===null?'Not set yet':mywWord(myGrade(i))
+function wheelTry(){
+ if(gradingReal())return '<p class="sub">Drag the slice, then save your grade below.</p>'
+ return `<label for="range">Your grade for ${forms[sector][0]}: <output id="rating" for="range">${gradeWord(sector)}</output></label>
+ <input type="range" id="range" min="0" max="100" value="${myGrade(sector)??50}" aria-valuetext="${gradeWord(sector)}">
+ <p class="sub">How is your neighbourhood doing? Only you can see this. ${account.signedIn()?'':'<a href="#account">Sign in</a> to save it.'}</p>`
+}
+function setGrade(n){
+ n=Math.round(clamp(n/100)*100)
+ if(gradingReal())MYW.draft[mywKey()]=n;else tried[sector]=n
+ $('drawing').innerHTML=wheel()
+ for(const [box,out] of [['range','rating'],['mywGrade','mywWord']])if($(box)){$(box).value=n;$(box).setAttribute('aria-valuetext',mywWord(n));$(out).textContent=mywWord(n)}
+}
+let drag
+art.onpointerdown=e=>{
+ if(!e.isPrimary||e.button!==0||screen!=='wheel')return
+ const g=e.target.closest('[data-sector]')
+ if(!g)return
+ const matrix=art.querySelector('svg').getScreenCTM().inverse()
+ chooseSlice(Number(g.dataset.sector))
+ art.setPointerCapture(e.pointerId)
+ drag={id:e.pointerId,matrix,x:e.clientX,y:e.clientY,on:false}
+}
+art.onpointermove=e=>{
+ if(!drag||drag.id!==e.pointerId||screen!=='wheel')return
+ if(!drag.on&&Math.hypot(e.clientX-drag.x,e.clientY-drag.y)<6)return
+ drag.on=true
+ const p=new DOMPoint(e.clientX,e.clientY).matrixTransform(drag.matrix)
+ setGrade((Math.hypot(p.x-310,p.y-255)-68)/1.25)
+}
+art.onlostpointercapture=()=>{if(drag?.on)persist();drag=null}
 art.onclick=e=>{
  const slice=e.target.closest('[data-sector],[data-form]')
  if(slice){chooseSlice(Number(slice.dataset.sector??slice.dataset.form));return}
@@ -147,6 +181,7 @@ art.onclick=e=>{
  else if(d.floor!==undefined)towerPick(Number(d.floor))
  else go('guide'+d.i)
 }
+panel.oninput=e=>{if(e.target.id==='range'){setGrade(Number(e.target.value));persist()}}
 panel.onchange=e=>{
  if(e.target.id==='sector'){
   chooseSlice(Number(e.target.value))

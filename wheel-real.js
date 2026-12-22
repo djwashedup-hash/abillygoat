@@ -18,6 +18,7 @@ function mywDraw(focus){
  if(screen!=='wheel'||!box)return
  const had=focus||(box.contains(document.activeElement)&&document.activeElement.id)
  box.innerHTML=wheelReal()
+ $('drawing').innerHTML=wheel();$('wtry').innerHTML=wheelTry()
  if(had&&$(had))$(had).focus({preventScroll:true})
 }
 async function mywLoad(quiet=false){
@@ -82,7 +83,7 @@ function wheelReal(){
  if(MYW.state!=='found')return `${head}<p role="status">Loading your neighbourhood’s wheel…</p>`
  const r=MYW.ring,key=mywKey(),off=MYW.busy?'aria-disabled="true"':''
  if(!r.checked_in)return `${head}<p>Check in to say you live in the neighbourhood you picked in the billy app. If you’ve moved, change it there first. We don’t ask for your location.</p><button class="next" id="mywIn" ${off}>Check in <span aria-hidden="true">→</span></button>${mywNote('in')}`
- const saved=r.mine&&Number.isInteger(r.mine[key])?r.mine[key]:null,at=MYW.draft[key]??saved??50
+ const saved=r.mine&&Number.isInteger(r.mine[key])?r.mine[key]:null,at=myGrade(sector)??50
  const all=(Array.isArray(r.forms)?r.forms:[]).find(f=>f&&f.form===key&&f.shown===true)
  const wait=r.counts_from&&new Date(r.counts_from)>new Date()
  const lo=all&&mywWord(all.low),hi=all&&mywWord(all.high),mid=all&&mywWord(all.middle)
@@ -99,7 +100,7 @@ function wheelReal(){
  <p class="note">Only people who picked your neighbourhood can see this. It updates once a day. No name is shown beside a grade or a reason. Three reports hide a reason.</p>`
 }
 document.addEventListener('input',e=>{
- if(e.target.id==='mywGrade'){const n=Number(e.target.value);MYW.draft[mywKey()]=n;$('mywWord').textContent=mywWord(n);e.target.setAttribute('aria-valuetext',mywWord(n))}
+ if(e.target.id==='mywGrade')setGrade(Number(e.target.value))
  if(e.target.id==='mywText')MYW.text[mywKey()]=e.target.value
 })
 document.addEventListener('click',e=>{
