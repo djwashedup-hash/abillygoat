@@ -101,6 +101,19 @@ function parleyPlaces(selected=-1){
   </g>`]
   }).sort((a,b)=>a[0]-b[0]).map(v=>v[1]).join('')
 }
+const pwPlain=t=>String(t||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim()
+function pwFound(){
+ const q=pwPlain(PARLEY.find)
+ if(!q)return []
+ const rank=x=>{const n=pwPlain(x.name);return n.startsWith(q)?0:n.split(/[\s-]+/).some(w=>w.startsWith(q))?1:pwPlain(x.region).split(/[\s,]+/).some(w=>w.startsWith(q))||pwPlain(x.region).startsWith(q)?2:9}
+ return PARLEY.nodes.rows.filter(x=>!PW_LEFT_OUT.has(x.id)).map(x=>[rank(x),x]).filter(p=>p[0]<9).sort((a,b)=>a[0]-b[0]||a[1].name.localeCompare(b[1].name)).map(p=>p[1])
+}
+function pwMatches(){
+ const all=pwFound(),q=(PARLEY.find||'').trim()
+ if(!q)return `<p role="status">Type the first letters. A province or state works too.</p>`
+ if(!all.length)return `<p role="status">No match for “${esc(q)}”. Try a bigger town nearby, or your province or state.</p>`
+ return `<p role="status">${all.length>5?`The first 5 of ${all.length}. Keep typing to narrow it down.`:all.length===1?'1 match.':all.length+' matches.'}</p><ul>${all.slice(0,5).map(x=>`<li><button type="button" data-nodepick="${esc(x.id)}"><b>${esc(x.name)}</b>${x.region?`<span>${esc(x.region)}</span>`:''}</button></li>`).join('')}</ul>`
+}
 function pwRecord(i){
  const n=PARLEY.nodes,r=PARLEY.rules
  if(n.state==='idle'||r.state==='idle')parleyLoad()
@@ -110,10 +123,11 @@ function pwRecord(i){
  if(sel){if(!PARLEY.info[sel.id])parleyInfo(sel.id);info=PARLEY.info[sel.id]}
  const nodeMessage=n.state==='loading'||n.state==='idle'?'<p role="status">Loading neighbourhoods from billy…</p>':n.state==='failed'?`<p role="status">billy’s records could not load just now.</p>${realRetry('parleyRetry')}`:n.state==='none'?`<p role="status">No neighbourhood on record.</p>${realRetry('parleyRetry')}`:''
  const infoMessage=info?.state==='loading'?'<p role="status">Reading the public record…</p>':info?.state==='failed'?`<p role="status">The public record could not load just now.</p>${realRetry('parleyInfoRetry')}`:''
- const picker=`${nodeMessage}<div class="pw-picker"><label for="nodePick">Neighbourhood</label><select id="nodePick" ${n.state==='found'?'':'disabled'}><option value="">Choose a neighbourhood</option>${rows.map(x=>`<option value="${esc(x.id)}"${x.id===PARLEY.pick?' selected':''}>${esc(x.name)}${x.region?' · '+esc(x.region):''}</option>`).join('')}</select></div>${infoMessage}`
+ const picker=nodeMessage||(sel?`<div class="pw-chosen"><span><b>${esc(sel.name)}</b>${sel.region?' · '+esc(sel.region):''}</span><button type="button" class="under" id="nodeChange" aria-label="Change neighbourhood">Change</button></div>`:
+  `<div class="pw-find"><label for="nodeFind">Find your town or city</label><input id="nodeFind" type="search" autocomplete="off" enterkeyhint="search" value="${esc(PARLEY.find||'')}" placeholder="Try Boston"><div id="nodeOut">${pwMatches()}</div></div>`)+infoMessage
  const found=sel&&info?.state==='found'
  let lines=''
- if(i===0)lines=sel?`<p><strong>${esc(sel.name)}</strong>${sel.region?' · '+esc(sel.region):''}. Its villages and questions are at the Villages and Town hall stops.</p>`:n.state==='found'?`<p>${rows.length} neighbourhoods to choose from.</p>`:''
+ if(i===0)lines=sel?`<p>Its villages and questions are at the Villages and Town hall stops.</p>`:n.state==='found'?`<p>${rows.length} neighbourhoods so far.</p>`:''
  if(i===2){
   const ruleText={deciding_floor_members:v=>`A village can ask its first question once it has ${v} members.`,neighbourhood_question_days:v=>`Neighbours have ${v} days to answer a question.`,keeper_term_days:v=>`Review the village keeper’s term after ${v} days.`,objection_window_days:v=>`Neighbours have ${v} days to raise an objection.`}
   const known=r.rows.filter(x=>ruleText[x.key]&&Number.isInteger(x.value_int))

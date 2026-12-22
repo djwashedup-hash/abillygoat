@@ -219,8 +219,24 @@ async function parleyInfo(id){
  }catch{info.state='failed'}
  if(screen==='parley'&&PARLEY.pick===id&&PARLEY.info[id]===info){const active=document.activeElement?.id;streetsPage(true);if(active)$(active)?.focus({preventScroll:true})}
 }
-document.addEventListener('change',e=>{
- if(e.target.id==='nodePick'){PARLEY.pick=e.target.value||null;streetsPage(true);setTimeout(()=>{$('nodePick')?.focus({preventScroll:true});document.querySelector('.pw-record')?.scrollIntoView({block:'nearest'})},0)}
+document.addEventListener('input',e=>{
+ if(e.target.id!=='nodeFind')return
+ PARLEY.find=e.target.value;$('nodeOut').innerHTML=pwMatches()
+})
+document.addEventListener('keydown',e=>{
+ if(e.target.id!=='nodeFind'||e.key!=='Enter')return
+ e.preventDefault()
+ if(pwFound().length)nodeChoose(pwFound()[0].id)
+})
+function nodeChoose(id){
+ PARLEY.pick=id;PARLEY.find='';streetsPage(true)
+ $(id?'nodeChange':'nodeFind')?.focus({preventScroll:true})
+ document.querySelector('.pw-record')?.scrollIntoView({block:'nearest'})
+}
+document.addEventListener('click',e=>{
+ const b=e.target.closest('[data-nodepick]')
+ if(b)nodeChoose(b.dataset.nodepick)
+ else if(e.target.closest('#nodeChange'))nodeChoose(null)
 })
 document.addEventListener('click',e=>{
  const id=e.target.closest('button')?.id
