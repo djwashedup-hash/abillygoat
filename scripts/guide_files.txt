@@ -16,8 +16,6 @@ build/build_y15_alone.png
 build/build_y15_grants.png
 build/build_y20_alone.png
 build/build_y20_grants.png
-campaign-data.js
-connections.js
 entries.js
 facts.js
 field.css
@@ -85,6 +83,7 @@ research-library/studies.js
 research-library/views.css
 room-window.js
 share-city.png
+social-card.png
 study.css
 switch.js
 union-more.js

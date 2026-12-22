@@ -123,8 +123,7 @@ function billyHome(){
  <div id="bt-companies" role="group" aria-label="Companies on record">${towerCompanies()}</div>
  <h2 id="bt-name" tabindex="-1">${esc(towerName(BT.id))}</h2><div id="tower">${towerHtml(BT.id,false)}</div>
  <h2>More to do here</h2>
- ${pills([['campaign','01   This month’s boycott'],['union','02   The real ballot'],['lookup','03   Search every record'],['receipt','04   Practice receipt (made-up shop)'],['basket','05   Practice basket (made-up shop)']])}
- ${action('basket',pledge?'See my pledge in billy':'Try the practice basket','secondary')}${action('gaps','What if I can’t find an alternative?')}`)
+ ${pills([['campaign','01   This month’s boycott'],['union','02   The real ballot'],['lookup','03   Search every record'],['receipt','04   Check a receipt'],['numbers','05   What we could move']])}`)
  towerDraw()
 }
 function towerOpen(id){

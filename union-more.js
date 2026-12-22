@@ -89,12 +89,12 @@ function pridePoll(){
 }
 function pridePage(){
  show('02   /   Ask a neighbourhood',boothArt,'An idea: a booth with a screen and a keyboard in every neighbourhood.',
- `<div class="eyebrow"><span class="lc">parley</span> · Practice · example ideas</div><h1>What would make you proud of your neighbourhood?</h1>
+ `<div class="eyebrow"><span class="lc">parley</span> · Example ideas</div><h1>What would make you proud of your neighbourhood?</h1>
  <p>Before any plan, we want to ask the people who live there. Everyone would add ideas and vote on each other’s. You would see what most neighbours agree on.</p>
  <div id="pride">${pridePoll()}</div>
  <p class="note">Example ideas. Nothing you tap is sent or kept.</p>
  <h2>The phone booth</h2><p>Not everyone has a phone that works for this. We want a booth in every neighbourhood, free to use, where anyone can answer.</p>
- ${action('proposals','Make a practice proposal')}${action('talk-0','Try a practice conversation','secondary')}`)
+ ${action('parley-3','See what neighbours want')}`)
 }
 
 document.addEventListener('input',e=>{

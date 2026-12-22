@@ -49,17 +49,16 @@ function pwCommon(a,b){
 }
 function pwWheel(a0,b0,r=34,z=7){
  const [x,y]=PWG(a0,b0),rx=r*Math.SQRT2,ry=rx*.39
- const hue=['#997ac9','#8da7e2','#70c5be','#a5cb73','#e5cd57']
- const slice=(v,i)=>{
-  const R=(r-3)*(.42+.58*v/100),t0=i*Math.PI/4+.04,t1=(i+1)*Math.PI/4-.04
+ const slice=(_,i)=>{
+  const R=(r-3)*.8,t0=i*Math.PI/4+.04,t1=(i+1)*Math.PI/4-.04
   const rim=Array.from({length:5},(_,k)=>{const t=mix(t0,t1,k/4);return PWG(a0+R*Math.cos(t),b0+R*Math.sin(t),z)})
-  return poly([PWG(a0,b0,z),...rim],ink,1.2,1,hue[Math.min(4,Math.floor(v/20))])
+  return poly([PWG(a0,b0,z),...rim],ink,1.2,1,'#cfe1a6')
  }
  return `<ellipse cx="${x+3}" cy="${y+2}" rx="${rx+3}" ry="${ry+2}" fill="#12372e26"/>`+
   `<path d="M${x-rx} ${y-z}v${z}A${rx} ${ry} 0 0 0 ${x+rx} ${y}v${-z}z" fill="#c9b68d" stroke="${ink}" stroke-width="1.6"/>`+
   `<ellipse cx="${x}" cy="${y-z}" rx="${rx}" ry="${ry}" fill="${paper}" stroke="${ink}" stroke-width="1.6"/>`+
   `<ellipse cx="${x}" cy="${y-z}" rx="${rx*.9}" ry="${ry*.9}" fill="none" stroke="${ink}" stroke-dasharray="2 4" opacity=".55"/>`+
-  lift(defaults.map(slice).join('')+`<ellipse cx="${x}" cy="${y-z}" rx="5" ry="2.2" fill="${paper}" stroke="${ink}" stroke-width="1.2"/>`)
+  lift(forms.map(slice).join('')+`<ellipse cx="${x}" cy="${y-z}" rx="5" ry="2.2" fill="${paper}" stroke="${ink}" stroke-width="1.2"/>`)
 }
 function pwBoard(a0,b0){
  const [x,y]=PWG(a0,b0)
@@ -141,19 +140,19 @@ function pwRecord(i){
  return `<div class="pw-record"><h3>From <span class="lc">billy’s</span> records${readDate}</h3>${picker}${lines}</div>`
 }
 const pwNone=text=>`<p class="pw-record pw-line"><b>From <span class="lc">billy’s</span> records:</b> ${text}</p>`
-const pwTry=links=>`<div class="pw-try tags"><span>Practice · made-up examples</span>${links.map(([hash,label])=>`<a href="#${hash}"${hash.startsWith('place-')?` data-mark="${hash.slice(6)}"`:''}>${label}</a>`).join('')}</div>`
+const pwTry=links=>`<div class="pw-try tags">${links.map(([hash,label])=>`<a href="#${hash}"${hash.startsWith('place-')?` data-mark="${hash.slice(6)}"`:''}>${label}</a>`).join('')}</div>`
 function pwStop(i){
  return [
   ()=>`<h2 id="pw-title" tabindex="-1">Find your neighbourhood</h2>
    <p>Pick the place you live. You can look around before you sign in.</p>
-   ${pwRecord(0)}${pwTry([['gaps','Follow my spending']])}`,
+   ${pwRecord(0)}${pwTry([['billy','Follow my spending']])}`,
   ()=>`<h2 id="pw-title" tabindex="-1">Take stock on the Wealth Wheel</h2>
    <p>Grade your neighbourhood on eight kinds of wealth: money, trust, skills, nature, culture, spirit, agency and care.</p>
    <p>Pull a slice out to warm it up, push it in to cool it down. Say why, in a line, and see why neighbours graded it.</p>
    <p>Sign in and join a neighbourhood to see its wheel. Check in to grade it. Your grades start counting a week after you first check in. A kind of wealth fills in once five neighbours’ grades count.</p>
    ${pwNone('No public record. Only people who have joined a neighbourhood see its grades.')}${pwTry([['place-6','Wealth Wheel room']])}
-   <p class="pw-line pw-example"><b>Practice · a made-up example:</b> Say a neighbourhood of 4,500 people comes together to vote on something useful for their community, like fixing their roads so their cars don’t get damaged as much. Everyone who joins contributes the same amount each month, just like your Netflix subscription.</p>
-   <div class="tags"><a href="#pool">Try a practice budget</a></div>`,
+   <p class="pw-line pw-example"><b>For example:</b> Say a neighbourhood of 4,500 people comes together to vote on something useful for their community, like fixing their roads so their cars don’t get damaged as much. Everyone who joins contributes the same amount each month, just like your Netflix subscription.</p>
+   <div class="tags"><a href="#pool">Try a budget</a></div>`,
   ()=>`<h2 id="pw-title" tabindex="-1">Join a village, or start one</h2>
    <p>A village is your own project, movement, or cause. Anyone can found one. Founding and tending it are free.</p>
    <p>What a neighbourhood is deciding is decided inside its villages.</p>
@@ -161,15 +160,15 @@ function pwStop(i){
   ()=>`<h2 id="pw-title" tabindex="-1">See what neighbours want</h2>
    <p>Propose something. Neighbours back it. Once enough do, it is researched next, to find out what it would take to build.</p>
    <p>The town hall also shows what happened here this week. Sign in to see proposals and add yours.</p>
-   ${pwRecord(3)}${pwTry([['proud','What would make you proud here?'],['place-0','Community hall'],['place-3','Market'],['proposals','Make a practice proposal']])}`,
+   ${pwRecord(3)}${pwTry([['proud','What would make you proud here?'],['place-0','Community hall'],['place-3','Market']])}`,
   ()=>`<h2 id="pw-title" tabindex="-1">Find common ground</h2>
    <p>Inside a village, the square is where the whole village answers a question together. Write your own answer and say what you think of the others. One person, one say.</p>
    <p>It works the way Pol.is does: it marks the answers every opinion group agrees on.</p>
-   ${pwNone('No public record yet.')}${pwTry([['talk-0','Try a practice conversation']])}`,
+   ${pwNone('No public record yet.')}`,
   ()=>`<h2 id="pw-title" tabindex="-1">Save for something together</h2>
    <p>In the app this is the pot, on each village’s page. Today the village’s keeper can link its own fundraiser page, outside parley (iPhone only, for now). parley never holds the money and takes no cut.</p>
    <div class="pw-planned"><h3>Planned · how a treasury could start</h3><ol><li>Neighbours decide what to save for.</li><li>The village opens its own credit union account.</li><li>Its treasurer links the account to parley, read-only.</li><li>Members pitch in, and see the balance and each payment.</li></ol></div>
-   ${pwNone('No public treasury record yet.')}${pwTry([['place-1','Treasury'],['place-5','Community garden'],['pool','Try a practice budget']])}`,
+   ${pwNone('No public treasury record yet.')}${pwTry([['place-1','Treasury'],['place-5','Community garden'],['pool','Try a budget']])}`,
   ()=>`<h2 id="pw-title" tabindex="-1">Talk in public, on Bluesky</h2>
    <p>The Social tab is where neighbours talk in public. It runs on Bluesky, so every post is a Bluesky post.</p>
    <p>Read your neighbourhood’s posts, your villages’ public feeds, or everyone’s on parley. Reading needs no account.</p>

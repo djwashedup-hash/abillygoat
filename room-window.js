@@ -48,7 +48,7 @@ const roomWindow=(()=>{
  function open(local,i,from){
   if(dlg.open)dispose()
   const map=local?'parley':'city',hash=(local?'place-':'site-')+i
-  previous=from===map || (!local&&from==='') || from==='billy'  // the phone on billy's table goes back to the table
+  previous=from===map || (!local&&from==='')
   if(!previous||!art.querySelector(`[data-route="${hash}"]`))streetsPage(local)
   const source=art.querySelector(`[data-route="${hash}"] > g`)?.getBoundingClientRect()
   room=interiors.create(local,i)
@@ -56,7 +56,7 @@ const roomWindow=(()=>{
   closing=false
   $('insideLabel').textContent=room.name
   document.title=room.name+' · Field guide'
-  $('mapExit').textContent=from==='billy'?'Kitchen table':local?'Neighbourhood':'City block'
+  $('mapExit').textContent=local?'Neighbourhood':'City block'
   $('roomTitle').textContent=room.title
   $('roomIntro').textContent=room.intro
   $('roomWheel').innerHTML=wheelThread((local?WHEEL_PLACES:WHEEL_SITES)[i])
@@ -92,7 +92,6 @@ const roomWindow=(()=>{
   scene.querySelectorAll('[data-object]').forEach(el=>el.classList.toggle('picked',+el.dataset.object===n))
   $('roomDetail').innerHTML=room.detail(n)
   if($('roomCasing').style.visibility==='hidden')$('roomDetail').style.opacity=1
-  if($('registerAmount'))$('registerAmount').textContent=money((cur.products[n].alts[switched[n]]||cur.products[n]).price)
   if(focus){
    const control=$('objectList').children[n]
    control.focus({preventScroll:true})
@@ -104,25 +103,8 @@ const roomWindow=(()=>{
   if(e.target===dlg||e.target.closest('[data-exit]'))return exit()
   const target=e.target.closest('[data-object],[data-select]')
   if(target)return select(+(target.dataset.object??target.dataset.select))
-  if(e.target.closest('[data-turn]')){
-   const card=dlg.querySelector('.pack'),back=card.classList.toggle('flipped')
-   card.setAttribute('aria-pressed',back)
-   card.setAttribute('aria-label',back?'Show the front':'Turn the package over')
-   $('ownerSlip').hidden=!back
-   dlg.querySelector('button.under[data-turn]').textContent=back?'Show front ↻':'Turn it over ↻'
-  }
-  const swap=e.target.closest('[data-alt]')
-  if(swap){
-   const n=room.selected,j=+swap.dataset.alt
-   if(switched[n]===j)delete switched[n];else switched[n]=j
-   persist()
-   $('cutaway').innerHTML=room.drawing()
-   select(n,false)
-   dlg.querySelector(`[data-alt="${j}"]`).focus({preventScroll:true})
-  }
   room.interact?.(e.target,room.selected,select)
  })
- dlg.addEventListener('input',e=>room?.input?.(e.target,room.selected))
  dlg.oncancel=e=>{e.preventDefault();exit()}
  return {open,dispose}
 })()

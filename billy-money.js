@@ -7,9 +7,9 @@ const moneyTower=()=>BT.tab===3?'':`<div id="bt-move"><h2>What if you spent some
  <label for="moveEach">Money moved each month <output id="moveOut" for="moveEach">${money(movedPick())}</output></label>
  <input type="range" id="moveEach" min="0" max="${MOVED.max}" step="5" value="${movedPick()}" aria-valuetext="${money(movedPick())} a month">
  <p id="moveSum" role="status">${movedSay(movedPick())}</p>
- <p class="note">Practice, with made-up numbers. Nothing is sent. The amount comes with you to the wheel and into parley.</p></div>`
-const moneyWheel=()=>!sector&&movedNow()?`<div class="aim"><b>You brought ${money(movedNow())} a month from <span class="lc">billy</span></b><p>${movedSum(movedNow())} <span class="sub">Practice numbers.</span></p></div>`:''
-const moneyParley=i=>movedNow()&&[0,5].includes(i)?`<div class="aim" id="pw-money"><b>What if we put that money together instead?</b><p>You brought ${money(movedNow())} a month from <span class="lc">billy</span>. ${movedSum(movedNow())} <span class="sub">Practice numbers.</span></p><a class="next" href="#pool" data-movepool>See what it could pay for<span aria-hidden="true">→</span></a></div>`:''
+ <p class="note">Example amount. Nothing is sent. The amount comes with you to the wheel and into parley.</p></div>`
+const moneyWheel=()=>!sector&&movedNow()?`<div class="aim"><b>You brought ${money(movedNow())} a month from <span class="lc">billy</span></b><p>${movedSum(movedNow())} <span class="sub">Example amount.</span></p></div>`:''
+const moneyParley=i=>movedNow()&&[0,5].includes(i)?`<div class="aim" id="pw-money"><b>What if we put that money together instead?</b><p>You brought ${money(movedNow())} a month from <span class="lc">billy</span>. ${movedSum(movedNow())} <span class="sub">Example amount.</span></p><a class="next" href="#pool" data-movepool>See what it could pay for<span aria-hidden="true">→</span></a></div>`:''
 const moneyPool=()=>movedNow()&&notebook.poolMoved&&notebook.pool[2]===movedNow()?`<p class="sub" id="poolMoved">This starts with the ${money(movedNow())} a month you brought from <span class="lc">billy</span>.</p>`:''
 document.addEventListener('input',e=>{
  if(e.target.id!=='moveEach')return

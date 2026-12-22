@@ -101,7 +101,7 @@ function accountPage(){
   `<p>We sent a code to ${esc(account.email)}.</p><form id="codeForm"><label for="otp">Code from your email</label><input id="otp" inputmode="numeric" autocomplete="one-time-code" pattern="[0-9]{6,10}" required><button>Check the code</button></form><button class="under" id="otherEmail">Use another email or get a new code</button>`:
   `<form id="emailForm"><label for="realEmail">Email address</label><input id="realEmail" type="email" autocomplete="email" required><button>Send me a code</button></form>`
  show('Live  /  Sign in',buildingDetail(6),'The same account as the billy app.',
-  `<div class="eyebrow">Live from <span class="lc">billy</span></div><h1>Sign in to <span class="lc">billy</span></h1><p>Vote on the next boycott and grade your own neighbourhood. Use the email you use in the billy app. New to billy? A code also starts your account.${signedIn?' Your practice account is separate and stays in this tab.':''}</p>
+  `<div class="eyebrow">Live from <span class="lc">billy</span></div><h1>Sign in to <span class="lc">billy</span></h1><p>Vote on the next boycott and grade your own neighbourhood. Use the email you use in the billy app. New to billy? A code also starts your account.</p>
   ${form}<p id="realMsg" role="status">${esc(liveNoticeText())}</p>${back}`)
  const msg=t=>{$('realMsg').textContent=t}
  const start=(f,line)=>{const job=account.busy={id:f.id,line};const btn=f.querySelector('button');if(btn)btn.disabled=true;msg(line);return job}

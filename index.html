@@ -24,8 +24,6 @@
 <script defer src="geometry.js"></script>
 <script defer src="facts.js"></script>
 <script defer src="plates.js"></script>
-<script defer src="campaign-data.js"></script>
-<script defer src="connections.js"></script>
 <link rel="stylesheet" href="field.css">
 <link rel="stylesheet" href="interiors.css">
 <link rel="stylesheet" href="parley.css">
@@ -66,15 +64,15 @@
 <noscript>This page needs JavaScript. You can still read the <a href="https://foodshare.net/programs/community-action-support/community-markets/">Toronto community market example</a>.</noscript>
 </section></div>
 <div id="spoken" class="sr" role="status"></div><div id="alertline" class="sr" role="alert"></div>
-<footer><span>Screens marked Practice use made-up examples. The real vote is real.</span><div class="tags"><a href="#union">Ballot</a><a id="footwheel" href="#wheel-0">Wealth Wheel</a><button data-read="principles">Research Library</button><button data-read="all">Field reports</button><a href="#apps">Get the apps</a><a href="https://abilli.app/privacy-policy.html" target="_blank" rel="noopener">Privacy ↗</a><a href="https://abilli.app/terms-of-service.html" target="_blank" rel="noopener">Terms ↗</a><a href="https://abilli.app/support.html" target="_blank" rel="noopener">Support ↗</a></div></footer>
+<footer><div class="tags"><a href="#union">Ballot</a><a id="footwheel" href="#wheel-0">Wealth Wheel</a><button data-read="principles">Research Library</button><button data-read="all">Field reports</button><a href="#apps">Get the apps</a><a href="https://abilli.app/privacy-policy.html" target="_blank" rel="noopener">Privacy ↗</a><a href="https://abilli.app/terms-of-service.html" target="_blank" rel="noopener">Terms ↗</a><a href="https://abilli.app/support.html" target="_blank" rel="noopener">Support ↗</a></div></footer>
 </main>
 <dialog id="reader" aria-labelledby="readTitle">
 <div class="readerbar"><strong id="readTitle">Research Library</strong><span id="bookSaved" role="status"></span><a id="readWheel" href="#wheel-0">Wealth Wheel</a><button id="bookFollow" hidden aria-pressed="false">Follow book</button><a id="readHome" href="#city">← Consumer Union</a><button id="closeRead">Return to guide ×</button></div>
 <div id="bookSpace"></div>
 </dialog>
-<dialog id="restart"><h2>Start again?</h2><p>This clears your demo account, votes, pledges, proposals and followed pages in this tab.</p><form method="dialog" class="controls"><button value="cancel">Keep exploring</button><button value="reset">Start again</button></form></dialog>
+<dialog id="restart"><h2>Start again?</h2><p>This clears your choices and followed pages in this tab.</p><form method="dialog" class="controls"><button value="cancel">Keep exploring</button><button value="reset">Start again</button></form></dialog>
 <dialog id="inside" aria-labelledby="insideLabel">
- <div class="roomBar"><span id="insideLabel"></span><small>Practice, unless it says real</small><button data-exit id="exitRoom">Close ×</button></div>
+ <div class="roomBar"><span id="insideLabel"></span><button data-exit id="exitRoom">Close ×</button></div>
  <div id="roomSpread">
   <div class="roomPlate">
    <div class="plateTop"><button data-exit>← <span id="mapExit"></span></button><span>Interior view</span></div>

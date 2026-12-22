@@ -1,3 +1,1 @@
 const forms=[['Money','Can people here get by, and does money stay local?'],['Trust','Do people here know and look out for each other?'],['Skills','Are skills and know-how shared here?'],['Nature','Are the land, water and food here looked after?'],['Culture','Are the stories, languages and arts here alive?'],['Spirit','Is there room here for meaning, rest and belonging?'],['Agency','Do people here have a real say in what happens?'],['Care','Is there care for children, elders and anyone who needs it?']]
-const words=['Really short','Short','Getting by','Strong','Plenty']
-const defaults=[30,67,82,49,76,50,35,60]

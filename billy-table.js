@@ -1,10 +1,10 @@
 const TABLE=[
  ['Cereal box','Who owns it?','',0,392,128],
- ['Receipt','What did I buy? · practice','receipt',-1,228,424],
+ ['Receipt','What did I buy?','receipt',-1,228,424],
  ['Shopping bag','Where else can I go?','',4,607,262],
- ['Kitchen scale','Where does my money go? · practice','basket',-1,512,420],
+ ['Kitchen scale','Where does my money go?','numbers',-1,512,420],
  ['Newspaper','What is on public record?','',3,196,262],
- ['Phone','Who do I call? · practice','site-2',-1,206,96],
+ ['Phone','Who do I call?','campaign',-1,206,96],
  ['Wealth Wheel','Who does this well?','wheel-0',-1,662,104]
 ]
 const TABLE_SLICE=[0,0,0,6,1]

@@ -69,7 +69,7 @@ function lookupPage(){
  const body=brandBody()
  show('03   /   Brand search',buildingDetail(0),'Look up a name to see the company behind it.',
  `<div class="eyebrow lc">billy · Public records</div><h1>Who owns what?</h1>${searchForm(body)}
- <div class="tags"><button class="under" id="clearBrand">Clear search</button><a href="#receipt">Practice receipt</a><a href="#apps">Get billy</a></div>`)
+ <div class="tags"><button class="under" id="clearBrand">Clear search</button><a href="#receipt">Check a receipt</a><a href="#apps">Get billy</a></div>`)
 }
 
 const realOnce=l=>l.filter((x,i)=>x.resolved_name&&l.findIndex(y=>y.resolved_name===x.resolved_name)===i)
@@ -174,7 +174,7 @@ function currentPage(){
  }
  show('01   /   This month',buildingDetail(3),'This month’s boycott, read from billy.',
  `${body}
- <div class="tags"><a href="#union">The real vote</a><a href="#practice">Practice ballot</a><a href="#pledge">Practice pledge</a></div>
+ <div class="tags"><a href="#union">The real vote</a></div>
  ${m.state==='found'?'':action('union','The real ballot for next month')}${read('principles','Open the Research Library')}`)
 }
 document.addEventListener('click',e=>{

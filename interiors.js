@@ -37,6 +37,7 @@ const interiors=(()=>{
    loop(6,k=>rect(k*w/6,h-15-9*(k%3),w/6,15+9*(k%3),k%2?'#7d9a96':'#97b9af'))+
    line([0,h/2],[w,h/2],white,4)+line([w/2,0],[w/2,h],white,4)+rect(-8,h+4,w+16,7,oak))
  }
+ const GOODS=['Corn flakes','Rolled oats','Coffee','Sparkling water']
  function label(i){
   const c=[gold,jade,coral,blue][i]
   const emblem=[
@@ -46,8 +47,8 @@ const interiors=(()=>{
    loop(6,k=>circle(19*Math.sin(k),k*9-23,k%2?7:4,white))
   ]
   return rect(0,0,100,144,c)+rect(5,5,90,134,'url(#stippling)').replace('<rect','<rect opacity=".22"')+
-   rect(5,8,90,42,white)+txt(50,26,['Morning','Bright','Breakwater','Daylight'][i],i===2?14:17)+txt(50,43,['Mill','Oats','Coffee','Soda'][i],16)+
-   g(50,88,emblem[i])+rect(9,121,82,12,white)+txt(50,131,['CORN FLAKES','ROLLED OATS','COFFEE','SPARKLING'][i],9)
+   rect(5,8,90,42,white)+txt(50,34,['CORN FLAKES','OATS','COFFEE','SPARKLING'][i],i===0?12:16)+
+   g(50,88,emblem[i])+rect(9,121,82,12,white)
  }
  function rack(i){
   const packet=(x,y)=>groupAt(x,y,.34,label(i))
@@ -57,46 +58,29 @@ const interiors=(()=>{
    rect(x,-69,20,41,c)+rect(x+3,-60,14,14,white)+rect(x,-75,20,6,ink)
   })
   return rect(0,-175,146,171,oak)+rect(3,-141,140,124,'#647970')+stock+
-    [-88,-26].map(y=>rect(-2,y,150,8,white)+rect(54,y-2,38,14,gold)+txt(73,y+9,money(cur.products[i].price),10)).join('')+
+    [-88,-26].map(y=>rect(-2,y,150,8,white)+rect(54,y-2,38,14,gold)).join('')+
     rect(3,-173,140,29,white)+txt(73,-153,['CEREAL','OATS','COFFEE','DRINKS'][i],16)
  }
  function cart(){
-  const packed=mySwitches()
-  const bag=k=>rect(0,0,98,144,white)+rect(7,7,84,130,[leaf,jade,coral,blue][k])+path([[19,46],[39,66],[79,26]],ink,9)+txt(49,98,num(k+1),27)
   return g(477,385,shadow(55,18,78)+[8,78].map(x=>circle(x,23+.39*x,10,ink)+circle(x,23+.39*x,5,white)).join('')+
    path([[-24,-87],[-5,-78],[10,15],[86,44]],ink,4)+slab(0,3,94,46,42,'#9ebeb1')+
-   loop(4,k=>packed.includes(k)?groupAt(10+21*k,-77+8*k,.29,bag(k)):'')+
    wall(0,3,rect(0,-42,94,42,jade)+loop(9,k=>rect(4+k*10,-36,5,30,white)))+
    line([-24,-87],[16,-102],ink,7))
  }
  function shop(){
-  const shelves=cur.products.map((p,i)=>{
+  const shelves=GOODS.map((_,i)=>{
    const x=11+(i%2)*153
    return part(i,face(i<2,g(x,0,rack(i))),i<2?60+x+73:380+x+73,i<2?370-.39*(x+73)-207:245+.39*(x+73)-207)
   }).join('')
   const fruit=slab(235,300,100,60,48,oak)+loop(4,k=>loop(5,j=>circle(249+j*18+k*13,246+.39*(j*18-k*13),9,[leaf,coral,gold,leaf][k])))+
    wall(235,300,rect(13,-39,76,28,paper)+txt(51,-20,'FRESH',14))
   const till=slab(149,387,166,66,61,jade)+slab(141,326,174,74,7,oak)+
-   wall(149,387,rect(13,-49,140,34,white)+txt(83,-26,'NORTH FOODS',17))+
+   wall(149,387,rect(13,-49,140,34,white)+txt(83,-26,'GROCERIES',17))+
    slab(169,314,69,42,26,blue)+slab(198,270,66,12,32,ink)+
-   wall(198,270,rect(5,-28,56,22,'#ade7bd')+txt(33,-11,'',15).replace('<text','<text id="registerAmount"'))+
+   wall(198,270,rect(5,-28,56,22,'#ade7bd'))+
    loop(4,k=>loop(3,j=>slab(175+k*14+j*9,287+k*5.46-j*3.51,10,6,3,white)))+
    slab(273,350,33,37,4,ink)+line([281,341],[307,351],gold,3)
   return base(jade,true)+shelves+fruit+plant(627,368,.83)+cart()+till
- }
- function productCard(i){
-  const p=cur.products[i],o=p.owner,alt=switched[i],selected=basket().includes(i)
-  const options=p.alts.map((a,j)=>`<button class="pick-alt" data-alt="${j}" aria-pressed="${j===alt}">
-   <span>${a.name}<small>${a.where} · ${money(a.price)} each</small></span><strong>${alt===j?'Undo':'+ Swap'}</strong></button>`).join('')
-  const change=alt===undefined?'':`<p class="ticket">${p.alts[alt].name} · ${money(costOf(i))} per month, ${money(Math.abs(costOf(i)-itemCost(p)))} ${costOf(i)>itemCost(p)?'more':'less'}.</p>`
-  return `<div class="product-info"><button class="pack" data-turn aria-pressed="false" aria-label="Turn the package over">
-   <span class="turner"><svg viewBox="-1 -1 102 146" aria-hidden="true">${label(i)}</svg>
-   <span class="packback">${p.name}<span>${o.kind==='none'?'No record':o.company}</span><i></i></span></span></button>
-   <div><h2>${p.name}</h2><p>${p.what} · ${money(p.price)} each</p><button class="under" data-turn>Turn it over ↻</button></div></div>
-   <div id="ownerSlip" hidden>${o.kind==='none'?'No ownership record for this drink.':`${p.name} → ${o.company} → ${o.owner}.`} <a href="#lookup">Search billy’s real records ↗</a></div>
-   ${!selected?`<p>This item isn’t in your pledge.</p>${action('pledge','Change your products')}`:options?`<div class="receipt-line">${p.perMonth} per month · ${money(itemCost(p))} before swaps</div>${options}${change}`:`<p>No alternative on file. Could you share an order with neighbours?</p>${action('coffee','Propose a coffee order')}`}
-   ${action('basket','See my basket · '+money(basket().reduce((sum,k)=>sum+costOf(k),0))+' / month','secondary')}
-   <a class="under" href="#campaign">This month’s real boycott</a>`
  }
  function display(kind,c){
   const panel=rect(24,-181,272,146,oak)+rect(30,-175,260,134,white)
@@ -144,34 +128,37 @@ const interiors=(()=>{
  }
  const cityRooms=[
   ['press','laptop',['Annual report','Brand files','Search desk'],['brand-0','brand-1','lookup']],
-  ['clock','laptop',['Time away','Ad policy','Compare views'],['','case-3','talk-3']],
-  ['press','phone',['Public notice','Company line','Call your MP'],['campaign','call','call']],
+  ['clock','laptop',['What we could move','Brand files','Ballot box'],['numbers','lookup','union']],
+  ['press','phone',['Public notice','The ballot','Your MP'],['campaign','union','mp']],
   null,
-  ['screen','seats',['Monthly bill','Snack bar','Audience vote'],['','case-4','talk-4']],
-  ['graph','coins',['Fees','Bank vault','Compare views'],['','case-5','talk-5']],
-  ['graph','vote',['Leaderboard','Statements','Ballot box'],['practice','talk-0','union']]
+  ['screen','seats',['Monthly bill','Brand files','What we could move'],['numbers','lookup','numbers']],
+  ['graph','coins',['Fees','Bank vault','What we could move'],['lookup','lookup','numbers']],
+  ['graph','vote',['This month’s boycott','Brand search','Ballot box'],['campaign','lookup','union']]
  ]
  const neighbourhoodRooms=[
-  ['notes','ledger',['Noticeboard','Budget files','Proposal book'],['proposals','pool','proposals']],
-  ['graph','coins',['Contributions','Vault','Projects'],['pool','pool','proposals']],
-  ['map','crate',['Delivery route','Agreements','Joint order'],['pool','guide10','coffee']],
-  ['notes','crate',['Market stalls','Shopping lists','Coffee crate'],['pool','gaps','coffee']],
-  ['tools','ledger',['Tool wall','Skills list','Repair book'],['pool','proposals','guide10'],{1:['Offer a skill','Choose a practice neighbourhood and offer to help with a project.'],2:['Fix it together','See how neighbours can share tools, skills and space.']}],
-  ['garden','beds',['Greenhouse','Seed packets','Planting beds'],['pool','guide10','proposals'],{1:['Share what you grow','See how neighbours can share seeds, tools and space.'],2:['Want a garden near you?','Choose a practice neighbourhood and propose one, or offer to help.']}],
-  ['wheel','ledger',['Wealth Wheel','Local needs','Proposal book'],['wheel-0','gaps','proposals']]
+  ['notes','ledger',['Noticeboard','Budget files','Proposal book'],['proud','pool','parley-3']],
+  ['graph','coins',['Contributions','Vault','Twenty years'],['pool','pool','twenty']],
+  ['map','crate',['Delivery route','Agreements','Joint order'],['pool','guide10','proud']],
+  ['notes','crate',['Market stalls','Shopping lists','Coffee crate'],['pool','billy','lookup']],
+  ['tools','ledger',['Tool wall','Skills list','Repair book'],['pool','proud','guide10'],{2:['Fix it together','See how neighbours can share tools, skills and space.']}],
+  ['garden','beds',['Greenhouse','Seed packets','Planting beds'],['pool','guide10','proud'],{1:['Share what you grow','See how neighbours can share seeds, tools and space.'],2:['Want a garden near you?','See what neighbours might ask for.']}],
+  ['wheel','ledger',['Wealth Wheel','Local needs','Proposal book'],['wheel-0','proud','parley-3']]
  ]
  const prompts={
   'brand-0':['Who owns this brand?','billy follows the brand up to its company, with the source and date.','Look up a brand','Quaker'],
   'brand-1':['Compare the labels','A different label can lead back to the same company.','Look up a brand','PepsiCo'],
   lookup:['Try a brand','Look up a product and follow it back to the company behind it.','Look up a brand'],
+  numbers:['What if we moved our money together?','See what homes joining could move, on real spending and published prices.','See what we could move'],
   campaign:['This month’s boycott','Read billy’s record of why, with sources and dates.','Read the real boycott'],
-  practice:['Who’s ahead?','Read the reasons for each boycott. You can move your practice vote at any time.','Open the leaderboard'],
+  mp:['Your MP','When this month’s boycott is about a bill, you can see how your MP voted.','Read the real boycott','','campaign'],
+  union:['Who should we boycott next?','Read the demands and vote for one. You can change your mind.','Open the ballot'],
+  billy:['Where does your money go?','billy follows each product to its owner, then shows where else the money could go.','Open billy'],
   pool:['Try a shared budget','Change how many neighbours join and what each person puts in each month.','Adjust the budget'],
-  proposals:['Bring an idea to the hall','Choose a practice neighbourhood to propose a project or offer to help.','Visit the hall'],
-  coffee:['One delivery for several households','Find out what the group still needs to arrange.','Plan a coffee order'],
-  gaps:['What couldn’t you replace?','Take a missing item from the basket and see what neighbours could do together.','Follow the basket'],
+  twenty:['What could a pool build in twenty years?','Move through twenty years in one picture.','See the picture'],
+  proud:['What would make you proud here?','Before any plan, we want to ask the people who live there.','Ask a neighbourhood'],
+  'parley-3':['See what neighbours want','Propose something. Neighbours back it.','See the town hall'],
   guide10:['What could we share?','Explore the field guide to shared resources and alliances.','Open the field guide'],
-  'wheel-0':['Turn the wheel','Choose a slice to see how it changes a proposal.','Explore the wheel']
+  'wheel-0':['Turn the wheel','Choose a slice to see who does it well.','Explore the wheel']
  }
  function otherRoom(local,i,name,title,intro){
   const [poster,table,labels,routes,own={}]=(local?neighbourhoodRooms:cityRooms)[i]
@@ -185,23 +172,13 @@ const interiors=(()=>{
    part(2,desk(table,c),322,460)
   function detail(n){
    const route=routes[n]
-   if(!route)return estimate(i)+action('case-'+(i===1?3:i),'Read the demand and vote')+action(cities[i][3],cities[i][4],'secondary')
-   if(route==='call'){
-    const contact=cur.calls[2-n]
-    return `<h2>${contact.who}</h2><p>“${contact.say}”</p><small>Practice only. No call is placed.</small>${action('call','Try Speed Dial')}`
-   }
-   if(route.startsWith('case-')||route.startsWith('talk-')){
-    const item=cases[+route.slice(-1)],talk=route.startsWith('talk-')
-    return `<h2>${talk?'Let’s find out what we have in common':item.name}</h2><p>${talk?item.statement:item.demand}</p>${action(route,talk?'Try it out':'Read the case and vote')}`
-   }
    if(project&&n===0){
     const on=isChosen(project.id)
     return `<h2>${project.name} · C${money(Math.round(countedCost(project)))}</h2><p>${statusFor('pool')}</p><button class="next secondary" data-fund aria-pressed="${on}">${on?'Remove from my budget':'Add to my budget'}</button>${action('pool','See what’s left')}`
    }
    if(local&&i===1&&n===1)return `<h2>Inside the vault</h2><p>${statusFor('pool')}</p>${action('pool','Review projects')}`
-   if(!local&&i===6&&n===2)return `<h2>My ballot</h2><p>${statusFor('practice')}</p>${action('practice',vote<0?'Practice: choose a boycott':'Practice: change my vote')}${action('union','Open the real ballot','secondary')}`
-   const [title,about,cta,name]=prompts[route],[heading,desc]=own[n]||[title,about]
-   return `<h2>${heading}</h2><p>${desc}</p>${name?action('lookup',cta).replace('<a','<a data-look="'+name+'"'):action(route,cta)}`
+   const [title,about,cta,name,to]=prompts[route],[heading,desc]=own[n]||[title,about]
+   return `<h2>${heading}</h2><p>${desc}</p>${name?action('lookup',cta).replace('<a','<a data-look="'+name+'"'):action(to||route,cta)}`
   }
   function interact(target,n,select){
    if(!target.closest('[data-fund]'))return
@@ -210,11 +187,12 @@ const interiors=(()=>{
    select(n,false)
    $('roomDetail').querySelector('[data-fund]').focus({preventScroll:true})
   }
-  return {name,title,intro,color:c,hint:'Tap a numbered object or choose its name.',labels,drawing,detail,input:updateEstimate,interact}
+  return {name,title,intro,color:c,hint:'Tap a numbered object or choose its name.',labels,drawing,detail,interact}
  }
  function create(local,i){
   const [name,title,intro]=(local?places:cities)[i]
-  if(!local&&i===3)return {name:'North Foods',title:'Pick something off the shelf',intro:'Turn a packet over to see who owns the brand. Try a swap and watch your basket change.',color:jade,hint:'Choose a product by number or tap a shelf.',labels:cur.products.map(p=>p.what),drawing:shop,detail:productCard}
+  if(!local&&i===3)return {name,title,intro,color:jade,hint:'Choose a product by number or tap a shelf.',labels:GOODS,drawing:shop,
+   detail:n=>`<h2>${GOODS[n]}</h2><p>Look up the brand you buy and see who owns it.</p>${action('lookup','Look up a brand')}${action('numbers','What if we moved our money together?','secondary')}`}
   return otherRoom(local,i,name,title,intro)
  }
  return {create,base,plant}

@@ -160,8 +160,8 @@ function livePage(){
  const busy=LIVE.state==='loading'||LIVE.state==='idle'
  const st=busy&&LIVE.settled!=='failed'?LIVE.settled||'loading':busy?'loading':LIVE.state
  if(st==='loading')body=`${top}<p role="status">Loading the vote from billy…</p>`
- else if(st==='failed')body=`${top}<p role="status">The live vote could not load just now. <a href="#practice">The practice ballot</a> still works.</p><p id="voteMsg" role="status">${esc(liveNoticeText())}</p>${retry}`
- else if(st==='empty')body=`${top}<p role="status">No boycotts are on the ballot right now.</p><p id="voteMsg" role="status">${esc(liveNoticeText())}</p><p class="sub"><a href="#practice">The practice ballot</a> uses made-up names.</p>`
+ else if(st==='failed')body=`${top}<p role="status">The live vote could not load just now.</p><p id="voteMsg" role="status">${esc(liveNoticeText())}</p>${retry}`
+ else if(st==='empty')body=`${top}<p role="status">No boycotts are on the ballot right now.</p><p id="voteMsg" role="status">${esc(liveNoticeText())}</p>`
  else body=`${top}<p>Mark one boycott for ${esc(month)}. These are the real choices billy has checked, read from billy’s database at ${LIVE.readAt.toLocaleTimeString('en-CA',{hour:'numeric',minute:'2-digit'}).replace(/\.$/,'')}.
   ${v.quorum?'':v.need?` Totals show once ${v.need} people have voted.`:''}</p>
   ${LIVE.leftOut?`<p>${esc(LIVE.leftOut)} is this month’s boycott, so it is left out.</p>`:''}
@@ -169,7 +169,7 @@ function livePage(){
   <div class="livelist ballot" role="group" aria-label="Ballot for ${esc(month)}">${LIVE.rows.map(liveOne).join('')}</div>
   <p id="voteMsg" role="status">${LIVE.saving?(LIVE.saving.who===account.id()?(LIVE.saving.checking?CHECKING:'Saving your vote…'):'Finishing an earlier vote. One moment.'):esc(liveNoticeText())}</p>
   ${typeof account!=='undefined'&&account.signedIn()?'<p class="sub">Signed in with your billy account. <a href="#account">Your account</a></p>':''}
-  ${action('numbers','What if we moved our money together?','secondary')}${action('parley','What neighbours could build with it','secondary')}${action('apps','Get the billy app')}<p class="sub">Want to try the steps first? <a href="#practice">The practice ballot</a> uses made-up names.</p>`
+  ${action('numbers','What if we moved our money together?','secondary')}${action('parley','What neighbours could build with it','secondary')}${action('apps','Get the billy app')}`
  show('Ballot  /  The real vote',buildingDetail(6),'Real boycotts, read from billy when you opened this page.',body+action('city','Back to the city'))
  panel.querySelectorAll('img.livelogo').forEach(img=>img.addEventListener('error',()=>{const r=document.createElement('span');r.className='livering';r.setAttribute('aria-hidden','true');r.textContent=img.dataset.letter;img.replaceWith(r)},{once:true}))
  panel.querySelectorAll('[data-realvote]').forEach(b=>b.onclick=async()=>{

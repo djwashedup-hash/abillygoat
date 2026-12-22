@@ -8,7 +8,8 @@ const WHEEL_BOOKS=[
  ['A New Social Contract',1,'Power should be democratic'],
  ['Live Long and Prosper',1,'There’s no excuse for that']
 ]
-const WHEEL_SCREENS={numbers:[0],proud:[1,6],city:[0,1,2,3,4,5,6,7],campaign:[6,0],union:[6,1],practice:[6,1],case:[6,0],results:[6],talk:[1,6],pledge:[0],billy:[0,6],receipt:[0],lookup:[0,6],brand:[0,6],basket:[0,3],gaps:[0],pool:[0,7],twenty:[0,7],proposals:[6,2],coffee:[0,1],gap:[0,1],'parley-2':[1,4],'parley-3':[6],'parley-4':[1,6],'parley-5':[0]}
+const WHEEL_SCREENS={numbers:[0],proud:[1,6],city:[0,1,2,3,4,5,6,7],campaign:[6,0],union:[6,1],billy:[0,6],receipt:[0],lookup:[0,6],brand:[0,6],pool:[0,7],twenty:[0,7],'parley-2':[1,4],'parley-3':[6],'parley-4':[1,6],'parley-5':[0]}
+const WHEEL_FIELD=[['Ottawa’s Good Food Box','1-0'],['Québec’s collective kitchens','1-2'],['Québec’s collective kitchens','1-2'],['Community markets in Toronto','1-3'],['Community markets in Toronto','1-3'],['Ottawa’s Good Food Box','1-0'],['Québec’s collective kitchens','1-2'],['Fairview in Halifax','1-1']]
 const WHEEL_SITES=[[0,6],[1,5],[6],[0,3],[0,4],[0],[6]]
 const WHEEL_PLACES=[[6,1],[0],[1],[0,3],[2],[3,7],[0,1,2,3,4,5,6,7]]
 const WHEEL_LIBRARY={'Human Potential':2,'Freedom and Dignity':6,'Live Long and Prosper':7,'Economics of Intelligence':2,'The Age of Automation':6,'Monopolies':0,'Levers of Power':6,'What most people want':6,'Lobbying Correlations':6,'Moving away':7,'The Great Law of Peace':6,'A New Social Contract':6,'What we can do about it':1,'The Water Slide Protocol':0,'The Case for Beauty':4}
@@ -18,8 +19,8 @@ function topWheel(){
  a.hidden=screen==='wheel'
  a.href='#wheel-'+(on[0]??0)
  const at=(t,r)=>(18+Math.sin(t)*r).toFixed(1)+' '+(18-Math.cos(t)*r).toFixed(1)
- a.innerHTML=`<svg viewBox="0 0 36 36" width="32" height="32" aria-hidden="true">${forms.map((_,i)=>{const m=i*Math.PI/4,w=Math.PI/8-.05,r=9+ratings[i]*.08
-  return `<path d="M${at(m-w,5)}L${at(m-w,r)}A${r} ${r} 0 0 1 ${at(m+w,r)}L${at(m+w,5)}Z" fill="${on.includes(i)?['#997ac9','#8da7e2','#70c5be','#a5cb73','#e5cd57'][Math.floor(ratings[i]/20)]:'none'}" stroke="currentColor" stroke-width="1"/>`}).join('')}</svg><span>Wealth Wheel</span>`
+ a.innerHTML=`<svg viewBox="0 0 36 36" width="32" height="32" aria-hidden="true">${forms.map((_,i)=>{const m=i*Math.PI/4,w=Math.PI/8-.05,r=14
+  return `<path d="M${at(m-w,5)}L${at(m-w,r)}A${r} ${r} 0 0 1 ${at(m+w,r)}L${at(m+w,5)}Z" fill="${on.includes(i)?'#f4ce64':'none'}" stroke="currentColor" stroke-width="1"/>`}).join('')}</svg><span>Wealth Wheel</span>`
 }
 document.addEventListener('click',e=>{
  const a=e.target.closest('a[href^="#wheel-"]')
