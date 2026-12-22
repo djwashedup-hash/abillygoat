@@ -152,7 +152,7 @@ const interiors=(()=>{
   campaign:['This month’s boycott','Read billy’s record of why, with sources and dates.','Read the real boycott'],
   mp:['Your MP','When this month’s boycott is about a bill, you can see how your MP voted.','Read the real boycott','','campaign'],
   union:['Who should we boycott next?','Read the demands and vote for one. You can change your mind.','Open the ballot'],
-  billy:['Where does your money go?','billy follows each product to its owner, then shows where else the money could go.','Open billy'],
+  billy:['Follow your money','billy follows each product to its owner, then shows where else the money could go.','Open billy'],
   pool:['Try a shared budget','Change how many neighbours join and what each person puts in each month.','Adjust the budget'],
   twenty:['What could a pool build in twenty years?','Move through twenty years in one picture.','See the picture'],
   proud:['What would make you proud here?','Before any plan, we want to ask the people who live there.','Ask a neighbourhood'],

@@ -60,7 +60,7 @@ const WHEEL_STORY={0:()=>`<h2>A city that kept more of its spending local</h2>
  <p>In Preston, England, a research group called CLES looked at what the big local institutions were buying. Over the five years since 2012/13, more of that spending stayed in the city.</p>
  <div class="wbars" role="img" aria-label="Share of that spending kept in Preston: 5% in 2012/13, 18.2% five years on">
  <span>2012/13</span><i style="width:${5/18.2*100}%"></i><b>5%</b><span>Five years on</span><i style="width:100%"></i><b>18.2%</b></div>
- <p class="sub">Share of that spending kept in Preston. “Over the five years since 2012/13, locally retained spend had increased within Preston from 5% to 18.2%”. <a href="https://cles.org.uk/community-wealth-building-in-preston/" target="_blank" rel="noopener noreferrer">CLES, community wealth building in Preston ↗</a>, read Dec 22, 2026.</p>`}
+ <p class="sub">Share of that spending kept in Preston. “Over the five years since 2012/13, locally retained spend had increased within Preston from 5% to 18.2%”. <a href="https://cles.org.uk/community-wealth-building-in-preston/" target="_blank" rel="noopener noreferrer">CLES, community wealth building in Preston ↗︎</a>, read Dec 22, 2026.</p>`}
 const wheelBridge=()=>`<h2>What could we do here?</h2><p>${sector?'':'It can start with one question: where does our money go? '}In <span class="lc">parley</span>, neighbours ask together.</p>${action('parley-0','Step into the neighbourhood')}`
 document.addEventListener('click',e=>{
  if(e.target.closest('#wheelRetry')){wheelPlacesLoad(true);if($('wplaces'))$('wplaces').innerHTML=wheelPlaces()}

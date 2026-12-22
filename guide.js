@@ -4,7 +4,7 @@ const panel=$('panel'),art=$('art'),reduced=matchMedia('(prefers-reduced-motion:
 const go=hash=>{if(location.hash==='#'+hash)render(false);else location.hash=hash}
 const money=n=>'$'+Number(n).toLocaleString('en-CA',{minimumFractionDigits:n%1?2:0,maximumFractionDigits:2})
 const action=(hash,label,tone='')=>`<a class="next ${tone}" href="#${hash}">${label}<span aria-hidden="true">→</span></a>`
-const read=(ref,label)=>`<button class="under" data-read="${ref}">${label} ↗</button>`
+const read=(ref,label)=>`<button class="under" data-read="${ref}">${label} ↗︎</button>`
 const GONE={practice:'union',case:'union',talk:'union',compare:'union',results:'union',mine:'union',pledge:'union',review:'union',
  signin:'account',call:'campaign',basket:'billy',gaps:'billy',neighbourhood:'billy',gap:'parley-0',coffee:'parley-0',proposals:'parley-0',plan:'wheel'}
 function goneTo(hash){
@@ -41,7 +41,7 @@ const lcNames=h=>String(h).replace(/\b(billy|parley)\b/g,'<span class="lc">$1</s
 function wheelRows(){
  const [book,page,title]=WHEEL_BOOKS[sector],[place,report]=WHEEL_FIELD[sector],month=REAL.month.c
  const row=(n,kind,label,target,at)=>`<${target.startsWith('#')?'a href="'+target+'"':'button data-read="'+esc(target)+'"'+(at===undefined?'':' data-page="'+at+'"')} class="row">
- <span class="num">${n}</span><span class="grow"><small>${kind}</small><b>${label}</b></span><span aria-hidden="true">↗</span></${target.startsWith('#')?'a':'button'}>`
+ <span class="num">${n}</span><span class="grow"><small>${kind}</small><b>${label}</b></span><span aria-hidden="true">↗︎</span></${target.startsWith('#')?'a':'button'}>`
  return row('01','Research Library · '+book,title,'lib:'+book,page)+row('02','Field report',place,report)+row('03','This month’s boycott',month?esc(month.company_name):'See who and why','#campaign')
 }
 function wheelPage(){

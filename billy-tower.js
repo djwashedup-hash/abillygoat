@@ -51,7 +51,7 @@ function towerLists(id,ballot){
    note:holders.length?'These are the holders billy has checked. They may not be all of them.':''},
   {rows:(x.kids||[]).map(k=>({name:String(k.name),html:`<button class="under" data-company="${esc(k.id)}">${esc(k.name)}</button>${src(k.source_url,k.as_of)}`})),lead:wait||(x.kids.length?'':'<p>No companies under it on billy’s record.</p>')},
   {rows:(x.brands||[]).map(b=>({name:b.name,html:`<b>${esc(b.name)}</b>${b.by?` <span class="sub">through ${esc(b.by)}</span>`:''}${b.notes?` <span class="sub">${esc(b.notes)}</span>`:''}${src(b.url,b.when)}`})),lead:wait||(x.brands.length?'':'<p>No brand record yet.</p>'),note:x.left?`${x.left} list ${x.left===1?'code is':'codes are'} left out of the names.`:''},
-  {rows:(x.acts||[]).map(a=>({name:BT_KIND[a.category]||'Other',value:String(a.action_date||'').slice(0,4),html:`<b>${BT_KIND[a.category]||'Other'}</b> <span class="sub">${esc(realDay(a.action_date))}</span><span>${esc(a.description)}</span><a href="${esc(liveSafe(a.url))}" target="_blank" rel="noopener noreferrer">${esc(a.source||'source')} ↗</a>`})),
+  {rows:(x.acts||[]).map(a=>({name:BT_KIND[a.category]||'Other',value:String(a.action_date||'').slice(0,4),html:`<b>${BT_KIND[a.category]||'Other'}</b> <span class="sub">${esc(realDay(a.action_date))}</span><span>${esc(a.description)}</span><a href="${esc(liveSafe(a.url))}" target="_blank" rel="noopener noreferrer">${esc(a.source||'source')} ↗︎</a>`})),
    count:x.all,lead:wait||(x.acts.length?`<p class="sub">The newest two of each kind first, then the rest: ${x.all} listed. Routine SEC filing notices are left out.</p>`:'<p>Nothing on public record in billy under this name yet.</p>'+(chain[1]?`<p><button class="under" data-company="${esc(chain[1].id)}">See ${esc(chain[1].name)}, which owns it →</button></p>`:''))},
   {rows:ballot?[]:(rec.alts||[]).map(a=>({name:String(a.name),html:`<b>${esc(a.name)}</b> <span class="sub">${esc([kinds(a),a.region].filter(Boolean).join(' · '))}</span>${a.description?`<span class="sub">${esc(a.description)}</span>`:''}${src(a.source_url,a.last_verified_at)}`})),
    lead:ballot?'<p>Where else to go is listed under it on <a href="#union">the ballot</a>.</p>':(rec.alts||[]).length?'':'<p>No checked alternative on record yet.</p>'}
@@ -117,7 +117,7 @@ function billyHome(){
  BT.table=!realId(at)
  if(id!==BT.id)Object.assign(BT,{id,tab:0,pick:-1})
  show('03   /   billy','','',
- `<div class="eyebrow lc">billy</div><p class="sub tagline">Collective intelligence and collective action</p><h1>Where does your money go?</h1>
+ `<div class="eyebrow lc">billy</div><p class="sub tagline">Collective intelligence and collective action</p><h1>Follow your money</h1>
  ${searchForm()}
  <div id="bt-top">${billyTop()}</div>
  <div id="bt-companies" role="group" aria-label="Companies on record">${towerCompanies()}</div>

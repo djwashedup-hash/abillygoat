@@ -86,7 +86,7 @@ function pictureHTML({kind,label,alt,math,weeks,parts,strips}){
 }
 function findingHTML(id){
  const f=records[id]
- const links=(f.links||[]).map(([name,url])=>'<a target="_blank" rel="noopener noreferrer" href="'+esc(url)+'" aria-label="'+esc(name+' · '+f.cite)+' (opens a new tab)">'+esc(name)+' ↗</a>').join('')
+ const links=(f.links||[]).map(([name,url])=>'<a target="_blank" rel="noopener noreferrer" href="'+esc(url)+'" aria-label="'+esc(name+' · '+f.cite)+' (opens a new tab)">'+esc(name)+' ↗︎</a>').join('')
  return '<section class="finding"><p class="claim">'+esc(f.claim.replace(/^(Cuts against|Against this): /,''))+'</p>'+
  (drawingHTML(id)||(f.chart?(f.squares==='share'?marketSquares(f.chart[0],f.chart[2]):f.squares?scaleSquares(f.chart,f.squares):chartHTML(f.chart)):''))+(f.picture?pictureHTML(f.picture):'')+(f.limit?'<aside>'+esc(f.limit.replace(/^Nearby, not a test\. ?/,''))+'</aside>':'')+
  (f.against?'<p class="against"><b>The other side.</b> '+esc(f.against)+'</p>':'')+

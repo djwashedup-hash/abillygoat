@@ -29,7 +29,7 @@ function paintInfo(){
  $('title').textContent=v.title
  $('desc').textContent=v.kind?'Start with the time it takes to pay for a home, or open any book. The research sits beside every page.':'Open a layer to find the books inside. The thicker the layer, the more pages it holds.'
  $('type').textContent=v.kind?v.rows.length+(groups.length===1?' books':' books'):groups.length+' groups'
- $('list').innerHTML=v.rows.map((r,i)=>`<button class="pick" style="--tag:${palette[r.color]}" data-i="${i}"><span class="num">${num(i)}</span><span>${r.title}</span><span>${count(r)}</span><span aria-hidden="true">↗</span></button>`).join('')
+ $('list').innerHTML=v.rows.map((r,i)=>`<button class="pick" style="--tag:${palette[r.color]}" data-i="${i}"><span class="num">${num(i)}</span><span>${r.title}</span><span>${count(r)}</span><span aria-hidden="true">↗︎</span></button>`).join('')
  $('read').textContent=v.hint
 }
 function mark(i){

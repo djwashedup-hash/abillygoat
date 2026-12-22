@@ -13,7 +13,7 @@ const places=[
  ['Community hall','Which idea should we work on?','Before any plan, we want to ask the people who live there.','proud','Ask a neighbourhood'],
  ['Treasury','What could we afford together?','Set a monthly contribution and decide how to use it.','pool','Try pooling resources'],
  ['Alliances','What could neighbours share?','Two neighbourhoods could take turns hosting a market or share the cost of a delivery.','guide10','Explore shared resources'],
- ['Market','Where does your money go?','Look inside a company. A different label can lead back to the same owner.','billy','Open billy'],
+ ['Market','Follow your money','Look inside a company. A different label can lead back to the same owner.','billy','Open billy'],
  ['Workshop','Who could help?','A project can have enough money and still need someone who knows how to repair a tool.','proud','Ask a neighbourhood'],
  ['Community garden','Could we grow more here?','Try putting a shared garden into the neighbourhood budget.','pool','Explore a garden budget'],
  ['Wealth Wheel','What do we have between us?','Choose any of the eight slices and see who does it well.','wheel-0','Turn the wheel']
@@ -21,17 +21,17 @@ const places=[
 const followButton=(route,label)=>`<button class="under follow" data-follow="${route}" aria-pressed="${notebook.following.some(x=>x.route===route)}">${notebook.following.some(x=>x.route===route)?'Following · unfollow':'Follow this'}<span class="sr"> ${esc(label)}</span></button>`
 function streetsPage(local){
  const all=local?places:cities,prefix=local?'place':'site'
- const linksList=all.map(([name],j)=>`<a href="#${prefix}-${j}" class="key" data-mark="${j}"><span class="num" style="--fill:${tone[j]}">${num(j+1)}</span>${name}<span>↗</span></a>`).join('')
+ const linksList=all.map(([name],j)=>`<a href="#${prefix}-${j}" class="key" data-mark="${j}"><span class="num" style="--fill:${tone[j]}">${num(j+1)}</span>${name}<span>↗︎</span></a>`).join('')
  if(local)return parleyPage()
  show('01   /   Consumer Union',streets(false),'Choose a place on the map or by name.',
-  `<div class="eyebrow lc">Consumer Union</div><h1>What could we change together?</h1><p>Choose a building to see how a boycott works. Try a vote, follow the money and see what neighbours could build with it.</p><div class="keys">${linksList}</div>${action('numbers','What if we moved our money together?')}${action('union','Vote on the next real boycott','secondary')+action('campaign','This month’s boycott')}`,'map')
+  `<div class="eyebrow lc">Consumer Union</div><h1>Power to the people</h1><p>See who owns what you buy. Move your money together. Decide what your neighbourhood needs.</p><div class="keys">${linksList}</div>${action('numbers','What if we moved our money together?')}${action('union','Vote on the next real boycott','secondary')+action('campaign','This month’s boycott')}`,'map')
 }
 function toggleProject(i){
    const a=notebook.projects
    if(a.includes(i))a.splice(a.indexOf(i),1);else a.push(i)
 }
 const buildingDetail=(i,local=false)=>i<2?groupAt(310,389,2.36,building(i,local)):groupAt(310,335,2.8,building(i,local))
-const pills=(arr)=>arr.map(([route,label])=>`<a class="row" href="#${route}"><b class="grow">${label}</b>↗</a>`).join('')
+const pills=(arr)=>arr.map(([route,label])=>`<a class="row" href="#${route}"><b class="grow">${label}</b>↗︎</a>`).join('')
 function catalogue(i=-1){
  chosen=i
  const s=sections[i]
@@ -48,7 +48,7 @@ function listFeatures(){
  $('matches').innerHTML=sections.map((s,i)=>{
  const matched=s.rows.filter(([t,b])=>(t+' '+b).toLowerCase().includes(q))
  if(!matched.length&&!(s.title+' '+s.app).toLowerCase().includes(q))return ''
- return `<a class="row" href="#guide${i}"><span class="num" style="--fill:${palette[i%7]}">${num(i+1)}</span><span class="grow"><b>${s.title}</b>${s.app}${q?' · '+matched.map(r=>r[0]).join(', '):''}</span>↗</a>`
+ return `<a class="row" href="#guide${i}"><span class="num" style="--fill:${palette[i%7]}">${num(i+1)}</span><span class="grow"><b>${s.title}</b>${s.app}${q?' · '+matched.map(r=>r[0]).join(', '):''}</span>↗︎</a>`
  }).join('')||'<p>No match in these books.</p><button class="under" id="clearFind">Show all features</button>'
 }
 
@@ -164,7 +164,7 @@ function updateTwenty(){
  $('twentyYear').setAttribute('aria-valuetext',when)
  $('twentyText').innerHTML=`<span class="exlabel">Made-up example · not a budget</span><h2>${when}</h2><p>${grants?`<b>${LANES[lane][0].toUpperCase()+LANES[lane].slice(1)}.</b> `:''}${text}</p>`
 }
-const appLinks=`<h2 class="appname"><img src="logos/billy-app-icon.png" width="40" height="40" alt="">billy</h2><p class="sub">Collective intelligence and collective action</p><div class="tags"><a href="https://apps.apple.com/app/id6766128365" target="_blank" rel="noopener">App Store ↗</a><a href="https://play.google.com/store/apps/details?id=com.abilli.app" target="_blank" rel="noopener">Google Play ↗</a></div><h2 class="appname"><img src="logos/parley-app-icon.png" width="40" height="40" alt="">parley</h2><p class="sub">Collective agency</p><a href="https://apps.apple.com/us/app/parley-by-billy/id6808828003" target="_blank" rel="noopener">App Store ↗</a>`
+const appLinks=`<h2 class="appname"><img src="logos/billy-app-icon.png" width="40" height="40" alt="">billy</h2><p class="sub">Collective intelligence and collective action</p><div class="tags"><a href="https://apps.apple.com/app/id6766128365" target="_blank" rel="noopener">App Store ↗︎</a><a href="https://play.google.com/store/apps/details?id=com.abilli.app" target="_blank" rel="noopener">Google Play ↗︎</a></div><h2 class="appname"><img src="logos/parley-app-icon.png" width="40" height="40" alt="">parley</h2><p class="sub">Collective agency</p><a href="https://apps.apple.com/us/app/parley-by-billy/id6808828003" target="_blank" rel="noopener">App Store ↗︎</a>`
 function updatesPage(){
  show('05   /   Following',buildingDetail(1),'Your selections stay in this tab.',
  `<h1>Following</h1><p>Open a page you saved. It stays in this tab. No messages are sent.</p>

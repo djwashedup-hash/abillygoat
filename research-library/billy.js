@@ -26,7 +26,7 @@ const billyWhen=(iso,precision)=>{
  return billyLong(iso)
 }
 const billyUrl=u=>typeof u==='string'&&/^https:\/\/[^\s"'<>]+$/.test(u)?u:''
-const billyLink=(url,label)=>billyUrl(url)?'<a target="_blank" rel="noopener noreferrer" href="'+esc(url)+'" aria-label="'+esc(label+' (opens a new tab)')+'">'+esc(label)+' ↗</a>':''
+const billyLink=(url,label)=>billyUrl(url)?'<a target="_blank" rel="noopener noreferrer" href="'+esc(url)+'" aria-label="'+esc(label+' (opens a new tab)')+'">'+esc(label)+' ↗︎</a>':''
 function billyRead(table,query){
  const ctrl=new AbortController(),timer=setTimeout(()=>ctrl.abort(),BILLY.timeout)
  return fetch(BILLY.url+table+'?select=*'+query,{signal:ctrl.signal,credentials:'omit',referrerPolicy:'no-referrer',

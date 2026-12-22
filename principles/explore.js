@@ -28,8 +28,8 @@ function paintInfo(){
  $('title').textContent=v.title
  $('desc').textContent=v.kind?'Each book opens on one principle, with the research behind it on the facing page. Wider books hold more research.':'Open a layer to find the books inside. The thicker the layer, the more pages it holds.'
  $('type').textContent=v.kind?v.rows.length+(groups.length===1?' principles':' books'):groups.length+' groups'
- $('list').innerHTML=v.rows.map((r,i)=>`<button class="pick" style="--tag:${palette[r.color]}" data-i="${i}"><span class="num">${num(i)}</span><span>${r.title}</span><span>${count(r)}</span><span aria-hidden="true">↗</span></button>`).join('')
- if(v.kind===1&&groups.length===1)$('list').insertAdjacentHTML('beforeend','<h2 class="shelf2">The research books</h2><a class="pick shelf" href="../research-library/index.html'+location.search+'#all"><span class="num">→</span><span>Monopolies, Levers of Power, Lobbying Correlations, The Age of Automation and the rest</span><span>studies and records</span><span aria-hidden="true">↗</span></a>')
+ $('list').innerHTML=v.rows.map((r,i)=>`<button class="pick" style="--tag:${palette[r.color]}" data-i="${i}"><span class="num">${num(i)}</span><span>${r.title}</span><span>${count(r)}</span><span aria-hidden="true">↗︎</span></button>`).join('')
+ if(v.kind===1&&groups.length===1)$('list').insertAdjacentHTML('beforeend','<h2 class="shelf2">The research books</h2><a class="pick shelf" href="../research-library/index.html'+location.search+'#all"><span class="num">→</span><span>Monopolies, Levers of Power, Lobbying Correlations, The Age of Automation and the rest</span><span>studies and records</span><span aria-hidden="true">↗︎</span></a>')
  $('read').textContent=v.hint
 }
 function mark(i){

@@ -69,3 +69,15 @@
 .pw-chosen{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:48px;padding:0 12px;border-left:5px solid var(--yellow)}
 .pw-chosen .under{min-height:44px;flex:none}
 .pw-find,.pw-chosen{margin-bottom:12px}
+
+@media(max-width:760px){
+ .wide{display:none}
+ .pw-pager span,.pw-pager button{white-space:nowrap}
+ .readerbar button,.readerbar a{white-space:nowrap}
+ #panel[data-page=parley] .wthread{grid-row:7}
+}
+@media(max-width:760px) and (prefers-reduced-motion:no-preference){
+ .pw-detail.arrive{animation:arrive .36s cubic-bezier(.2,.72,.18,1)}
+ @keyframes arrive{from{transform:translateY(28px);opacity:0}}
+}
+@media(max-width:360px){.pw-pager #pw-next{white-space:normal}}

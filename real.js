@@ -4,7 +4,7 @@ const realId=t=>typeof t==='string'&&/^[a-z0-9_]{1,80}$/.test(t)
 const realDay=d=>typeof d==='string'&&d?liveDate(d):''
 const realSrc=(url,date)=>{
  const u=liveSafe(url),when=realDay(date)
- return `${when?'<span class="sub">as of '+esc(when)+'</span>':''}${u?` <a href="${esc(u)}" target="_blank" rel="noopener noreferrer">source ↗</a>`:''}`
+ return `${when?'<span class="sub">as of '+esc(when)+'</span>':''}${u?` <a href="${esc(u)}" target="_blank" rel="noopener noreferrer">source ↗︎</a>`:''}`
 }
 const realTodayLine=()=>`<p class="sub">Read from billy’s database on ${esc(liveDate(new Date().toLocaleDateString('en-CA')))}.</p>`
 const realEnd=t=>/[.!?]$/.test(String(t??'').trim())?'':'.'
@@ -62,7 +62,7 @@ function brandBody(){
  else if(REAL.state==='loading')body='<p role="status">Looking in billy’s records…</p>'
  else if(REAL.state==='failed')body=`<p role="status">billy’s records could not load just now.</p>${realRetry('brandRetry')}`
  else if(REAL.state==='none')body=`<p role="status"><b>No ownership record</b> for “${esc(q)}”. billy shows only owners it has checked. Check the spelling, or try the company’s name.</p>`
- else body=`${realTodayLine()}${REAL.rows.map((r,k)=>`<a class="row" href="#brand-${k}"><span class="grow"><b>${esc(r.name||r.label)}</b>${r.brand?(r.name?'Brand: '+esc(r.label):'Brand'):'Company'}</span>↗</a>`).join('')}${REAL.more||REAL.capped?`<p class="sub" role="status">${REAL.capped?'billy may have more matches':REAL.more+' more '+(REAL.more===1?'company matches':'companies match')}. Type more of the name to narrow the list.</p>`:''}`
+ else body=`${realTodayLine()}${REAL.rows.map((r,k)=>`<a class="row" href="#brand-${k}"><span class="grow"><b>${esc(r.name||r.label)}</b>${r.brand?(r.name?'Brand: '+esc(r.label):'Brand'):'Company'}</span>↗︎</a>`).join('')}${REAL.more||REAL.capped?`<p class="sub" role="status">${REAL.capped?'billy may have more matches':REAL.more+' more '+(REAL.more===1?'company matches':'companies match')}. Type more of the name to narrow the list.</p>`:''}`
  return body
 }
 function lookupPage(){

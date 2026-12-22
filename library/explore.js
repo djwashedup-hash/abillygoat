@@ -27,7 +27,7 @@ function paintInfo(){
  $('title').textContent=v.title
  $('desc').textContent=v.kind?'Choose a spine or a title to open a book. Wider books have more pages.':'Open a layer to find the books inside. The thicker the layer, the more pages it holds.'
  $('type').textContent='Field guide   /   '+(v.kind?v.rows.length+' books':'8 books')
- $('list').innerHTML=v.rows.map((r,i)=>`<button class="pick" style="--tag:${palette[r.color]}" data-i="${i}"><span class="num">${num(i)}</span><span>${r.title}</span><span>${r.n} ${noun(r.n)}</span><span aria-hidden="true">↗</span></button>`).join('')
+ $('list').innerHTML=v.rows.map((r,i)=>`<button class="pick" style="--tag:${palette[r.color]}" data-i="${i}"><span class="num">${num(i)}</span><span>${r.title}</span><span>${r.n} ${noun(r.n)}</span><span aria-hidden="true">↗︎</span></button>`).join('')
  $('read').textContent=v.hint
 }
 function mark(i){
