@@ -14,7 +14,9 @@ abillygoat.com. Links into the apps (b/, v/, n/, parley/) and the business
 portal (business/, whose sign-in is set up for abilli.app) point at abilli.app.
 Store links are left alone.
 
-What it keeps here: CNAME, lil-i/, scripts/, .git.
+What it keeps here: CNAME, lil-i/, scripts/, .git, and every file named in scripts/guide_files.txt: the new website
+(Jason, Dec 22 2026), put here by projects/website/publish_guide.py in the billy repo. While that list exists, billy's own
+index.html is written as first-site.html, so the old front page stays readable and never replaces the new one.
 
 Run:  python scripts/copy_billy_site.py [path to billy repo] [--ref origin/main]
 """
@@ -99,14 +101,14 @@ def main():
             if exists(t) and PurePosixPath(t).suffix.lower() in PUBLIC_EXT:
                 todo.append(t)
 
-    # clear old copies (everything but KEEP), then write
-    for item in HERE.iterdir():
-        if item.name in KEEP:
-            continue
-        if item.is_dir():
-            import shutil
-            shutil.rmtree(item)
-        else:
+    # clear old copies (everything but KEEP and the new website), then write
+    listing = HERE / "scripts" / "guide_files.txt"
+    guide = set(listing.read_text(encoding="utf-8").split()) if listing.exists() else set()
+    if "index.html" not in guide and (HERE / "guide.js").exists():
+        sys.exit("STOPPED: the new website is here but scripts/guide_files.txt does not list it. Nothing was changed.")
+    for item in HERE.rglob("*"):
+        rel = item.relative_to(HERE).as_posix()
+        if item.is_file() and rel.split("/")[0] not in KEEP and rel not in guide:
             item.unlink()
     for p in sorted(seen):
         data = git(billy, "show", f"{ref}:docs/{p}", binary=True)
@@ -121,6 +123,12 @@ def main():
             data = t.encode("utf-8")
         elif p in ("sitemap.xml", "robots.txt"):
             data = data.decode("utf-8").replace(OLD, NEW).encode("utf-8")
+        if guide and p == "index.html":
+            p = "first-site.html"
+            data = data.replace(b'<link rel="canonical"', b'<meta name="robots" content="noindex">\n<link rel="canonical"', 1)
+        if p in guide:
+            print("  kept the new website's " + p)
+            continue
         out = HERE / p
         out.parent.mkdir(parents=True, exist_ok=True)
         out.write_bytes(data)

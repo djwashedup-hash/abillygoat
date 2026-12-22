@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>billy and parley — your money is already voting.</title>
+<meta name="description" content="billy shows you who really owns the brands you buy, from public records. parley helps your neighbours decide what to do about it.">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://abillygoat.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="billy and parley">
+<meta property="og:url" content="https://abillygoat.com/">
+<meta property="og:title" content="billy and parley — your money is already voting.">
+<meta property="og:description" content="billy shows you who really owns the brands you buy, from public records. parley helps your neighbours decide what to do about it.">
+<meta property="og:image" content="https://abillygoat.com/billy-goat.png">
+<meta name="twitter:card" content="summary">
+<script>document.documentElement.classList.add('js');</script>
+<link rel="stylesheet" href="/fonts/fonts.css">
+<link rel="stylesheet" href="site.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://abillygoat.com/#org",
+      "name": "Abilli",
+      "url": "https://abillygoat.com/",
+      "logo": "https://abillygoat.com/billy-goat.png",
+      "description": "A small BC benefit company that makes company ownership visible from public records, and helps neighbours decide together what to do about it. No advertisers and no investors.",
+      "email": "abilliapp@gmail.com",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "email": "abilliapp@gmail.com",
+        "url": "https://abillygoat.com/support.html"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://abillygoat.com/#website",
+      "url": "https://abillygoat.com/",
+      "name": "billy and parley",
+      "inLanguage": "en",
+      "publisher": { "@id": "https://abillygoat.com/#org" }
+    },
+    {
+      "@type": "MobileApplication",
+      "@id": "https://abillygoat.com/#billy",
+      "name": "billy",
+      "applicationCategory": "ShoppingApplication",
+      "operatingSystem": "iOS, Android",
+      "url": "https://abillygoat.com/billy.html",
+      "description": "Type a brand and see who owns it, with the source and the date it was recorded. Then find a local, independent or co-operative place to buy instead.",
+      "publisher": { "@id": "https://abillygoat.com/#org" },
+      "downloadUrl": [
+        "https://apps.apple.com/app/id6766128365",
+        "https://play.google.com/store/apps/details?id=com.abilli.app"
+      ]
+    }
+  ]
+}
+</script>
+<!-- faq-schema:start -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Is my data private?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. You can look up any brand in billy without an account. A lookup sends the barcode or the name, nothing else. There are no ads and we don't sell your data. Bank linking is opt-in and handled through Plaid, so your banking login never touches us, and your data is deleted when you disconnect."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Who's behind this?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "billy and parley are made by a small BC benefit company founded by Jason. They're built on public records with a public corrections policy. No advertisers or investors sit in the middle."
+      }
+    }
+  ]
+}
+</script>
+<!-- faq-schema:end -->
+</head>
+<body>
+<canvas id="bg" aria-hidden="true"></canvas>
+<div class="words-failed-note" role="status"></div>
+
+<header class="mast">
+  <div class="mast-in">
+    <a class="logos" href="index.html" aria-label="billy and parley"><img src="billy-goat.png" alt="" width="28" height="28"><img src="parley-icon.png" alt="" width="28" height="28"></a>
+    <nav class="tabs" aria-label="Pages">
+      <a href="index.html" aria-current="page" data-w="nav.home">start here</a>
+      <a href="power.html" data-w="nav.power">your power</a>
+      <a href="billy.html" data-w="nav.billy.deep">billy, in depth</a>
+      <a href="parley.html" data-w="nav.parley.deep">parley, in depth</a>
+    </nav>
+    <a class="mast-chip" href="https://ko-fi.com/billyapp" target="_blank" rel="noopener" data-w="support.button">chip in ♥</a>
+  </div>
+</header>
+
+<main>
+<section class="hero light">
+  <div class="wrap">
+    <span class="kick" data-w="hero.kicker">two apps · no ads · no investors</span>
+    <h1 data-w="hero.title">The Future is Regenerative.</h1>
+    <p class="lede" data-w="hero.receipts">billy isn't a shopping guide. It's how a boycott counts its receipts.</p>
+    <p class="lede" data-w="hero.lede">billy shows where your money goes. parley helps neighbours look after each other and the land. Together: a humane future, not an extractive one.</p>
+    <div class="doors">
+      <div class="door door-billy">
+        <img src="billy-goat.png" alt="">
+        <h2 data-w="door.billy.title">billy</h2>
+        <p data-w="door.billy.text">Type a brand. See who owns it, with the source. Find somewhere closer to buy.</p>
+        <div class="door-stores">
+          <a class="store" data-href="link.billy.apple" href="https://apps.apple.com/app/id6766128365" target="_blank" rel="noopener" data-w="store.apple">App Store</a>
+          <a class="store" data-href="link.billy.google" href="https://play.google.com/store/apps/details?id=com.abilli.app" target="_blank" rel="noopener" data-w="store.google">Google Play</a>
+        </div>
+        <div class="door-links">
+          <a class="go" href="#billy" data-w="door.billy.link">see billy ↓</a>
+          <a class="go" href="billy.html" data-w="billy.deeper">dig deeper into billy →</a>
+        </div>
+      </div>
+      <div class="door door-parley">
+        <img src="parley-icon.png" alt="">
+        <h2 data-w="door.parley.title">parley</h2>
+        <p data-w="door.parley.text">Ask your neighbours how your place is really doing. Then fix it together.</p>
+        <div class="door-stores">
+          <a class="store" data-href="link.parley.apple" href="https://apps.apple.com/us/app/parley-by-billy/id6808828003" target="_blank" rel="noopener" data-w="store.apple">App Store</a>
+          <a class="store" data-href="link.parley.google" href="#" target="_blank" rel="noopener" data-w="store.google">Google Play</a>
+        </div>
+        <div class="door-links">
+          <a class="go" href="#parley" data-w="door.parley.link">see parley ↓</a>
+          <a class="go" href="parley.html" data-w="parley.deeper">dig deeper into parley →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="gathered" class="gathered light" aria-labelledby="gathered-h">
+  <div class="wrap">
+    <span class="kick">what we've gathered</span>
+    <h2 id="gathered-h" class="sr-only">What billy has gathered so far</h2>
+    <!-- site-numbers:start -->
+    <ul class="gathered-list">
+      <li><strong class="n">3,085</strong><span>companies in billy's records.</span></li>
+      <li><strong class="n">9,578</strong><span>brands traced to the company that owns them. 7,055 of them checked by a second reader or checker.</span></li>
+      <li><strong class="n">17,369</strong><span>public records about what companies did.</span></li>
+      <li><strong class="n">11,277</strong><span>local, independent and co-op places to buy from instead.</span></li>
+      <li><strong class="n">1,688</strong><span>ownership links: who owns how much, across 683 owners.</span></li>
+    </ul>
+    <p class="gathered-note">Counted from billy's records on December 7, 2026. Every record shows its source and date in the app.</p>
+    <!-- site-numbers:end -->
+  </div>
+</section>
+
+<section id="why" class="app light">
+  <div class="wrap">
+    <span class="kick" data-w="why.kicker">regeneration is possible</span>
+    <h2 data-w="why.title">Remember the ozone layer?</h2>
+    <p class="lede" data-w="why.body">1987. A hole was opening in the ozone layer, the shield that protects all life from the sun. Countries agreed to stop the chemicals causing it, and every country in the UN has since joined: the first UN treaty to get everyone. The ozone layer is on track to heal by around 2040 over most of the world, if countries keep to the treaty.</p>
+    <p class="aside"><a href="https://digitallibrary.un.org/record/4000934" target="_blank" rel="noopener" data-w="why.source">WMO and UNEP, Scientific Assessment of Ozone Depletion: 2022 (highlights)</a> · <a href="https://treaties.un.org/pages/ViewDetails.aspx?src=TREATY&amp;mtdsg_no=XXVII-2-a&amp;chapter=27&amp;clang=_en" target="_blank" rel="noopener" data-w="why.source2">UN Treaty Collection, Montreal Protocol</a> · <a href="https://www.epa.gov/ozone-layer-protection/international-actions-montreal-protocol-substances-deplete-ozone-layer" target="_blank" rel="noopener" data-w="why.source3">US EPA, Montreal Protocol</a></p>
+  </div>
+</section>
+
+<section id="loop" class="app light">
+  <div class="wrap">
+    <span class="kick" data-w="loop.kicker">how it works</span>
+    <h2 data-w="loop.title">See. Switch. Build.</h2>
+    <p class="lede" data-w="loop.lede">Seven steps, from seeing who owns it to building alliances.</p>
+    <div class="feats seven">
+      <div class="feat"><h3 data-w="loop.s1.title">see</h3><p data-w="loop.s1.text">Who owns it, with the source and the date.</p></div>
+      <div class="feat"><h3 data-w="loop.s2.title">switch</h3><p data-w="loop.s2.text">Spend closer. Buy once. Get it fixed.</p></div>
+      <div class="feat"><h3 data-w="loop.s3.title">gather</h3><p data-w="loop.s3.text">Your neighbours, not your feed.</p></div>
+      <div class="feat"><h3 data-w="loop.s4.title">decide</h3><p data-w="loop.s4.text">Find what the whole room agrees on.</p></div>
+      <div class="feat"><h3 data-w="loop.s5.title">pool</h3><p data-w="loop.s5.text">Your money, your vote, every receipt public.</p></div>
+      <div class="feat"><h3 data-w="loop.s6.title">build</h3><p data-w="loop.s6.text">Tool libraries. Fridges. Repair nights.</p></div>
+      <div class="feat"><h3 data-w="loop.s7.title">build alliances</h3><p data-w="loop.s7.text">Town to town. Coming next.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="billy" class="app light">
+  <div class="wrap">
+    <h2 data-w="billy.title">Follow your money</h2>
+    <p class="lede" data-w="billy.lede">We did away with kings because luck shouldn't decide how society works. billy shows who owns the brands you buy, from public records, with the source and the date. It shows who the owners lobby, what for, and how those politicians voted.</p>
+    <div class="feats facts">
+      <div class="feat"><h3 data-w="billy.n1.title">Billionaires</h3><p data-w="billy.n1.text">Oxfam says billionaires' wealth grew by $2.5 trillion in 2025, almost as much as the bottom half of humanity holds: 4.1 billion people.</p><p class="note"><a href="https://www.oxfam.org/en/press-releases/billionaire-wealth-jumps-three-times-faster-2025-highest-peak-ever-sparking" target="_blank" rel="noopener" data-w="billy.n1.src">Oxfam, January 2026</a></p></div>
+      <div class="feat"><h3 data-w="billy.n2.title">1% = two thirds</h3><p data-w="billy.n2.text">Oxfam, drawing on research by the Stockholm Environment Institute, estimates that in 2019 the richest 1% caused as much climate pollution as the poorest two thirds of the world, about 5 billion people. Oxfam says climate breakdown and inequality are "locked in a vicious cycle".</p><p class="note"><a href="https://www.oxfam.org/en/press-releases/richest-1-emit-much-planet-heating-pollution-two-thirds-humanity" target="_blank" rel="noopener" data-w="billy.n2.src">Oxfam and the Stockholm Environment Institute, 2023</a></p></div>
+      <div class="feat"><h3 data-w="billy.n3.title">Bunkers</h3><p data-w="billy.n3.text">Some of the richest are building underground bunkers to ride out the end of the world. That's not a future. It's a cell. We think the future is regenerative and diverse: many systems, built together, not one way out for a few.</p><p class="note"><a href="https://www.penguinrandomhouse.com/books/690937/survival-of-the-richest-by-douglas-rushkoff/" target="_blank" rel="noopener" data-w="billy.n3.src">Douglas Rushkoff, Survival of the Richest (2022)</a></p></div>
+    </div>
+    <a class="deeper" href="billy.html" data-w="billy.deeper">dig deeper into billy →</a>
+
+    <div class="feats">
+      <div class="feat"><h3 data-w="billy.f1.title">Look behind the brand</h3><p data-w="billy.f1.text">Scan a brand. See who really owns it, who they lobby, and how politicians voted.</p></div>
+      <div class="feat"><h3 data-w="billy.f2.title">Redirect</h3><p data-w="billy.f2.text">Co-ops, worker-owned and local shops, right next to the big brand. parley's map adds repair shops, makerspaces, second-hand and refill.</p></div>
+      <div class="feat"><h3 data-w="billy.f3.title">Take Action</h3><p data-w="billy.f3.text">Show your receipts. Vote together on demands. Make extractive companies answer to you. It only works if we keep it going, together, and push companies to think generations ahead, not just to next quarter.</p></div>
+    </div>
+
+    <div class="picture">
+      <span class="tag" data-w="pic.tag">Illustration, not real numbers yet</span>
+      <h3 data-w="pic.billy.title">picture 20,000 members in one city</h3>
+      <div class="bignum" data-w="pic.billy.num">$1,240,000</div>
+      <p class="numlabel" data-w="pic.billy.numlabel">moved every month from big chains to local, independent and co-op shops</p>
+      <ul class="stories">
+        <li><b data-w="pic.billy.s1.title">a boycott that worked</b><span data-w="pic.billy.s1.text">9,000 members left a grocery chain. It met both demands, and the campaign closed with the receipt.</span></li>
+        <li><b data-w="pic.billy.s2.title">a bakery that doubled</b><span data-w="pic.billy.s2.text">A family bakery showed up next to a chain brand, and its regulars doubled in three months.</span></li>
+        <li><b data-w="pic.billy.s3.title">a co-op that opened</b><span data-w="pic.billy.s3.text">Enough members promised to switch that a new grocery co-op opened on the east side.</span></li>
+      </ul>
+    </div>
+
+    <div class="try">
+      <h3 data-w="billy.try.title">try it. type a brand you bought this week.</h3>
+      <form id="lookup" role="search">
+        <input id="q" type="text" placeholder="Save-On-Foods, Whole Foods…" autocomplete="off" aria-label="Brand name">
+        <button type="submit" data-w="billy.try.button">trace it</button>
+      </form>
+      <div class="chips" id="chips"><span data-w="billy.try.hint">try:</span> </div>
+      <div class="result" id="result" hidden aria-live="polite"></div>
+    </div>
+
+    <div class="shots">
+      <figure class="shot"><div class="phone"><span class="ph">screenshot goes here<br>docs/shots/billy-1.png</span><img src="shots/billy-1.png" alt="" onerror="this.remove()"></div><figcaption data-w="billy.shot1.caption">scan it, snap a receipt, or type a brand</figcaption></figure>
+      <figure class="shot"><div class="phone"><span class="ph">screenshot goes here<br>docs/shots/billy-2.png</span><img src="shots/billy-2.png" alt="" onerror="this.remove()"></div><figcaption data-w="billy.shot2.caption">who they lobby, from the public record</figcaption></figure>
+    </div>
+
+    <div class="stores">
+      <a class="stamp" data-href="link.billy.apple" href="https://apps.apple.com/app/id6766128365" target="_blank" rel="noopener" data-w="billy.store.apple">[ app store ]</a>
+      <a class="stamp" data-href="link.billy.google" href="https://play.google.com/store/apps/details?id=com.abilli.app" target="_blank" rel="noopener" data-w="billy.store.google">[ google play ]</a>
+    </div>
+    <p class="aside" data-w="billy.pro">billy is free. Pro is $2.99 USD a month and adds bank linking, for people who want to see where their money actually went.</p>
+  </div>
+</section>
+
+<section id="parley" class="app dark">
+  <div class="wrap">
+    <div class="wheel-wrap">
+      <div>
+        <h2 data-w="parley.title">Clarity Precedes Action</h2>
+        <p class="lede" data-w="parley.lede">Money isn't the only wealth. Grade your place on care, trust, nature and more. Then tend to it, together.</p>
+        <p class="wheel-hint" data-w="parley.wheel.hint">go on, grab a slice and pull it out. on a phone, press and hold it first.</p>
+        <a class="deeper" href="parley.html" data-w="parley.deeper">dig deeper into parley →</a>
+      </div>
+      <canvas class="wheel" data-grades="62,38,71,24,55,80,33,47" aria-label="A wheel of eight kinds of wealth. Drag a slice outward to warm it up, inward to cool it down."></canvas>
+    </div>
+
+    <div class="feats">
+      <div class="feat"><h3 data-w="parley.f1.title">Clarity</h3><p data-w="parley.f1.text">Care, money, trust, skills, nature, culture, spirit and agency. Grade each one for where you live. Only people there can see it, and nothing shows until five neighbours have graded.</p></div>
+      <div class="feat"><h3 data-w="parley.f2.title">Action</h3><p data-w="parley.f2.text">When we all focus on our community needs, action happens naturally. Regeneration starts here.</p></div>
+      <div class="feat"><h3 data-w="parley.f3.title">Alliances</h3><p data-w="parley.f3.text">Work within our communities and even other communities to help where we need help. You can pool community resources and decide on what to spend money on democratically.</p></div>
+    </div>
+
+    <div class="picture">
+      <span class="tag" data-w="pic.tag">Illustration, not real numbers yet</span>
+      <h3 data-w="pic.parley.title">picture one neighbourhood, a year in</h3>
+      <div class="bignum" data-w="pic.parley.num">14 projects</div>
+      <p class="numlabel" data-w="pic.parley.numlabel">funded and built by neighbours, and voted on in the open</p>
+      <ul class="stories">
+        <li><b data-w="pic.parley.s1.title">old cars, made electric</b><span data-w="pic.parley.s1.text">Local mechanics swap the engines in old cars for electric motors. Neighbours keep the car they have and stop buying gas.</span></li>
+        <li><b data-w="pic.parley.s2.title">solar over the parking lot</b><span data-w="pic.parley.s2.text">Panels now roof the grocery store lot. Cars park in the shade, and the power runs the store and the street lights.</span></li>
+        <li><b data-w="pic.parley.s3.title">a food forest</b><span data-w="pic.parley.s3.text">An empty lot became fruit and nut trees. Anyone can pick, and the school down the street plants with them.</span></li>
+      </ul>
+    </div>
+
+    <div class="shots">
+      <figure class="shot"><div class="phone"><span class="ph">screenshot goes here<br>docs/shots/parley-1.png</span><img src="shots/parley-1.png" alt="" onerror="this.remove()"></div><figcaption data-w="parley.shot1.caption">how healthy is your place?</figcaption></figure>
+      <figure class="shot"><div class="phone"><span class="ph">screenshot goes here<br>docs/shots/parley-2.png</span><img src="shots/parley-2.png" alt="" onerror="this.remove()"></div><figcaption data-w="parley.shot2.caption">the commons near you</figcaption></figure>
+    </div>
+
+    <div class="stores">
+      <a class="stamp" data-href="link.parley.apple" href="https://apps.apple.com/us/app/parley-by-billy/id6808828003" target="_blank" rel="noopener" data-w="store.apple">App Store</a>
+      <a class="stamp" data-href="link.parley.google" href="#" target="_blank" rel="noopener" data-w="store.google">Google Play</a>
+    </div>
+    <p class="aside" data-w="parley.store">On the App Store now. Google Play is coming soon.</p>
+  </div>
+</section>
+
+<section id="support" class="support dark">
+  <div class="wrap">
+    <h2 data-w="support.title">The power is yours.</h2>
+    <p class="mission" data-w="mission">We are a BC benefit company: committed in law to responsible, sustainable business and to the public benefits we name. Built to be run by the people who use it. Regeneration, not extraction.</p>
+    <p class="lede" data-w="support.text">No venture capital. No ads. No selling your data. Members keep this alive, and members decide where the money goes.</p>
+    <a class="stamp" href="https://ko-fi.com/billyapp" target="_blank" rel="noopener" data-w="support.button">chip in ♥</a>
+    <div class="faq">
+      <details><summary data-w="faq.q1">Is my data private?</summary><p data-w="faq.a1">Yes. You can look up any brand in billy without an account. A lookup sends the barcode or the name, nothing else. There are no ads and we don't sell your data. Bank linking is opt-in and handled through Plaid, so your banking login never touches us, and your data is deleted when you disconnect.</p></details>
+      <details><summary data-w="faq.q2">Who's behind this?</summary><p data-w="faq.a2">billy and parley are made by a small BC benefit company founded by Jason. They're built on public records with a public corrections policy. No advertisers or investors sit in the middle.</p></details>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="dark">
+  <div class="wrap">
+    <nav class="foot-links" aria-label="Footer">
+      <a href="privacy-policy.html">privacy</a>
+      <a href="terms-of-service.html">terms</a>
+      <a href="support.html">support</a>
+      <a href="methodology.html">methodology</a>
+      <a href="https://abilli.app/freedom.html" data-w="foot.freedom">freedom and dignity</a>
+      <a href="corrections.html">corrections</a>
+      <a href="community-guidelines.html">guidelines</a>
+      <a href="https://discord.gg/wbSURfHUk6" target="_blank" rel="noopener">discord</a>
+    </nav>
+    <div class="foot-fine" data-w="footer.line">© 2026 billy · most of the world's problems are systemic, so let's build different systems.</div>
+  </div>
+</footer>
+
+<script src="site.js"></script>
+<script src="wheel.js"></script>
+<script>
+/* count-up for the numbers strip: the real numbers are in the HTML; this only animates them */
+(function(){
+  var list = document.querySelector('.gathered-list');
+  if(!list || !('IntersectionObserver' in window)) return;
+  if(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var items = [].slice.call(list.querySelectorAll('.n')).map(function(el){
+    var real = el.textContent, to = parseInt(real.replace(/[^0-9]/g,''),10);
+    el.innerHTML = '<span class="sr-only"></span><span aria-hidden="true"></span>';
+    el.firstChild.textContent = real; el.lastChild.textContent = '0';
+    return {vis: el.lastChild, to: to};
+  });
+  var io = new IntersectionObserver(function(es){
+    if(!es[0].isIntersecting) return;
+    io.disconnect();
+    var t0 = performance.now(), D = 1200;
+    (function tick(now){
+      var p = Math.min(1, (now - t0) / D), e = 1 - Math.pow(1 - p, 3);
+      items.forEach(function(i){ i.vis.textContent = Math.round(i.to * e).toLocaleString('en-US'); });
+      if(p < 1) requestAnimationFrame(tick);
+    })(t0);
+  }, {threshold: 0.3});
+  io.observe(list);
+})();
+</script>
+<script>
+/* ---------- billy lookup demo (real, well-known ownership) ---------- */
+(function(){
+  var BRANDS = [
+    {q:'Save-On-Foods', a:['save on foods','saveon'], c:[['Brand','Save-On-Foods'],['Parent','Pattison Food Group'],['Ultimate owner','Jim Pattison Group']], n:'Ends at one of the largest private fortunes in Canada.'},
+    {q:'Shoppers Drug Mart', a:['shoppers'], c:[['Brand','Shoppers Drug Mart'],['Parent','Loblaw Companies Limited'],['Ultimate owner','George Weston Limited']], n:'The Weston family controls both the grocer and the drugstore.'},
+    {q:'Whole Foods', a:['whole foods market'], c:[['Brand','Whole Foods Market'],['Ultimate owner','Amazon.com, Inc.']], n:'Your "conscious grocer" is an Amazon subsidiary.'},
+    {q:'Tim Hortons', a:['tims','timmies'], c:[['Brand','Tim Hortons'],['Ultimate owner','Restaurant Brands International']], n:'Same parent as Burger King and Popeyes.'},
+    {q:'Sephora', a:[], c:[['Brand','Sephora'],['Ultimate owner','LVMH']], n:'Part of the world’s largest luxury group.'},
+    {q:'Instagram', a:['insta'], c:[['Brand','Instagram'],['Ultimate owner','Meta Platforms']], n:'One of Meta’s three main apps.'}
+  ];
+  var res = document.getElementById('result'), q = document.getElementById('q'), chips = document.getElementById('chips');
+  function find(s){
+    s = (s||'').trim().toLowerCase(); if(!s) return null;
+    for(var i=0;i<BRANDS.length;i++){
+      var b = BRANDS[i];
+      if(b.q.toLowerCase().indexOf(s) === 0 || b.a.some(function(x){ return x.indexOf(s) === 0; })) return b;
+    }
+    return null;
+  }
+  function esc(s){ var d = document.createElement('div'); d.textContent = s; return d.innerHTML; }
+  function show(name){
+    var b = find(name);
+    res.innerHTML = b
+      ? b.c.map(function(r,i){ return '<div class="row'+(i===b.c.length-1?' last':'')+'"><span class="lab">'+esc(r[0])+'</span><span class="nm">'+esc(r[1])+'</span></div>'; }).join('') + '<div class="note">'+esc(b.n)+'</div>'
+      : '<div class="note">"'+esc(name)+'" isn’t in this little demo. The app knows thousands more.</div>';
+    res.hidden = false;
+  }
+  BRANDS.forEach(function(b){
+    var el = document.createElement('button'); el.type = 'button'; el.textContent = b.q;
+    el.addEventListener('click', function(){ show(b.q); });
+    chips.appendChild(el);
+  });
+  document.getElementById('lookup').addEventListener('submit', function(e){ e.preventDefault(); if(q.value.trim()) show(q.value); });
+})();
+</script>
+</body>
+</html>
