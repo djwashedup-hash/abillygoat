@@ -84,8 +84,9 @@ research-library/research-books.js
 research-library/studies.js
 research-library/views.css
 room-window.js
-social-card.png
+share-city.png
 study.css
+switch.js
 union-more.js
 wealth-wheel.js
 wheel-real.js
