@@ -12,7 +12,7 @@ const WHEEL_SCREENS={numbers:[0],proud:[1,6],city:[0,1,2,3,4,5,6,7],campaign:[6,
 const WHEEL_FIELD=[['Ottawa’s Good Food Box','1-0'],['Québec’s collective kitchens','1-2'],['Québec’s collective kitchens','1-2'],['Community markets in Toronto','1-3'],['Community markets in Toronto','1-3'],['Ottawa’s Good Food Box','1-0'],['Québec’s collective kitchens','1-2'],['Fairview in Halifax','1-1']]
 const WHEEL_SITES=[[0,6],[1,5],[6],[0,3],[0,4],[0],[6]]
 const WHEEL_PLACES=[[6,1],[0],[1],[0,3],[2],[3,7],[0,1,2,3,4,5,6,7]]
-const WHEEL_LIBRARY={'Human Potential':2,'Freedom and Dignity':6,'Live Long and Prosper':7,'Economics of Intelligence':2,'The Age of Automation':6,'Monopolies':0,'Levers of Power':6,'What most people want':6,'Lobbying Correlations':6,'Moving away':7,'The Great Law of Peace':6,'A New Social Contract':6,'What we can do about it':1,'The Water Slide Protocol':0,'The Case for Beauty':4}
+const WHEEL_LIBRARY={'Human Potential':2,'Freedom and Dignity':6,'Live Long and Prosper':7,'Economics of Intelligence':2,'The Age of Automation':6,'Monopolies':0,'Levers of Power':6,'What most people want':6,'Lobbying Correlations':6,'Moving away':7,'A New Social Contract':6,'What we can do about it':1,'The Water Slide Protocol':0,'The Case for Beauty':4}
 const wheelThread=slices=>slices?`<div class="wthread" role="group" aria-label="On the Wealth Wheel"><span>On the Wealth Wheel</span>${slices.map(i=>`<a href="#wheel-${i}">${forms[i][0]}</a>`).join('')}</div>`:''
 function topWheel(){
  const a=$('topwheel'),on=WHEEL_SCREENS[screen==='parley'?'parley-'+PW.stop:screen]||[]

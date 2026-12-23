@@ -338,24 +338,6 @@ add('CoopAccounts','Central Co-op reported a 4% increase in sales in 2024. Its o
  'The co-op still spent more running the business than it earned from operations. One co-op’s accounts tell us little about other stores.',
  'Central Co-op, 2024 annual report, management report and financial statements.',
  'https://www.centralcoop.coop/s/2024-Annual-Report-Final.pdf')
-const confederacy='https://www.haudenosauneeconfederacy.com/who-we-are/'
-const onondaga='https://www.onondaganation.org/government/'
-add('Councils','The Haudenosaunee Confederacy explains that each nation has its own council for its internal affairs. The Grand Council deals with matters that affect the nations together.',
- 'The Confederacy describes the purpose of coming together as finding a peaceful way to make decisions. Its account leaves the exact founding date open.',
- 'Haudenosaunee Confederacy, Who We Are, page saved 22 November 2026.',confederacy)
-add('Clans','The Onondaga Nation explains that a Clan Mother chooses the chief who represents her clan. After warnings, she can remove a chief who fails to represent them.',
- 'The Nation describes the Clan Mother and chief working together to represent their people. This is the Nation’s account of its own government.',
- 'Onondaga Nation, Clan Mothers, page saved 22 November 2026.',onondaga+'clan-mothers/')
-add('Agreement','The Onondaga Nation describes three groups of chiefs called benches. Each bench must reach agreement before passing a decision on. All three must agree.',
- 'The Nation describes each chief as having an equal voice and responsibility in the Grand Council.',
- 'Onondaga Nation, Chiefs, page saved 22 November 2026.',onondaga+'chiefs/')
-add('Future','The Onondaga Nation says chiefs have a duty to look seven generations ahead when making decisions.',
- 'Arthur C. Parker’s 1916 written account also describes a duty to consider people yet to be born. The seven generations wording comes from the Nation’s page.',
- 'Onondaga Nation, Chiefs, saved 22 November 2026. Parker, The Constitution of the Five Nations, 1916, section 28, pp. 38–39.',onondaga+'chiefs/')
-records.Future.links.push(['Parker, section 28','https://archive.org/details/cu31924101928012/page/38/mode/2up'])
-add('History','The Confederacy’s account describes the belief that its constitution served as a model for the US Constitution.',
- 'How far that influence went remains an open question here. This account alone can’t establish which provisions the US authors adopted or why.',
- 'Haudenosaunee Confederacy, Who We Are, page saved 22 November 2026.',confederacy)
 records.Emissions={claim:'The Intergovernmental Panel on Climate Change reports that the 10% of households with the highest emissions per person contribute 34% to 45% of household emissions worldwide. The bottom half contributes 13% to 15%.',
  limit:'It counts what households use and buy. It doesn’t show that giving money or buying shared green things would cut emissions.',
  cite:'IPCC, Sixth Assessment Report, Working Group III, Summary for Policymakers, paragraph B.3.4, 2022, read 6 December 2026.'}

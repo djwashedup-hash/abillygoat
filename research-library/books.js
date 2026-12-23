@@ -209,23 +209,6 @@ book('Moving away','tree',[
  'You and your neighbours keep coming back. The till gets busier. Is that enough to cover wages, rent and the next broken fridge?\nIf we want an alternative to last, members need a way to see the books and a say in the decisions that follow.',
  'CoopAccounts']
 ]),
-book('The Great Law of Peace','tree',[
- ['What can a nation decide for itself?',
- 'The Haudenosaunee Confederacy describes a way for nations to make decisions together while each keeps responsibility for its own affairs.\nStart with the question of who decides which matters belong to everyone. Read the Confederacy’s own account alongside the Onondaga Nation’s description of its government.',
- 'Councils'],
- ['Who can call a leader to account?',
- 'Choosing a representative is one decision. Deciding what to do if that person stops representing you is another.\nIn the Onondaga Nation’s account, a Clan Mother has a continuing responsibility to the people her chief speaks for.',
- 'Clans'],
- ['What happens when people disagree?',
- 'Imagine hearing that a council reached a decision. That tells you little about what had to happen before the discussion could end.\nThe Onondaga Nation describes how a decision moves through the Grand Council and whose agreement it needs along the way.',
- 'Agreement'],
- ['Who will live with the decision?',
- 'A decision about a river can last longer than the lives of everyone in the room. How do the people making it account for those who will live downstream years from now?\nThere’s a reason to read a living Nation’s account alongside a written record from a century ago.',
- 'Future'],
- ['Whose history are we reading?',
- 'People often ask what the authors of the US Constitution learned from the Haudenosaunee. That question deserves care.\nThere’s another reason to read the Great Law. The Haudenosaunee govern themselves today. Their account matters in its own right.',
- 'History']
-]),
 book('A New Social Contract','calendar',[
  ['We need a new social contract',
  'We need a new social contract. One that benefits the many over the few. We’ve done it before and this is the fight of our life.\nI want to know what a life is like when people can just follow their purpose, their genius without these conditions that make it so you have to work just to stay alive. That world is so unimaginable. But it’s worth exploring.',
@@ -300,6 +283,6 @@ const OPENING=[
  ['Daily life and material conditions have broken upward mobility. Over the last 70 years time has been stolen from the average worker. Your work is worth less and less.',['Freedom and Dignity','Live Long and Prosper']],
  ['Power has consolidated into fewer and fewer hands.',['Monopolies','Levers of Power','Lobbying Correlations']],
  ['We need to collaborate beyond politics, beyond purity. We have much more in common with one another.',['What most people want','What we can do about it','Moving away']],
- ['We need a new social contract. One that benefits the many over the few.',['A New Social Contract','The Great Law of Peace','The Water Slide Protocol']],
+ ['We need a new social contract. One that benefits the many over the few.',['A New Social Contract','The Water Slide Protocol']],
  ['For intelligence to flourish, humans need to flourish.',['Human Potential','Economics of Intelligence','The Age of Automation','The Case for Beauty']]
 ]
