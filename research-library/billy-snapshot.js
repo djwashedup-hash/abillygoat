@@ -251,7 +251,7 @@ const BILLY_SNAPSHOT={
 "source_title": "Complaint, United States v. Live Nation Entertainment and Ticketmaster, paragraph 168, filed 23 May 2024",
 "source_url": "https://www.justice.gov/atr/media/1353101/dl",
 "publisher": "US Department of Justice, Antitrust Division (court complaint)",
-"note": "This is what the Department of Justice and the states claimed in court, not a ruling. The complaint says: \"in 2022 Ticketmaster accounted for at least 80% of the total face value associated with all concert tickets sold at major concert venues.\" The share shown, 80, is the \"at least\" figure. Live Nation owns Ticketmaster. It is from the first complaint; later filings exist that we have not read.",
+"note": "The 80% share is what the Department of Justice and the states claimed in court, not a finding by the jury. The complaint says: \"in 2022 Ticketmaster accounted for at least 80% of the total face value associated with all concert tickets sold at major concert venues.\" The share shown, 80, is the \"at least\" figure. Live Nation owns Ticketmaster. On April 15, 2026, a jury found that the two broke antitrust law (New York Attorney General, April 15, 2026). A judge decides the penalties separately.",
 "sort": 200,
 "checked": true,
 "category": "fun"

@@ -114,7 +114,7 @@ book('Monopolies','receipt',[
  'You pick up a prescription at the counter. Some of the work happens before you get there, in companies most people never deal with directly.\nHow many of those companies are there?',
  'M10',['markets:14']],
  ['Who sells the tickets?',
- 'You want to see a band. You search for tickets. How many places are there to buy them?\nThe US government has made a claim in court about one company. A claim is not a ruling.',
+ 'You want to see a band. You search for tickets. How many places are there to buy them?\nThe US government made a claim in court about one company. In April 2026, a jury found that it broke antitrust law.',
  'M11',['markets:18']],
  ['Who holds the money?',
  'Think of the banks you could walk into on your street. Now think of who holds the money in the whole country.\nA senior Bank of Canada official has spoken about it, and about the benefits as well as the risks.',

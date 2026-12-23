@@ -142,15 +142,23 @@ Object.assign(records,{
   ]
  },
  "M11": {
-  "claim": "The US government says in court that one company accounted for at least 80% of the face value of concert tickets sold at major venues in 2022. It is a claim, not a ruling.",
+  "claim": "The US government said in court that one company accounted for at least 80% of the face value of concert tickets sold at major venues in 2022. On April 15, 2026, a jury found that Live Nation and Ticketmaster broke antitrust law.",
   "quote": "Complaint para. 168: \"Live Nation--through Ticketmaster--has a durable monopoly in primary concert ticketing offerings to fans at major concert venues in the United States. For example, in 2022 Ticketmaster accounted for at least 80% of the total face value associated with all concert tickets sold at major concert venues.\"",
-  "limit": "An allegation in a complaint. We did not check where the case stands now. 'Major concert venues' is defined in the complaint.",
-  "against": "Live Nation disputes the case; we did not read its answer or statement at source.",
-  "cite": "US Department of Justice and states (complaint, United States v. Live Nation Entertainment and Ticketmaster). Published 2024-05-23. Paragraph 168, PDF p. 70 (also para. at PDF p. 67). Read 20 December 2026.",
+  "limit": "The 80% figure comes from the complaint, not from the jury. 'Major concert venues' is defined in the complaint. The Justice Department settled during the trial, and New York and 33 other attorneys general carried on. A judge decides the penalties separately. We did not find that decision as of December 22, 2026.",
+  "against": "Live Nation contests the verdict. It has asked the judge to overturn it or order a new trial. We did not find a decision on that as of December 22, 2026.",
+  "cite": "US Department of Justice and states (complaint, United States v. Live Nation Entertainment and Ticketmaster). Published 2024-05-23. Paragraph 168, PDF p. 70 (also para. at PDF p. 67). Read 20 December 2026. Verdict: New York Attorney General, April 15, 2026. Live Nation’s request to the judge: TicketNews, July 2026. Both read December 22, 2026.",
   "links": [
    [
     "Read the source",
     "https://www.justice.gov/atr/media/1353101/dl"
+   ],
+   [
+    "Read the verdict announcement",
+    "https://ag.ny.gov/press-release/2026/attorney-general-james-and-coalition-states-win-trial-against-live-nation-and"
+   ],
+   [
+    "Read about Live Nation’s request",
+    "https://www.ticketnews.com/2026/07/live-nation-states-clash-over-new-antitrust-ruling-before-post-trial-hearing/"
    ]
   ]
  },
