@@ -271,3 +271,6 @@ html:has(#totalPool){scroll-padding-top:150px}
 .livecase .tally{margin:.4rem 0}.livecase .tally p{margin:0 0 4px}.livecase .tally i{display:block;height:18px;background:var(--blue);border:1px solid currentColor}
 
 @media(max-width:820px){.keys{grid-template-columns:repeat(auto-fit,minmax(min(100%,9.2rem),1fr))}}
+
+.cu{display:flex;align-items:center;gap:10px;font-size:20px;font-weight:810;letter-spacing:-.055em;line-height:.88;white-space:nowrap;margin:0 0 22px}.cu svg{color:var(--blue);flex:none}
+@media(max-width:760px){.cu{margin:14px 0 0}.spread:has(#panel[data-page=city]) #plate{grid-row:4}#panel[data-page=city] .next.secondary{grid-row:5}#panel[data-page=city] .keys{grid-row:6}}

@@ -24,7 +24,7 @@ function streetsPage(local){
  const linksList=all.map(([name],j)=>`<a href="#${prefix}-${j}" class="key" data-mark="${j}"><span class="num" style="--fill:${tone[j]}">${num(j+1)}</span>${name}<span>↗︎</span></a>`).join('')
  if(local)return parleyPage()
  show('01   /   Consumer Union',streets(false),'Choose a place on the map or by name.',
-  `<div class="eyebrow lc">Consumer Union</div><h1>Power to the people</h1><p>See who owns what you buy. Move your money together. Decide what your neighbourhood needs.</p><div class="keys">${linksList}</div>${action('numbers','What if we moved our money together?')}${action('union','Vote on the next real boycott','secondary')+action('campaign','This month’s boycott')}`,'map')
+  `<div class="cu"><svg viewBox="0 0 56 54" width="43" height="42" aria-hidden="true"><path d="M6 4V29A22 22 0 0 0 50 29V4M19 4V29A9 9 0 0 0 37 29V4" fill="none" stroke="currentColor" stroke-width="9"/></svg><span>Consumer<br>Union</span></div><h1>Power to the people</h1><p>See who owns what you buy. Move your money together. Decide what your neighbourhood needs.</p><div class="keys">${linksList}</div>${action('numbers','What if we moved our money together?')}${action('union','Vote on the next real boycott','secondary')+action('campaign','This month’s boycott')}`,'map')
 }
 function toggleProject(i){
    const a=notebook.projects
