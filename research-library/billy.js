@@ -69,9 +69,10 @@ function billyMarket(m,firms,companies){
   (names.length?'<p class="named">Companies billy has a page for here: '+esc(names.join(', '))+'.</p>':'')+
   '<p class="src">'+esc([m.publisher,m.source_title].filter(Boolean).join(', '))+'</p><div class="links">'+billyLink(m.source_url,'Read the source')+'</div></div>'
 }
+const BILLY_LAND={CA:'Canada',US:'United States'}
 function billyLesson(l,withAction){
  const when=l.happened_on?billyWhen(l.happened_on,l.date_precision):''
- return '<li class="bl"><h4>'+(when?'<span class="when">'+esc(when)+'</span> ':'')+esc(l.title)+'</h4><p>'+esc(l.body)+'</p>'+
+ return '<li class="bl"><h4>'+(when?'<span class="when">'+esc(when)+'</span> ':'')+(BILLY_LAND[l.country]?'<span class="when">'+BILLY_LAND[l.country]+'</span> ':'')+esc(l.title)+'</h4><p>'+esc(l.body)+'</p>'+
   (l.expert?'<p class="by">'+esc(l.expert)+'</p>':'')+
   '<p class="src">'+esc(l.source_title||'')+'</p><div class="links">'+
   (withAction&&l.action_url?billyLink(l.action_url,l.action_label||'Open the page'):'')+billyLink(l.source_url,'Read the source')+'</div></li>'

@@ -9,7 +9,7 @@ function view(hash){
  const rows=parent?parent.books.map((q,i)=>({title:q.title,n:Math.max(.6,q.findings.length),found:q.findings.length,color:(a+i)%palette.length,to:'#group-'+a+'-book-'+i})):
   groups.map((g,i)=>({title:g.title,n:g.n,color:i,to:'#group-'+i}))
  const v={kind,rows,parent,book,b,id:book?hash:groups.length===1||!parent?'#all':'#group-'+a,parentId:groups.length===1?'#all':'#group-'+a,
-  title:book?.title||(groups.length===1?'What could we change together?':parent?.title)||'Explore the library',
+  title:book?.title||(groups.length===1?'Our Principles':parent?.title)||'Explore the library',
   total:rows.reduce((s,r)=>s+r.n,0),
   hint:parent?'Choose a book to start reading.':'Choose a slice to pull it out.'}
  v.poses=layout({...v,kind:parent?1:0})
@@ -27,7 +27,7 @@ function paintInfo(){
  if(v.book)return
  $('figure').textContent=v.kind?(groups.length===1?'Reading order':'Fig. '+num(1+groups.indexOf(v.parent))+' / Books'):'Fig. 01 / Layers'
  $('title').textContent=v.title
- $('desc').textContent=v.kind?'Start with the time it takes to pay for a home, or open any book. The research sits beside every page.':'Open a layer to find the books inside. The thicker the layer, the more pages it holds.'
+ $('desc').textContent=v.kind?'Backed with empirical data. Open any book. The research sits beside every page.':'Open a layer to find the books inside. The thicker the layer, the more pages it holds.'
  $('type').textContent=v.kind?v.rows.length+(groups.length===1?' books':' books'):groups.length+' groups'
  $('list').innerHTML=v.rows.map((r,i)=>`<button class="pick" style="--tag:${palette[r.color]}" data-i="${i}"><span class="num">${num(i)}</span><span>${r.title}</span><span>${count(r)}</span><span aria-hidden="true">↗︎</span></button>`).join('')
  $('read').textContent=v.hint

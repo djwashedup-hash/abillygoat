@@ -6,13 +6,13 @@ const books=[
 book('Freedom and Dignity','clock',[
  ['Time to just live is expensive',
  'Over the last 70 years, time has been stolen from the average worker. People have to work harder but never attain a sense of agency. And people are dying to live.\nTime to live is the point: time to think one’s own thoughts. If people were able to work less because they have money, their priorities would change and the rat race would slow. That’s the hypothesis.',
- 'P16 P14 Land P15 P13 P18 P17 P12',,{open:2,against:3}],
+ 'P16 P14 P99 Land P15 P13 GroceriesUS P18 P17 P12',,{open:3,against:3}],
  ['A healthy republic needs time',
  'People don’t have time. Shouldn’t we have a republic that cares about the health of the republic? As it stands, it doesn’t.\nNothing is as precious as being alive, yet none of us get to recognize living as the most important thing. If we changed that, imagine what we would create. Imagine a world where we consumed wisely and lived wisely.',
- 'CB6 B10 B11',,{open:2}],
+ 'CB6 B10 CB8 B11',,{open:3}],
  ['There is no excuse for poverty',
  'Government is supposed to be a check on greed. It has failed, and power has consolidated into fewer and fewer hands. Isn’t the government’s job to seek out the best things to do for the people, and not just listen to lobbyists?\nThere is no excuse for leaving anyone’s needs unmet. We need a new social contract, one that benefits the many over the few.',
- 'P24 P04 P19 P03',,{open:2,against:1}],
+ 'P24 ChildrenBoth P04 P19 P03',,{open:3,against:1}],
  ['Regeneration is more fruitful than extraction',
  'We need to look to Indigenous wisdom and leadership. Indigenous peoples have environmental practices and stewardship built into the culture. We have forest fires, and Indigenous peoples had practices to protect against them. Instead of adapting, we’re still arguing over the climate crisis.\nA more interesting world is one of regeneration and curiosity, with more food grown locally.',
  'F21 P25 T62 P26 P27 P28',,{open:2,against:2}],
@@ -126,10 +126,10 @@ book('Monopolies','receipt',[
  'Two companies in the same market become one. The shelf looks the same on Monday.\nDid prices change later? Researchers have gone back and looked.',
  'M14'],
  ['Is it getting worse across the economy?',
- 'One market is a story. Canada has hundreds of industries.\nHow many of them have just a few big companies, and is that changing?',
+ 'One market is a story. Canada and the United States each have hundreds of industries.\nHow many of them have just a few big companies, and is that changing?',
  'M15'],
  ['What if rivals agree on a price?',
- 'Two bakeries on the same street agree to charge the same for a loaf. You can’t see the agreement from the shelf.\nIn Canada that is a crime. What happens when it comes out?',
+ 'Two bakeries on the same street agree to charge the same for a loaf. You can’t see the agreement from the shelf.\nIn Canada and in the United States, that is a crime. What happens when it comes out?',
  'M13'],
  ['How did we get here?',
  'Rules about big companies were written one case at a time, in two countries, over more than a century.\nHere is the timeline billy keeps, with the source for each event.',
@@ -183,16 +183,16 @@ book('What most people want','calendar',[
 ]),
 book('Lobbying Correlations','calendar',[
  ['Who spoke to whom?',
- 'Start with a bill, a name and a date. In Canada, billy puts reports that name a bill beside the votes of MPs named in those reports.\nTake Bill C-39. What could you learn about it before the vote? What could you only learn later?',
+ 'Start with a bill, a name and a date. In Canada, billy puts reports that name a bill beside the votes of members of Parliament (MPs) named in those reports.\nTake Bill C-39. What could you learn about it before the vote? What could you only learn later?',
  'Contact'],
  ['Who else asked to be heard?',
  'The same bill can bring a conservation group and a teachers’ union to Parliament for different reasons. A search for the bill number finds both.\nOpen the descriptions. What part of the bill did each group name?',
  'UnionContact LC05 LC06 LC07 LC12'],
  ['What did MPs actually vote on?',
- 'Read the words that came before the vote. An MP can agree to send a bill to a committee and still want parts of it changed.\nThe question on the floor matters as much as the final count.',
+ 'Read the words that came before the vote. A member can agree to send a bill to a committee and still want parts of it changed.\nThe question on the floor matters as much as the final count.',
  'Division'],
  ['When could you have known?',
- 'Suppose you checked the register on the morning of the vote. A conversation that had already happened was still missing from the public list.\nOnce the report is public, you can ask your MP, “What did you hear, and what did you do with it?”',
+ 'Suppose you checked the register on the morning of the vote. A conversation that had already happened was still missing from the public list.\nOnce the report is public, you can ask your elected official, “What did you hear, and what did you do with it?”',
  'Posted LC08']
 ]),
 book('Moving away','tree',[
@@ -225,6 +225,26 @@ book('A New Social Contract','calendar',[
  ['Chase redemption as a society',
  'I don’t think we should chase victory, I think we should chase redemption as a society. And healing. Everyone loves a redemption arc. And so much of our society is wired against redemption. It’s more like a punishment society.\nI think we need to think about healing and redemption, and that requires redistribution of wealth.',
  'P61']
+]),
+book('Climate Change','tree',[
+ ['Be proactive instead of reactive',
+ 'Being proactive is better than being reactive. Especially with climate change, like forest fires and beyond.\nWe need radical change, and we need to redirect attention to solutions.',
+ 'ReadyCA ReadyUS InfraCA',,{open:2}],
+ ['What would it really cost?',
+ 'We should find out how much it would take to fix climate change.\nCanada alone needs C$125 billion to C$140 billion every year, by Ottawa’s own 2022 count.',
+ 'CostCA CostUS',,{open:2}],
+ ['Reconsider how we use energy',
+ 'Reconsidering energy consumption is a new social contract. Not that we don’t consume. Not that we don’t work.\nWe make a treaty that we continue to work as long as people have the power.',
+ 'WhoEmits Paths Budget CarbonPrice',,{open:2}],
+ ['Bring together the best tech',
+ 'We should map all climate solutions, all cutting-edge tech, especially new tech that can scale.\nDecentralized power, but cutting-edge tech. Bring together the best of it.',
+ 'Microgrid FastSwitch WinterSun',,{open:2,against:1}],
+ ['Grow more food at home',
+ 'Growing more food at home means less trade. Which means getting our best plant people going on it.\nHeated greenhouses everywhere. Bring together the best tech for it too.',
+ 'Tomatoes YearRound',,{open:1}],
+ ['Keep the system alive',
+ 'We go through the world and radically agree on keeping the system alive by redistributing hoarder wealth.\nWhich is probably the lynchpin holding society back from solving what should be a simple math equation.',
+ 'OwnEmits T27 Assembly',,{open:1}]
 ]),
 book('What we can do about it','receipt',[
  ['It all just starts with a shopping list',
@@ -278,11 +298,12 @@ book('The Case for Beauty','tree',[
  'Make T62']
 ])
 ]
-const groups=[{title:'Research Library',books,n:books.reduce((n,b)=>n+b.n,0)}]
+const groups=[{title:'Our Principles',books,n:books.reduce((n,b)=>n+b.n,0)}]
 const OPENING=[
+ ['Every problem here is part of one system. When people struggle just to stay alive, everything else breaks: our time, our health, our minds, our say and our planet. Each part feeds the next. So we want to reboot the system, with accountability and agency for everyone in it.',[]],
  ['Daily life and material conditions have broken upward mobility. Over the last 70 years time has been stolen from the average worker. Your work is worth less and less.',['Freedom and Dignity','Live Long and Prosper']],
  ['Power has consolidated into fewer and fewer hands.',['Monopolies','Levers of Power','Lobbying Correlations']],
  ['We need to collaborate beyond politics, beyond purity. We have much more in common with one another.',['What most people want','What we can do about it','Moving away']],
- ['We need a new social contract. One that benefits the many over the few.',['A New Social Contract','The Water Slide Protocol']],
+ ['We need a new social contract. One that benefits the many over the few.',['A New Social Contract','Climate Change','The Water Slide Protocol']],
  ['For intelligence to flourish, humans need to flourish.',['Human Potential','Economics of Intelligence','The Age of Automation','The Case for Beauty']]
 ]

@@ -129,7 +129,7 @@ const interiors=(()=>{
  const cityRooms=[
   ['press','laptop',['Annual report','Brand files','Search desk'],['brand-0','brand-1','lookup']],
   ['clock','laptop',['What we could move','Brand files','Ballot box'],['numbers','lookup','union']],
-  ['press','phone',['Public notice','The ballot','Your MP'],['campaign','union','mp']],
+  ['press','phone',['Public notice','The ballot','Your official'],['campaign','union','mp']],
   null,
   ['screen','seats',['Monthly bill','Brand files','What we could move'],['numbers','lookup','numbers']],
   ['graph','coins',['Fees','Bank vault','What we could move'],['lookup','lookup','numbers']],
@@ -150,7 +150,7 @@ const interiors=(()=>{
   lookup:['Try a brand','Look up a product and follow it back to the company behind it.','Look up a brand'],
   numbers:['What if we moved our money together?','See what homes joining could move, on real spending and published prices.','See what we could move'],
   campaign:['This month’s boycott','Read billy’s record of why, with sources and dates.','Read the real boycott'],
-  mp:['Your MP','When this month’s boycott is about a bill, you can see how your MP voted.','Read the real boycott','','campaign'],
+  mp:['Your elected official','When this month’s boycott is about a bill, you can see how elected officials voted.','Read the real boycott','','campaign'],
   union:['Who should we boycott next?','Read the demands and vote for one. You can change your mind.','Open the ballot'],
   billy:['Follow your money','billy follows each product to its owner, then shows where else the money could go.','Open billy'],
   pool:['Try a shared budget','Change how many neighbours join and what each person puts in each month.','Adjust the budget'],

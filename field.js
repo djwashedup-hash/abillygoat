@@ -3,8 +3,8 @@ let notebook=startBook(),chosen=-1,photoURL='',lookup='',featureQuery=''
 const cities=[
  ['Companies','Who owns the brands on the shelf?','Look inside a company. A different label can lead back to the same owner.','lookup','Look up a brand'],
  ['Social media','What if we moved our money together?','People can coordinate their time as well as their spending.','numbers','See what we could move'],
- ['Speed Dial','Who can change the rules?','An elected representative can raise the issue in Parliament.','campaign','This month’s boycott'],
- ['Groceries','What could grocery money do?','Try moving some of it and see how much could stay in the province.','numbers','See what we could move'],
+ ['Speed Dial','Who can change the rules?','An elected representative can raise the issue in Parliament or Congress.','campaign','This month’s boycott'],
+ ['Groceries','What could grocery money do?','Try moving some of it and see how much could stay close to home.','numbers','See what we could move'],
  ['Subscriptions','Would a company notice?','See what could move if homes join together.','numbers','See what we could move'],
  ['Banks','Where does a monthly fee go?','Check who owns each bank before considering a switch.','lookup','Explore company records'],
  ['The ballot box','Who should we boycott next?','Read the demands and vote for one. You can change your mind.','union','Open the ballot']
@@ -97,7 +97,7 @@ function poolPage(){
  show('02   /   Shared budget',parleyPlaces(),'A check on the garden shows when you choose a raised garden bed. Select a place to explore it.',
  `<div class="eyebrow lc">parley · Real prices</div><h1>What could we afford together?</h1>
  <p>Everyone who joins contributes the same amount for a year. Try different numbers. No money is collected: parley never holds or touches your money.</p>${moneyPool()}
- ${['Residents','Share joining (%)','Dollars each month'].map((t,i)=>`<label>${t} <output id="v${i}"></output><input type="range" data-pool="${i}" aria-label="${t}" min="${[100,0,0][i]}" max="${[10000,100,100][i]}" step="${i?1:100}" value="${notebook.pool[i]}"></label>`).join('')}
+ ${['Residents','Share joining (%)','Canadian dollars each month'].map((t,i)=>`<label>${t} <output id="v${i}"></output><input type="range" data-pool="${i}" aria-label="${t}" min="${[100,0,0][i]}" max="${[10000,100,100][i]}" step="${i?1:100}" value="${notebook.pool[i]}"></label>`).join('')}
  <div class="statement" id="totalPool" role="status"></div><small id="poolNote"></small>
  <h2>What could this pay for?</h2>
  <p>Choose one or more cards to add them to a plan. The total is set against a year of this pool. Each choice counts at the higher end of its range, in Canadian dollars. Grants are money in, so they are not added or taken off.</p>
@@ -206,7 +206,7 @@ function extraRoutes(i){
 function decorate(){
  const route=screen==='billy'?'billy':location.hash.slice(1).match(/^[a-z]+[0-9]*(-[0-9])?$/)?.[0]||'city'
  const local=['parley','place','pool','twenty','wheel','proud'].includes(screen)
- const tab=local?'parley':['billy','lookup','receipt','brand','owner'].includes(screen)?'billy':screen.startsWith('guide')?'features':screen==='updates'?'following':'home'
+ const tab=local?'parley':['billy','lookup','receipt','brand','owner'].includes(screen)?'billy':screen.startsWith('guide')?'features':screen==='updates'?'following':screen==='start'?'':'home'
  document.querySelectorAll('nav a').forEach(a=>{if(a.id===tab)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')})
  $('parley').href='#parley'
  $('menu').setAttribute('aria-expanded','false')

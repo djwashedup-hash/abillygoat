@@ -42,7 +42,7 @@ function wheelRows(){
  const [book,page,title]=WHEEL_BOOKS[sector],[place,report]=WHEEL_FIELD[sector],month=REAL.month.c
  const row=(n,kind,label,target,at)=>`<${target.startsWith('#')?'a href="'+target+'"':'button data-read="'+esc(target)+'"'+(at===undefined?'':' data-page="'+at+'"')} class="row">
  <span class="num">${n}</span><span class="grow"><small>${kind}</small><b>${label}</b></span><span aria-hidden="true">↗︎</span></${target.startsWith('#')?'a':'button'}>`
- return row('01','Research Library · '+book,title,'lib:'+book,page)+row('02','Field report',place,report)+row('03','This month’s boycott',month?esc(month.company_name):'See who and why','#campaign')
+ return row('01','Our Principles · '+book,title,'lib:'+book,page)+row('02','Field report',place,report)+row('03','This month’s boycott',month?esc(month.company_name):'See who and why','#campaign')
 }
 function wheelPage(){
  PW.stop=PW.shown=1
@@ -65,7 +65,7 @@ function wheelPage(){
  </section>${pwPager(1)}`,'wheel')
  pwShowStop()
 }
-const TABS=['city','billy','parley','guide','updates']
+const TABS=['start','city','billy','parley','guide','updates']
 let trail=[]
 const screenOf=hash=>hash.split('-')[0].replace(/^wheel$/,'parley')
 function backTo(prev){
@@ -73,7 +73,7 @@ function backTo(prev){
  return (screen!=='campaign'&&before.find(h=>screenOf(h)===screenOf(prev)))||before.at(-1)||prev
 }
 function stepOn(){
- const hash=location.hash.slice(1)||'city',at=trail.findIndex(h=>screenOf(h)===screenOf(screen))
+ const hash=location.hash.slice(1)||'start',at=trail.findIndex(h=>screenOf(h)===screenOf(screen))
  trail=TABS.includes(screen)?[hash]:[...trail.slice(0,at<0?trail.length:at),hash]
  try{sessionStorage.setItem(STORE+'-trail',JSON.stringify(trail))}catch{}
 }
@@ -81,7 +81,7 @@ function render(focus=true,from=null){
  if(location.hash==='#parley-1'||location.hash==='#parley'&&PW.stop===1)history.replaceState(history.state,'','#wheel-'+sector)
  const moved=goneTo(location.hash.slice(1))
  if(moved)history.replaceState(history.state,'','#'+moved)
- let [mode,n]=location.hash.slice(1).split('-')
+ let [mode,n]=(location.hash.slice(1)||'start').split('-')
  if(mode==='live'){history.replaceState(null,'','#union');mode='union'}
  let i=Number(n)
  if(!Number.isInteger(i)||!forms[i])i=0
@@ -89,12 +89,14 @@ function render(focus=true,from=null){
  if(mode==='wheel')sector=i
  if(photoURL){URL.revokeObjectURL(photoURL);photoURL=""}
  const routes={
+  start:['Welcome','',landingPage],
   union:['Ballot','city',livePage],
   wheel:['parley','city',wheelPage],
   account:['Your billy account','union',accountPage],...extraRoutes(i)
  }
  if(mode==='site'||mode==='place'){
   screen=mode
+  landingToggle(false)
   roomWindow.open(screen==='place',i%7,from)
   accountLabel()
   stepOn()
@@ -102,6 +104,7 @@ function render(focus=true,from=null){
  }
  roomWindow.dispose()
  screen=Object.hasOwn(routes,mode)?mode:'city'
+ landingToggle(screen==='start')
  const [label,parent,paint]=routes[screen]
  const prev=parent&&backTo(parent)
  $('crumb').innerHTML=lcNames(esc(label))
@@ -123,7 +126,7 @@ function render(focus=true,from=null){
  accountLabel()
  persist()
  if(focus){
-  panel.focus({preventScroll:true})
+  (screen==='start'?$('landing').querySelector('h1'):panel).focus({preventScroll:true})
   if(screen==='twenty'&&document.activeElement!==panel){const h=panel.querySelector('h1');h.tabIndex=-1;h.focus({preventScroll:true})}
   window.scrollTo(0,0)
  }
@@ -210,7 +213,7 @@ const libNow={title:'',page:0}
 let libWhere=''
 function openLibrary(ref,page=0){
  const frame=document.createElement('iframe')
- frame.title='Research Library'
+ frame.title='Our Principles'
  $('bookFollow').hidden=true
  $('readWheel').href='#wheel-0';$('readWheel').textContent='Wealth Wheel'
  $('bookSaved').replaceChildren()
@@ -220,7 +223,7 @@ function openLibrary(ref,page=0){
  libWhere=''
  frame.src=libraryAddress(ref,page)
  $('bookSpace').replaceChildren(frame)
- if(!$('reader').open)libOpener=location.hash.slice(1)||'city'
+ if(!$('reader').open)libOpener=location.hash.slice(1)||'start'
  $('reader').showModal()
  libDepth=0
  if(!history.state?.library)history.pushState({library:true},'')
@@ -251,7 +254,7 @@ addEventListener('popstate',()=>{
  if(libReturn!=null)finishLeaving()
  else shutLibrary()
 })
-document.querySelector('.skip').onclick=e=>{e.preventDefault();panel.focus()}
+document.querySelector('.skip').onclick=e=>{e.preventDefault();(screen==='start'?$('landing').querySelector('h1'):panel).focus()}
 $('closeRead').onclick=closeLibrary
 $('readHome').onclick=e=>{e.preventDefault();leaveLibrary('city')}
 $('bookSaved').onclick=e=>{if(e.target.closest('a')){e.preventDefault();leaveLibrary('updates')}}

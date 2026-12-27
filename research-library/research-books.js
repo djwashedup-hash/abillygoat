@@ -2,7 +2,7 @@ Object.assign(records,{
  "M01": {
   "claim": "Canada's largest grocers have taken a slightly bigger cut of each grocery dollar since 2017, and their profits rose as prices rose.",
   "quote": "The Bureau says the largest grocers' food gross margins \"generally increased by one or two percentage points since 2017\", \"roughly equivalent to $1-2 on each $100\". It calls this \"modest yet meaningful\" and \"a sign that there is room for more competition\". Figure 5: profits of the three largest grocers (Loblaws, Sobeys, Metro) \"collectively grown from $2.4 billion in 2019 to $3.6 billion in 2022\".",
-  "limit": "Margins are food gross margins from data the grocers gave the Bureau. The Bureau says their cooperation \"varied significantly, and was not fulsome\" and notes its \"inability to compel information\" (printed p. 24). Profits in dollars are not the same as margins. Covers 2017-2022.",
+  "limit": "Amounts are in Canadian dollars. Margins are food gross margins from data the grocers gave the Bureau. The Bureau says their cooperation \"varied significantly, and was not fulsome\" and notes its \"inability to compel information\" (printed p. 24). Profits in dollars are not the same as margins. Covers 2017-2022.",
   "against": "Same report, same section: \"increasing prices are not always indicative of a competition problem. Prices might go up, for example, when it costs grocers more to buy the food that they sell. And we heard that grocers' costs have gone up.\" The margin rise is called \"modest\". Our math: $1.2 billion more profit (3.6 minus 2.4), not adjusted for inflation or sales growth.",
   "cite": "Competition Bureau Canada. Published 2023-06-27 (report dated 2023-06-23 in file name). Printed p. 25 (margins, PDF p. 28); printed p. 26, Figure 5 (profits, PDF p. 29). Read 20 December 2026.",
   "links": [
@@ -64,7 +64,7 @@ Object.assign(records,{
   ]
  },
  "M05": {
-  "claim": "The two big airlines now compete with each other on fewer routes, and each flies more routes alone.",
+  "claim": "Canada's two big airlines, Air Canada and WestJet, now compete with each other on fewer routes, and each flies more routes alone.",
   "quote": "\"Air Canada now competes with WestJet on roughly six in 10 of its routes (61%), down from seven in 10 in 2019 (72%).\" \"Air Canada now operates without competition on close to one third (30%) of its routes, up from one quarter (25%). For WestJet, the increase has been from roughly one sixth (17%) of its routes to almost one quarter (23%).\" Also: \"At Canada's eight busiest airports, in 2023 Air Canada and WestJet accounted for half to three quarters of all domestic passengers combined (56% to 78%).\"",
   "limit": "Route counts, not passengers: a route flown alone may be small. Years compared are 2019 and 2023.",
   "against": "Same section: \"on routes where both major airlines operate, competition from smaller carriers has gone up\": Air Canada faces WestJet plus Flair or Porter on 16% of its routes, up from 11%.",
@@ -176,7 +176,7 @@ Object.assign(records,{
   ]
  },
  "M13": {
-  "claim": "A Canadian bread maker pleaded guilty to fixing wholesale bread prices with a competitor and was fined a record $50 million.",
+  "claim": "A Canadian bread maker pleaded guilty to fixing wholesale bread prices with a competitor and was fined a record C$50 million.",
   "quote": "\"Canada Bread Company, Limited was fined $50 million today by the Ontario Superior Court after pleading guilty for its role in a criminal price-fixing arrangement that raised the wholesale price of fresh commercial bread. The fine is the highest price-fixing fine imposed by a Canadian court to date.\" It pleaded guilty to four counts under the Competition Act. The release says the fine was the maximum \"less a leniency discount\".",
   "limit": "The release is the Bureau's account of the court outcome; we did not read the court record. The release says the investigation into retail price-fixing between grocers was ongoing then; no finding against grocers is in this row. Context: The release says Maple Leaf Foods owned Canada Bread at the time and the senior leaders responsible were no longer there. The release also says Weston Foods, Loblaw and George Weston Limited announced in December 2017 their part in what they called an \"industry-wide price-fixing arrangement\" and received immunity from prosecution for cooperating.",
   "against": "None found in the release; the court record was not read.",
@@ -219,7 +219,7 @@ Object.assign(records,{
   ]
  },
  "L02": {
-  "claim": "Three days after those notices, the federal minister directed the labour board to settle the dispute by binding arbitration and asked it to extend the old contract until a new one is set.",
+  "claim": "Three days after Air Canada's lockout notice, Canada's federal jobs minister directed the labour board to settle the dispute by binding arbitration and asked it to extend the old contract until a new one is set.",
   "quote": "Statement of 16 August 2025: \"I exercised my authorities under section 107 of the Canada Labour Code to direct the Canada Industrial Relations Board to arbitrate this dispute.\" The minister \"asked the Board to assist the parties in reaching a settlement of the outstanding terms of their collective agreement by imposing final and binding arbitration and to extend the terms of the existing collective agreement until a new one is determined by the arbitrator.\" Reason given: \"the strike is rapidly impacting the Canadian economy\", and critical goods \"over 40% of which are moved by Air Canada\" should keep moving.",
   "limit": "A government statement of what the minister directed. It does not say whether the flight attendants returned to work, what the Board then ordered, or how the dispute ended (not read). The 40% share of critical goods is the minister's figure; its source is not given. Canada only.",
   "against": "The same statement says \"The government firmly believes that the best deals are reached by the parties at the bargaining table\" and that flight attendants should \"be compensated fairly at all times.\" Air Canada asked for this step; whether it helped or hurt the workers is not shown here.",

@@ -46,3 +46,5 @@ details.quote p{font-size:16px;line-height:1.45;margin:0 0 8px}
 
 @media(max-width:800px){.desk{display:flex;flex-direction:column}.legend{order:-1;padding-top:12px}#opening{margin-bottom:0}}
 @media(min-width:375px) and (max-width:520px){header{flex-wrap:nowrap}.toPrinciples{margin:0 auto 0 10px;font-size:14px;white-space:nowrap}header strong{font-size:17px;white-space:nowrap}#motion{font-size:14px;white-space:nowrap}}
+
+@media(max-width:520px){.toPrinciples .wideword{display:none}#desc{display:block!important;font-size:16px;margin:6px 0 10px}}

@@ -110,7 +110,7 @@ function setPages(v){
  $('series').textContent=num(b)+' / '+book.title
  $('words').innerHTML=intro
  $('words').classList.toggle('long',copy.length>400)
- $('caption').textContent='Research Library'
+ $('caption').textContent='Our Principles'
  $('running').textContent=book.title
  $('chapter').innerHTML='<div class="mwords">'+intro+'</div><small class="side">'+(first==='Ship'||first==='Stock'?'One forecast':'The evidence')+'</small>'+(billy&&billy[0].startsWith('markets')?billyPanels(billy)+evidence:evidence+billyPanels(billy))+extra
  $('verso').textContent=(pageIndex+1)+' / '+book.n

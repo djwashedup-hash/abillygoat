@@ -104,7 +104,7 @@ records.P24.claim='US child poverty fell to 5.2% in 2021, when families got extr
 records.P24.limit='Measured by the Supplemental Poverty Measure. The Census Bureau attributed part of the rise to the end of expanded tax credits and stimulus payments.'
 records.P01=records.P24
 
-records.P30.claim='In a US trial, people who received $1,000 a month for three years spent about an hour less each week in paid work.'
+records.P30.claim='In a US trial, people who received US$1,000 a month for three years spent about an hour less each week in paid work.'
 records.P30.limit='An estimate from a working paper. It tells us little about how each person used that time.'
 records.F17.limit='This was one weekend of discussion in the US. Participants could move closer and still disagree.'
 records.F18.limit='The estimate applies to voters the canvassers reached. Some doors went unanswered.'
@@ -166,7 +166,7 @@ const airTitle='Competition Bureau Canada, Cleared for take-off, 19 June 2025.'
 add('Flights','The Competition Bureau found that most Canadian routes had one airline. Most passengers flew on routes with a choice of airlines.',
  'A few busy routes carried many passengers. Counting passengers gives those routes more weight than counting routes does.',
  airTitle+' Passenger and route concentration.',airStudy)
-add('Fares','The Bureau estimated that fares fell by 9% on average when one more airline began flying between two cities.',
+add('Fares','Canada’s Competition Bureau estimated that fares fell by 9% on average when one more airline began flying between two cities.',
  'This is an average across routes. It can’t predict the price of a particular ticket.',
  airTitle+' Competition and fares.',airStudy)
 add('Lease','Canada’s Competition Bureau found that restrictions on how a property can be used can prevent a competing grocer from opening there.',
@@ -197,7 +197,13 @@ add('Threshold','In 2005, a majority in 77 of British Columbia’s 79 electoral 
  'It needed majorities in at least 48 districts and 60% of valid votes across the province. It received 57.69% province-wide.',
  'Elections BC, Chief Electoral Officer’s report on the 17 May 2005 referendum.',
  'https://elections.bc.ca/docs/rpt/2005-CEOreportRefOnElectoralReform.pdf')
-add('Groceries','In a Canadian survey, 72% wanted Ottawa to do more about grocery costs. Asked whether new competitors would help reduce prices, 52% said yes.',
+add('GroceriesUS','Our math, from the US consumer price index: grocery prices in the United States rose 28.2% from October 2020 to October 2026. All prices rose 29.6%.',
+ 'In the US, groceries rose a little less than prices overall. In Canada over the same months, groceries rose 31.9% and all prices 23.9%. A different starting month changes the picture.',
+ 'US Bureau of Labor Statistics, consumer price index, food at home and all items, October 2026 data, released 10 November 2026. Canada: Statistics Canada, table 18-10-0004-01, October 2026 data.','https://download.bls.gov/pub/time.series/cu/cu.data.11.USFoodBeverage')
+add('ChildrenBoth','20.8% of children in the United States (2022) and 9.5% in Canada (2021) lived below half their own country’s middle income. In Norway it was 7.0% (2022).',
+ 'This measures children against the middle income of their own country, so it is not the same measure as the US Census Bureau’s. The years differ.',
+ 'OECD Family Database, indicator CO2.2, child poverty, updated November 2024.','https://webfs.oecd.org/Els-com/Family_Database/CO_2_2_Child_Poverty.xlsx')
+add('Groceries','In a Canadian survey, 72% wanted the federal government to do more about grocery costs. Asked whether new competitors would help reduce prices, 52% said yes.',
  'Léger surveyed 1,529 adults online. The two percentages come from different questions. We can’t tell who gave both answers from these totals.',
  'Léger, Inflation at the Grocery Store, 16–18 February 2024.',
  'https://leger360.com/wp-content/uploads/2024/04/Leger-X-CP_-Grocery_Prices.pdf',
@@ -235,7 +241,7 @@ add('Posted','The Canadian Parks and Wilderness Society lists 23 September as th
 records.Posted.links.push(['House vote',voteURL])
 Object.assign(records,{
  LC05:{
- "claim": "Our math: 265 reports of communications in the federal register named Bill C-39, posted by 30 November 2026. They were filed under 33 client numbers, which are 27 client names.",
+ "claim": "Our math: 265 reports of communications in Canada's federal lobbying register named Bill C-39, posted by 30 November 2026. They were filed under 33 client numbers, which are 27 client names.",
  "quote": "Canada. Our math, from the Commissioner's open-data export: 265 communication reports whose subject text names C-39 and whose communication date is on or after 1 Sep 2026 (the bill had first reading on 21 Sep 2026). Communication dates run from 2026-09-21 to 2026-11-17. 33 distinct client numbers. Most reports under one client number: Canadian Labour Congress 72; British Columbia Teachers' Federation 34; Canadian Pacific Railway Company 22; ELECTRICITY CANADA 21; Environmental Defence Canada 18; The Mosaic Company 14. 9 of the 265 amend an earlier report.",
  "limit": "The export stops at reports posted by 30 November 2026. December contacts (third reading on 3 December, royal assent on 16 December) are missing. We count only reports whose text writes the bill number, so a report about the bill that never writes it is missed. One report is one communication and can name several officials. One organisation can file under more than one client number: the Saskatchewan Association of Rural Municipalities appears under 7, which is why 33 numbers are 27 names. Checked again on 21 December 2026 against billy's copy of the register: 265 reports posted by 30 November, and 280 in all as of 14 December.",
  "cite": "Office of the Commissioner of Lobbying of Canada (Registry of Lobbyists), open-data export of communication reports, postings to 30 November 2026. Read 20 December 2026.",

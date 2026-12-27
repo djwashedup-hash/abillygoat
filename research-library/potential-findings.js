@@ -13,13 +13,13 @@ Object.assign(records,{
   links:[['Paper','https://doi.org/10.1093/qje/qjae038']]
  },
  HP3:{
-  claim:'When Canada raised its child benefits, children’s mental health improved in BC school records. Test scores showed little sign of change.',
+  claim:'When Canada raised its child benefits, children’s mental health improved in school records from British Columbia. Test scores showed little sign of change.',
   limit:'Money helped how children felt. It didn’t clearly change their marks. From the paper’s summary.',
   cite:'Baker, Koebel and Stabile, The Impact of Family Tax Benefits on Children’s Health and Educational Outcomes. AEA Papers and Proceedings, 2024.',
   links:[['Paper','https://doi.org/10.1257/pandp.20241105']]
  },
  HP4:{
-  claim:'A tribe in North Carolina pays every member a share of its casino income, about $5,000 a year. Children who grew up with that money had about a third the risk of anxiety symptoms at age 30, compared with neighbours who didn’t get it.',
+  claim:'A tribe in North Carolina, in the US, pays every member a share of its casino income, about US$5,000 a year. Children who grew up with that money had about a third the risk of anxiety symptoms at age 30, compared with neighbours who didn’t get it.',
   limit:'One tribe in one region, following 1,266 people. Researchers did not choose who got the money. From the paper’s summary.',
   cite:'Copeland and colleagues, JAMA Pediatrics, 2022.',
   links:[['Paper','https://doi.org/10.1001/jamapediatrics.2022.2946']]

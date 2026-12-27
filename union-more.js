@@ -51,21 +51,21 @@ async function houseLoad(bill){
  if(screen==='campaign'&&$('house'))$('house').innerHTML=houseBody()
 }
 const plainWords=t=>String(t||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim()
-const VOTED={Yea:'Voted yes',Nay:'Voted no',Paired:'Paired: agreed with an MP on the other side that neither would vote'}
+const VOTED={Yea:'Voted yes',Nay:'Voted no',Paired:'Paired: agreed with a member on the other side that neither would vote'}
 function houseMatches(){
  const q=plainWords(HOUSE.q)
  if(q.length<2)return '<p class="sub">Type at least two letters.</p>'
  const hits=HOUSE.rows.filter(r=>plainWords(r.full_name+' '+(r.constituency||'')).includes(q))
- if(!hits.length)return '<p>No MP found by that name or riding. Check the spelling, or try the riding’s full name. billy’s list may have no MP for that riding.</p>'
+ if(!hits.length)return '<p>No one found by that name or district. Check the spelling, or try the district’s full name. This vote was in Canada’s House of Commons, so only its members (MPs) are listed.</p>'
  return `<ul class="plain">${hits.slice(0,6).map(r=>`<li><b>${esc(r.full_name)}</b> <span class="sub">${esc([r.party,r.constituency].filter(Boolean).join(' · '))}</span><b>${VOTED[r.vote]||'Not on the record of this vote'}</b>${Number.isInteger(r.house_person_id)?` <a href="https://www.ourcommons.ca/members/en/${r.house_person_id}" target="_blank" rel="noopener noreferrer">Office phone and email</a>`:''}</li>`).join('')}</ul>${hits.length>6?`<p class="sub">${hits.length-6} more. Keep typing to narrow it down.</p>`:''}`
 }
 function houseBody(){
- if(HOUSE.state==='failed')return `<h2>How your MP voted</h2><p role="status">The vote record could not load just now.</p>${realRetry('houseRetry')}`
+ if(HOUSE.state==='failed')return `<h2>How your elected official voted</h2><p role="status">The vote record could not load just now.</p>${realRetry('houseRetry')}`
  if(HOUSE.state==='none')return ''
- if(HOUSE.state!=='found')return '<h2>How your MP voted</h2><p role="status">Loading the vote from billy…</p>'
+ if(HOUSE.state!=='found')return '<h2>How your elected official voted</h2><p role="status">Loading the vote from billy…</p>'
  const c=HOUSE.card,src=houseUrl(c.source_url)
- return `<h2>How your MP voted</h2><p>${esc(liveDate(c.held_on))}. ${esc(c.subject)}. ${esc(c.result)}, ${whole(c.yeas)} to ${whole(c.nays)}.${src?` <a href="${esc(src)}" target="_blank" rel="noopener noreferrer">The House of Commons record</a>`:''}</p>
- <label for="mpFind">Your MP’s name or riding</label><input id="mpFind" type="search" autocomplete="off" value="${esc(HOUSE.q)}" placeholder="Try Halifax">
+ return `<h2>How your elected official voted</h2><p>${esc(liveDate(c.held_on))}. ${esc(c.subject)}. ${esc(c.result)}, ${whole(c.yeas)} to ${whole(c.nays)}.${src?` <a href="${esc(src)}" target="_blank" rel="noopener noreferrer">The record of Canada’s House of Commons</a>`:''}</p>
+ <label for="mpFind">Their name or district (a riding, in Canada)</label><input id="mpFind" type="search" autocomplete="off" value="${esc(HOUSE.q)}" placeholder="Try Halifax">
  <div id="mpOut" role="status">${HOUSE.q?houseMatches():''}</div>`
 }
 function houseBlock(c){

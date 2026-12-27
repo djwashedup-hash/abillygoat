@@ -224,7 +224,7 @@ function pwGo(i,focusId){
  $(focusId)?.focus({preventScroll:true})
  const top=$('pw-detail').getBoundingClientRect().top,plate=$('plate').getBoundingClientRect()
  if(narrow.matches)panel.querySelector('.pw-detail').classList.add('arrive')
- if(narrow.matches||top<0||top>innerHeight*.6)(narrow.matches?panel.querySelector('.pw-stops'):$('plate')).scrollIntoView({block:'start',behavior:pwMotion()?'smooth':'auto'})
+ if(narrow.matches||top<0||top>innerHeight*.6)(narrow.matches?panel.querySelector('.pw-stops'):$('plate')).scrollIntoView({block:'start',behavior:pwMotion()&&!narrow.matches?'smooth':'instant'})
 }
 document.addEventListener('click',e=>{
  if(screen!=='parley'&&screen!=='wheel')return

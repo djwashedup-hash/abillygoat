@@ -127,7 +127,7 @@ const records = {
     ]
   },
   "F18": {
-    "claim": "In six sites combined, door-to-door contact raised turnout by 7.1 percentage points among people who were actually reached.",
+    "claim": "In six US cities combined, door-to-door contact raised turnout by 7.1 percentage points among people who were actually reached.",
     "limit": "The 7.1 points describes people actually contacted, not everyone on the canvassing list.",
     "cite": "Green, Gerber and Nickerson. Getting Out the Vote in Local Elections: Results from Six Door-to-Door Canvassing Experiments. Journal of Politics 65(4), 2003.",
     "links": [
@@ -208,7 +208,7 @@ const records = {
     ]
   },
   "F30": {
-    "claim": "A working paper estimates that learning losses from air pollution were three times larger in disadvantaged schools.",
+    "claim": "A working paper on US students estimates that learning losses from air pollution were three times larger in disadvantaged schools.",
     "limit": "Working paper, abstract only. Not yet peer reviewed.",
     "cite": "Behrer, Goodman, Goyer and Park. Air Pollution and Learning. IZA Discussion Paper 18904, 2026.",
     "links": [
@@ -406,7 +406,7 @@ const records = {
     "links": [["Census Bureau table, 1950 and 1960 values", "https://www2.census.gov/programs-surveys/decennial/tables/time-series/coh-values/values-unadj.txt"]]
   },
   "P15": {
-    "claim": "Our math. In Vancouver in 1971, the median single detached home cost 8.6 years of full-time pay at BC's minimum wage, or 3.2 years at Vancouver's average manufacturing pay. In 2021, the median home ($1,050,000) cost 34.6 years at BC's minimum wage, or 17.3 years at BC's manufacturing pay.",
+    "claim": "Our math. In Vancouver in 1971, the median single detached home cost 8.6 years of full-time pay at British Columbia's minimum wage, or 3.2 years at Vancouver's average manufacturing pay. In 2021, the median home (C$1,050,000) cost 34.6 years at BC's minimum wage, or 17.3 years at BC's manufacturing pay.",
     "limit": "Our math: home value divided by a year of full-time pay (2,080 hours). 1971: $26,702 at $1.50 (minimum) or $4.00 (manufacturing) an hour. 2021: $1,050,000 at $14.60 (minimum on census day) or $29.25 (manufacturing) an hour. The two years count different homes: 1971 counts single detached homes only; 2021 counts all owned homes, condominiums included.",
     "cite": "Census 1971 (Canada Year Book 1975, p. 589, table 14.8); Census 2021, Vancouver census metropolitan area; BC minimum wage; Statistics Canada tables 14-10-0237-01 (1971) and 14-10-0206-01 (2021)",
     "links": [["Canada Year Book 1975, p. 589 (PDF)", "https://www66.statcan.gc.ca/eng/1975/197506010589_p.%20589.pdf"]]
@@ -422,7 +422,7 @@ const records = {
     "links": [["Census Bureau page", "https://www.census.gov/library/visualizations/2026/demo/housing-costs-2025.html"]]
   },
   "P18": {
-    "claim": "Cuts against: by the CPI rent index, rent took 2-5% more hours of production pay than in 1990 or 2000; by the medians, 13-15% more (our math). In Canada, by the index rent takes about a third of the 1961 hours.",
+    "claim": "Cuts against: in the US, by the consumer price index for rent, rent took 2-5% more hours of production pay than in 1990 or 2000; by the medians, 13-15% more (our math). In Canada, by the index rent takes about a third of the 1961 hours.",
     "limit": "Our math; the index follows the same unit.",
     "cite": "BLS series; Statistics Canada 18-10-0005-01, 14-10-0237-01, 14-10-0206-01, 2024 and 2025"
   },
@@ -465,13 +465,13 @@ const records = {
     ]
   },
   "P25": {
-    "claim": "In T’exelc territory in BC, frequent fires ended in the 1870s, after smallpox, forced relocation and a ban on Indigenous burning. The forest grew dense and more likely to burn hot.",
+    "claim": "In T’exelc territory in British Columbia, Canada, frequent fires ended in the 1870s, after smallpox, forced relocation and a ban on Indigenous burning. The forest grew dense and more likely to burn hot.",
     "limit": "That is for the areas the T’exelc used most, at Ne Sextsine. In other plots, frequent fire went on until the 1920s. 63% of tree groups grew in and persisted without fire after colonial impacts began. The paper cites the 1874 Bush Fire Act second-hand.",
     "cite": "Copes-Gerbitz, Daniels and Hagerman, Ecological Applications 33(1), published online 30 November 2022",
     "links": [["Paper", "https://doi.org/10.1002/eap.2736"]]
   },
   "P26": {
-    "claim": "BC completed 76 cultural and prescribed burn projects in 2025, and planned almost 150 for 2026.",
+    "claim": "British Columbia, Canada, completed 76 cultural and prescribed burn projects in 2025, and planned almost 150 for 2026.",
     "limit": "No 2026 year-end count yet.",
     "cite": "BC Ministry of Emergency Management and Climate Readiness, news release, Apr 16 2026",
     "links": [["BC government release", "https://news.gov.bc.ca/33626"]]
@@ -595,7 +595,7 @@ const records = {
     "links": [["Reddit Form S-1 (SEC)", "https://www.sec.gov/Archives/edgar/data/1713445/000162828024006294/reddits-1q423.htm"]]
   },
   "P45": {
-    "claim": "Saskatchewan's medical care act came into force July 1 1962; Ottawa passed the Medical Care Act in 1966; by 1971 all provinces had a universal plan.",
+    "claim": "In Canada, the province of Saskatchewan's medical care act came into force July 1 1962; the federal government passed the Medical Care Act in 1966; by 1971 all provinces had a universal plan.",
     "cite": "Parks Canada, Saskatchewan Doctors' Strike (national historic event), page updated 19 February 2025",
     "links": [["Parks Canada page", "https://parks.canada.ca/culture/designation/evenement-event/greve-medecins-doctors-strike"]]
   },
@@ -618,12 +618,12 @@ const records = {
     "links": [["Paper (DOI)", "https://doi.org/10.1257/pol.20200143"], ["Online appendix", "https://www.aeaweb.org/articles/materials/16101"]]
   },
   "P49": {
-    "claim": "Cuts against: Alaska's dividend was $1,000 in 1982 and $1,000 in 2025 ($1,702 in 2024); it moves with the fund and with politics.",
+    "claim": "Cuts against: Alaska's dividend was US$1,000 in 1982 and US$1,000 in 2025 (US$1,702 in 2024); it moves with the fund and with politics.",
     "cite": "Alaska Department of Revenue, Summary of Dividend Applications & Payments, page read 19 November 2026",
     "links": [["Alaska PFD payment table", "https://pfd.alaska.gov/Division-Info/summary-of-dividend-applications-payments"]]
   },
   "P50": {
-    "claim": "Cuts against: 1,000 people got $1,000 a month for three years. Their party hatred did not change (Broockman and others). Nor did time with others (Vivalt and others).",
+    "claim": "Cuts against: 1,000 people in the US got US$1,000 a month for three years. Their party hatred did not change (Broockman and others). Nor did time with others (Vivalt and others).",
     "limit": "Cause, for low-income US adults aged 21-40. We read only the summary of the Vivalt paper.",
     "cite": "OpenResearch trial: Broockman and others, NBER Working Paper 33214, November 2024; Vivalt and others (summary read)",
     "links": [["NBER working paper", "https://www.nber.org/papers/w33214"], ["Vivalt and others (DOI)", "https://doi.org/10.1093/qje/qjag042"]]
@@ -634,13 +634,13 @@ const records = {
     "links": [["Book (Internet Archive)", "https://archive.org/details/historyofrochdal00holyuoft"]]
   },
   "P52": {
-    "claim": "In 1908 Desjardins travelled about 5,380 km and gave 52 lectures to spread co-op banks, in his free time and with “no financial assistance whatsoever”.",
+    "claim": "In 1908 Alphonse Desjardins, who founded Quebec's co-op banks, travelled about 5,380 km and gave 52 lectures to spread co-op banks, in his free time and with “no financial assistance whatsoever”.",
     "limit": "The company's own history page.",
     "cite": "Desjardins, “Alphonse Desjardins”, page read 23 November 2026",
     "links": [["Desjardins page", "https://www.desjardins.com/en/about-us/who-we-are/alphonse-desjardins.html"]]
   },
   "P53": {
-    "claim": "Cuts against: Mountain Equipment Co-op had 5.8 million members when it was sold in 2020, in an insolvency process. Members did not vote on the sale.",
+    "claim": "Cuts against: Mountain Equipment Co-op, a Canadian outdoor-gear store owned by its members, had 5.8 million members when it was sold in 2020, in an insolvency process. Members did not vote on the sale.",
     "limit": "A court authorised the sale in an insolvency process. Second-hand: a law journal's account of the case, not the court record.",
     "cite": "Lund, McGill Law Journal 68:2, April 2023",
     "links": [["Article (Érudit)", "https://www.erudit.org/fr/revues/mlj/2023-v68-n2-mlj09187/1110112ar/"]]
@@ -678,12 +678,12 @@ const records = {
     "links": [["Paper (DOI)", "https://doi.org/10.1017/S0003055419000923"], ["Abstract (Stanford)", "https://inequality.stanford.edu/node/10340"]]
   },
   "P59": {
-    "claim": "Since 1986 the Standing Orders have required the government to respond within 45 calendar days to every petition referred to it. The Fourth Edition (2025) still says 45 calendar days.",
+    "claim": "In Canada's House of Commons, since 1986 the Standing Orders (its rules) have required the government to respond within 45 calendar days to every petition referred to it. The Fourth Edition (2025) still says 45 calendar days.",
     "cite": "House of Commons Procedure and Practice, Third Edition (2017), chapter 22; Fourth Edition (2025), 22.26",
     "links": [["Third Edition, chapter 22", "https://www.ourcommons.ca/procedure/procedure-and-practice-3/ch_22_6-e.html"], ["Fourth Edition, 22.26", "https://www.ourcommons.ca/procedure/procedure-and-practice-4/ch22-7-e.html"]]
   },
   "P60": {
-    "claim": "Cuts against: A member of Parliament must authorize an e-petition before it is published; if a member declines or does not answer in 30 days the petitioner may ask another, up to a fifth member. Authorizing is not endorsing.",
+    "claim": "Cuts against: In Canada, a member of Parliament must authorize an e-petition before it is published; if a member declines or does not answer in 30 days the petitioner may ask another, up to a fifth member. Authorizing is not endorsing.",
     "cite": "House of Commons Procedure and Practice, Fourth Edition, 22.18, 2025",
     "links": [["Procedure and Practice, 22.18", "https://www.ourcommons.ca/procedure/procedure-and-practice-4/ch22-5-e.html"]]
   },
@@ -711,13 +711,13 @@ const records = {
     "links": [["Abstract (DOI)", "https://doi.org/10.1001/jama.1994.03520040046039"]]
   },
   "P65": {
-    "claim": "EPA's 1985 lead limit: a model counted $447 million in extra teaching saved in 1986. EPA says it might have acted without the sums.",
+    "claim": "The US Environmental Protection Agency's (EPA) 1985 lead limit: a model counted US$447 million in extra teaching saved in 1986. EPA says it might have acted without the sums.",
     "limit": "A model; $6.7 billion net benefits 1985-92.",
     "cite": "US EPA, \"EPA's Use of Benefit-Cost Analysis: 1981-1986\", Aug 1987",
     "links": [["EPA report (PDF)", "https://www.epa.gov/sites/default/files/2018-02/documents/ee-0222-1.pdf"]]
   },
   "P66": {
-    "claim": "Iodized salt in 1924 raised IQ by about one standard deviation for the quarter most short of iodine.",
+    "claim": "In the US, iodized salt in 1924 raised IQ by about one standard deviation for the quarter most short of iodine.",
     "limit": "From the paper’s summary. Military test records of men born before and after 1924, not children",
     "cite": "Feyrer, Politi, Weil, Journal of the European Economic Association 15(2), April 2017",
     "links": [["Paper", "https://doi.org/10.1093/jeea/jvw002"]]
@@ -859,7 +859,7 @@ const records = {
     ]
   },
   "P83": {
-    "claim": "Canada says two platforms took about 80% of $14 billion in online ad revenue in 2022.",
+    "claim": "Canada says two platforms took about 80% of C$14 billion in online ad revenue in 2022.",
     "limit": "Nearby, not a test. The government's own figure.",
     "cite": "Canadian Heritage, The Online News Act, 2022",
     "links": [["Canadian Heritage page", "https://www.canada.ca/en/canadian-heritage/services/online-news.html"]]
@@ -915,13 +915,13 @@ const records = {
     ]
   },
   "P91": {
-    "claim": "Loblaw food same-store sales, 12 weeks March 24 to June 15 2024 (the quarter holding the May 2024 boycott), against the same weeks of 2023: +0.2%. The quarter before was +3.4%, and a year before +6.1%.",
+    "claim": "Loblaw, a Canadian grocer: food same-store sales, 12 weeks March 24 to June 15 2024 (the quarter holding the May 2024 boycott), against the same weeks of 2023: +0.2%. The quarter before was +3.4%, and a year before +6.1%.",
     "limit": "Dates beside sales. Loblaw's and Empire's reporting periods and sales measures differ. Neither result shows a boycott effect.",
     "cite": "Loblaw Companies Limited, Q2 2024 news release; Q1 2024 news release, May 1 2024",
     "links": [["Loblaw Companies Limited, Q2 2024 news release", "https://dis-prod.assetful.loblaw.ca/content/dam/loblaw-companies-limited/creative-assets/loblaw-ca/investor-relations-reports/annual/2024/LCL_Q2%202024_NR.pdf"], ["Loblaw, Q1 2024 results (May 1 2024)", "https://www.loblaw.ca/en/loblaw-2024-first-quarter-results-reflect-continued-focus-on-providing-everyday-value-to-customers/"]]
   },
   "P92": {
-    "claim": "Empire (Sobeys) same-store sales excluding fuel, 13 weeks May 5 to August 3 2024, against the same weeks of 2023: +1.0%. The quarter before, 13 weeks to May 4 2024, was +0.2% excluding fuel.",
+    "claim": "Empire, which owns Canada's Sobeys stores: same-store sales excluding fuel, 13 weeks May 5 to August 3 2024, against the same weeks of 2023: +1.0%. The quarter before, 13 weeks to May 4 2024, was +0.2% excluding fuel.",
     "limit": "Shown beside Loblaw's figures. The reporting periods and sales measures differ. Neither result shows a boycott effect.",
     "cite": "Empire Company Limited, Fiscal 2025 First Quarter Results, 2024",
     "links": [
@@ -932,7 +932,7 @@ const records = {
     ]
   },
   "P93": {
-    "claim": "Cuts against: Nike's North America revenue for September 1 to November 30 2018 was $3,782 million, against $3,485 million a year before (+9%); the whole company rose 10% to $9.4 billion.",
+    "claim": "Cuts against: Nike's North America revenue for September 1 to November 30 2018 was US$3,782 million, against US$3,485 million a year before (+9%); the whole company rose 10% to US$9.4 billion.",
     "limit": "A sales figure cannot show what sales would have been without a boycott.",
     "cite": "NIKE, Inc., Fiscal 2019 Second Quarter Results, SEC Form 8-K exhibit 99.1, 2018",
     "links": [
@@ -943,7 +943,7 @@ const records = {
     ]
   },
   "P94": {
-    "claim": "An e-petition is certified for presentation only with at least 500 valid signatures; the certificate carries the count, not the signatures.",
+    "claim": "In Canada, an e-petition to the House of Commons is certified for presentation only with at least 500 valid signatures; the certificate carries the count, not the signatures.",
     "cite": "House of Commons Procedure and Practice, Fourth Edition, 22.19, 2025",
     "links": [["Procedure and Practice, 22.19", "https://www.ourcommons.ca/procedure/procedure-and-practice-4/ch22-5-e.html"]]
   },
@@ -963,6 +963,17 @@ const records = {
     "claim": "Portland neighbours bought solar together in 2009 to 2011: 560 homes, prices down 'more than 30%'. It has since ended.",
     "limit": "Organising paid partly by a federal grant.",
     "cite": "NREL, Solarize Guidebook, 2013"
+  },
+  "P99": {
+    "claim": "Wages and salaries were 51% of the US economy in 1970 and 42% in 2025. Company profits after tax went from 5% to 11%.",
+    "limit": "The US only. 1970 was the highest year for wages since 1952 and a low one for profits; from 1952 to 1959 profits averaged about 6%. Counting benefits such as health plans and pensions, pay went from 58% to 51%. Some of these profits are earned abroad. From 1970 to 2025 wages fell and profits rose, but not in every stretch. That alone does not show one caused the other.",
+    "cite": "Our math from the Federal Reserve, Financial Accounts of the United States (Z.1), 19 March 2026, table F.3",
+    "links": [
+      [
+        "Federal Reserve table F.3",
+        "https://www.federalreserve.gov/releases/z1/20260319/html/f3.htm"
+      ]
+    ]
   },
   "P98": {
     "claim": "Of 46 huge US membership groups before 1940, only six ran straight from a national centre to local branches. Most had an elected state level in between, like the US government.",

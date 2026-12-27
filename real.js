@@ -175,7 +175,7 @@ function currentPage(){
  show('01   /   This month',buildingDetail(3),'This month’s boycott, read from billy.',
  `${body}
  <div class="tags"><a href="#union">The real vote</a></div>
- ${m.state==='found'?'':action('union','The real ballot for next month')}${read('principles','Open the Research Library')}`)
+ ${m.state==='found'?'':action('union','The real ballot for next month')}${read('principles','Open Our Principles')}`)
 }
 document.addEventListener('click',e=>{
  const id=e.target.closest('button')?.id
@@ -192,7 +192,7 @@ async function parleyLoad(){
  if(n.state==='idle'||n.state==='failed'){
   n.state='loading'
   try{
-   const rows=await liveTable('community_nodes?select=id,name,region,governance_model&is_active=eq.true&order=name&limit=200')
+   const rows=await liveTable('community_nodes?select=id,name,region,slug,governance_model&is_active=eq.true&order=name&limit=200')
    if(!Array.isArray(rows))throw new Error('shape')
    n.rows=rows.filter(x=>x.name&&LIVE_ID.test(x.id));n.state=n.rows.length?'found':'none'
   }catch{n.state='failed'}
