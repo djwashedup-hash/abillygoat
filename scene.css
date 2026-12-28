@@ -28,7 +28,7 @@
 @media(max-width:760px){
 #landCast{z-index:1}.lscene a,.lscene button{scroll-margin-top:58vh}.ljump{right:8px;top:8px;bottom:auto;font-size:14px}.ljump.waits{visibility:hidden}.ljump summary{padding:11px 10px}.lwbox,.lafter{grid-template-columns:minmax(0,1fr)}#lwArt{touch-action:pan-y}#lwArt [data-lw] text{font-size:22px}
 .lsay,.s-tide .lsay{position:relative;top:0;width:auto;padding:54vh 0 12vh}.lsay h1{font-size:44px}.lscene{min-height:calc(var(--tall)*.78)}.lsay>:not(.lgo){background:var(--paper);box-shadow:0 0 0 12px var(--paper)}.lsay>.lgo{box-shadow:0 0 0 12px var(--paper)}.lsay h1,.lsay h2,.lsay p{max-width:none}
-.s-hope .lsay{padding-top:0}.s-hope .lsay>:not(.lgo){background:none;box-shadow:none}
+.s-hope .lwhere,.s-hope .lrow,.s-hope .stores{position:relative;z-index:2}.s-hope .stores{background:var(--paper)!important}.s-hope .lsay{padding-top:0}.s-hope .lsay>:not(.lgo){background:none;box-shadow:none}
 .lparts .lsay{position:sticky;top:58vh;width:auto;padding:0}.lparts .lsay>:not(.lgo){background:none;box-shadow:none}.lparts .lsay>.lgo{box-shadow:none}.lparts .lsay h2{font-size:30px}.lparts .lsay p{font-size:16px;margin:5px 0}.lparts .lsay .lsrc{font:13px/1.4 Archivo,Arial}.s-dial .lsay{top:55vh}.lparts .lsay .lgo{padding-block:9px;margin-top:6px}.s-fair .lsay{width:auto!important}
 .s-tide .lsay,.s-tao .lsay,.s-now .lsay{position:sticky;top:0;padding-top:8vh}.s-tide .lsay{top:-34vh;padding-top:42vh}.s-tide .lsay>*,.s-tao .lsay>*,.s-now .lsay>:not(.lgo){background:none;box-shadow:none}.s-now .lsay>.lgo{box-shadow:none}
 

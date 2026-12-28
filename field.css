@@ -42,7 +42,11 @@ output{font-family:Mono,monospace;float:right}
 #panel small{font-size:.9rem}
 #art .pick{cursor:pointer}
 #panel .note{font-size:1rem}
+#art .wheel{-webkit-user-select:none;user-select:none}
 #acct{white-space:nowrap}
+#chip{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-width:48px;min-height:48px;padding:0 15px;background:var(--yellow);border:1.5px solid var(--ink);font-weight:650;white-space:nowrap;text-decoration:none}
+#chip:hover{background:var(--blue);border-color:var(--blue);color:var(--paper)}
+.stores{display:grid;gap:2px;margin:14px 0}.stores div{display:flex;flex-wrap:wrap;align-items:center;gap:0 14px}.stores img{border-radius:8px}.stores b{min-width:76px}.stores a{display:inline-flex;align-items:center;min-width:48px;min-height:48px}
 #reader button{min-height:48px}
 #art .map .selected>g>.lift{transform:translateY(-18px)}
 @media(max-width:1160px){
@@ -78,6 +82,8 @@ output{font-family:Mono,monospace;float:right}
  .brand{font-size:1.08rem;gap:6px}
  .brand svg{width:27px}
  #acct{font-size:.88rem}
+ 
+ #chip{padding:0 8px;font-size:.9rem}#chip span{display:none}#menu{min-width:0;padding:0 8px}.brand{font-size:1rem;gap:5px}.brand svg{width:24px}#acct{padding:0}.mast{gap:5px}
 
  #panel .controls>*{min-width:min(9rem,100%)}
  .spread:has(#panel[data-page=pool]) #plate{order:-2}
@@ -97,6 +103,7 @@ output{font-family:Mono,monospace;float:right}
  footer .tags{gap:0 15px}
 }
 @media(max-width:370px){
+ .mast{gap:3px}.brand svg{width:20px}#menu,#chip{padding:0 5px}#menu{font-size:.92rem}#chip{font-size:.85rem}#acct{font-size:.8rem;letter-spacing:-.03em}
  .wrap{width:94%}
  #art svg.wheel text{font-size:25px}
  .brand{font-size:.96rem}

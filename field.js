@@ -39,7 +39,7 @@ function catalogue(i=-1){
  show('04   /   Feature catalogue',books(),'Pick a book or search across both apps.',
  `<div class="eyebrow">${s?'<span class="lc">'+s.app+'</span> · Book '+num(i+1):'<span class="lc">billy</span> + <span class="lc">parley</span>'}</div><h1>${s?s.title:'The field guide'}</h1>
  <p>Some features may be unavailable in your version.</p>
- ${s?s.rows.map(([title,detail,,off])=>`<details><summary>${title}</summary><p>${detail}</p>${off?'<p><b>Not in the app right now</b></p>':''}</details>`).join('')+action(trial[i],'Try a related example','secondary')+action('guide','All twelve books'):
+ ${s?s.rows.map(([title,detail,,off])=>`<details><summary>${title}</summary><p>${detail}</p>${off?`<p><b>${off==='soon'?'Coming with <span class="lc">billy’s</span> newest version':'Not in the app right now'}</b></p>`:''}</details>`).join('')+action(trial[i],'Try a related example','secondary')+action('guide','All twelve books'):
  `<label for="find">Search features</label><input id="find" type="search" value="${esc(featureQuery)}" placeholder="Try receipt, vote or alliance"><div id="matches"></div>`}`)
  if(!s)listFeatures()
 }
@@ -164,6 +164,8 @@ function updateTwenty(){
  $('twentyYear').setAttribute('aria-valuetext',when)
  $('twentyText').innerHTML=`<span class="exlabel">Made-up example · not a budget</span><h2>${when}</h2><p>${grants?`<b>${LANES[lane][0].toUpperCase()+LANES[lane].slice(1)}.</b> `:''}${text}</p>`
 }
+const STORES={billy:[['App Store','https://apps.apple.com/app/id6766128365'],['Google Play','https://play.google.com/store/apps/details?id=com.abilli.app']],parley:[['App Store','https://apps.apple.com/us/app/parley-by-billy/id6808828003']]}
+const storeRow=(...apps)=>`<div class="stores">${apps.map(a=>`<div><img src="logos/${a}-app-icon.png" width="36" height="36" alt=""><b>Get ${a}</b>${STORES[a].map(([n,u])=>`<a href="${u}" target="_blank" rel="noopener" aria-label="Get ${a}: ${n}">${n} ↗︎</a>`).join('')}</div>`).join('')}</div>`
 const appLinks=`<h2 class="appname"><img src="logos/billy-app-icon.png" width="40" height="40" alt="">billy</h2><p class="sub">Collective intelligence and collective action</p><div class="tags"><a href="https://apps.apple.com/app/id6766128365" target="_blank" rel="noopener">App Store ↗︎</a><a href="https://play.google.com/store/apps/details?id=com.abilli.app" target="_blank" rel="noopener">Google Play ↗︎</a></div><h2 class="appname"><img src="logos/parley-app-icon.png" width="40" height="40" alt="">parley</h2><p class="sub">Collective agency</p><a href="https://apps.apple.com/us/app/parley-by-billy/id6808828003" target="_blank" rel="noopener">App Store ↗︎</a>`
 function updatesPage(){
  show('05   /   Following',buildingDetail(1),'Your selections stay in this tab.',
@@ -213,6 +215,7 @@ function decorate(){
  $('nav').classList.remove('open')
  $('plate').classList.toggle('show-selection',screen==='site'||screen==='place')
  const title=panel.querySelector('h1')?.textContent||$('crumb').textContent
+ if(screen==='billy'&&!$('panel').querySelector('.stores')){const h=$('panel').querySelector('h1');(h?.nextElementSibling?.tagName==='P'?h.nextElementSibling:h)?.insertAdjacentHTML('afterend',storeRow('billy'))}
  $('follow').innerHTML=['updates','apps','city','union','account','brand','owner'].includes(screen)?'':followButton(route,title)
  panel.insertAdjacentHTML('beforeend',wheelThread(WHEEL_SCREENS[screen==='parley'?'parley-'+PW.stop:screen]))
 }

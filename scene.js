@@ -32,7 +32,7 @@ const tideAt=(x,p,t,b)=>{const up=ease(span(p,0,.55));return b.base-up*b.u+Math.
 
 function sceneBox(id,side){
  const W=innerWidth,H=innerHeight,phone=W<=760,gut=Math.max(W*.043,(W-1440)/2)
- const x0=phone?W*.07:side==='l'?gut+10:W*.52,x1=phone?W*.93:side==='l'?W*.47:W-gut-10,y0=phone?H*(id==='hope'?.62:.09):H*.15,y1=phone?H*(id==='hope'?.93:.45):H*.86
+ const x0=phone?W*.07:side==='l'?gut+10:W*.52,x1=phone?W*.93:side==='l'?W*.47:W-gut-10,y0=phone?H*(id==='hope'?.73:.09):H*.15,y1=phone?H*(id==='hope'?.96:.45):H*.86
  const fx=W*.045,fw=W*.91/100,base=phone?H*(id==='tide'?.84:.5):H*.8,u=(phone?H*.38:H*.62)/5
  return {W,H,phone,gut,x0,x1,y0,y1,w:x1-x0,h:y1-y0,cx:(x0+x1)/2,cy:(y0+y1)/2,fx,fw,base,u}
 }

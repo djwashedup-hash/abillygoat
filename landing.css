@@ -67,5 +67,5 @@
 @media(max-width:360px){.llevers{grid-template-columns:1fr}}
 
 @media(min-width:761px){.lspend .ltook{width:auto;margin-right:26px}.lspend .ltook b{white-space:nowrap}}
-@media(min-width:761px){#landing .s-hope .lsay{padding-top:6vh}.lwhere{margin:10px 0}}
+@media(min-width:761px){#landing .s-hope .lsay{padding-top:3vh}.lwhere{margin:10px 0}}
 @media(max-width:760px){.lwhere span{flex-basis:100%}}

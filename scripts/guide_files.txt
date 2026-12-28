@@ -62,6 +62,9 @@ library/reader.js
 library/samples.js
 library/views.css
 live.js
+logo-glass.css
+logo-glass.js
+logo-glass.webp
 logos/billy-app-icon.png
 logos/parley-app-icon.png
 models.js

@@ -176,7 +176,7 @@ function pwStop(i){
    <p class="pw-record pw-line">No posts are shown on this page.</p>`
  ][i]()
 }
-const pwStops=i=>`<div class="pw-stops" role="group" aria-label="Stops on the walk">${PW_ORDER.map((k,n)=>`<button type="button" id="pw-stop-${k}" data-stop="${k}" aria-pressed="${k===i}"><span>${num(n+1)}</span> ${PW_NAMES[k]}</button>`).join('')}</div>`
+const pwStops=i=>`<div class="pw-stops" role="group" aria-label="Stops on the walk">${PW_ORDER.map((k,n)=>`<button type="button" id="pw-stop-${k}" data-stop="${k}" aria-pressed="${k===i}"><span>${num(n+1)}</span> ${PW_NAMES[k]}</button>`).join('')}</div>${storeRow('parley')}`
 const pwPager=k=>{const i=pwAt(k),last=PW_NAMES.length-1;return `<div class="pw-pager"><button type="button" id="pw-prev" data-pw-step="-1" ${i?'':'disabled'} aria-label="Previous">← <span class="wide">Previous</span></button><span>${i+1} of ${last+1}</span>${i<last?`<button type="button" id="pw-next" data-pw-step="1">Next: ${PW_NAMES[PW_ORDER[i+1]]} →</button>`:`<a id="pw-next" href="#apps">Get the apps →</a>`}</div>`}
 const pwHeading=()=>`<div class="parley-heading"><div class="eyebrow lc">parley · Collective agency</div><h1>Your neighbourhood</h1>
   <p>parley is the app where neighbours take stock and decide together.</p></div>`

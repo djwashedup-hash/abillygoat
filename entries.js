@@ -65,7 +65,10 @@ Public money|Look up public spending records.|public_money_screen
 Political money|Review totals connected to official records.|political_money_service
 Lobbying|Compare lobbying contacts and legislative votes. Timing alone cannot show influence.|lobbying_and_votes_screen
 Parliament|Follow bills and see how representatives voted.|parliament_bills_screen
-Contact an office|Find a representative and a way to reach them.|official_screen
+Contact an office|Find a representative and a way to reach them. On iPhone, call your MP or member of Congress in one tap.|official_screen
+Speed Dial|Find local petitions and letters to representatives.|speed_dial|soon
+Write a draft|Write a letter to your representative and send it from your own email.|speed_dial_write|soon
+Representatives|Look up which office to contact.|official_screen
 Compass|See how many records and alternatives billy has found.|compass_screen
 Neighbourhood links|See the route into parley.|parley_door_host
 Saved findings|Return to records and discoveries.|what_youve_found_screen
@@ -120,9 +123,6 @@ Shared campaigns|See other villages backing the same work.|what_we_share_screen
 Twin groups|Explore links with other communities.|twin_card
 Alliances|See how groups connect beyond one place.|alliances_panel
 #Speak up and stay connected|talk0
-Speed Dial|Find local petitions and letters to representatives.|speed_dial_screen
-Write a draft|Prepare a letter or petition for neighbours.|write_draft_screen
-Representatives|Look up which office to contact.|officials_lookup
 Shared boycotts|See which villages already back the same boycott.|share_a_boycott_panel
 Bluesky|Connect an account and read or write social posts.|connect_bluesky_screen
 Chat links|Open a village’s chosen conversation space.|village_chat_links

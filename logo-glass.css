@@ -1,0 +1,4 @@
+
+.brand{position:relative;transition:color .15s}
+.brand canvas{position:absolute;max-width:none;pointer-events:none}
+.brand.logo-glass,.brand.logo-glass:hover{color:transparent}

@@ -161,18 +161,18 @@ art.onpointerdown=e=>{
  if(!e.isPrimary||e.button!==0||screen!=='wheel')return
  const g=e.target.closest('[data-sector]')
  if(!g)return
- const matrix=art.querySelector('svg').getScreenCTM().inverse()
  chooseSlice(Number(g.dataset.sector))
  art.setPointerCapture(e.pointerId)
- drag={id:e.pointerId,matrix,x:e.clientX,y:e.clientY,on:false}
+ drag={id:e.pointerId,x:e.clientX,y:e.clientY,on:false}
 }
 art.onpointermove=e=>{
  if(!drag||drag.id!==e.pointerId||screen!=='wheel')return
  if(!drag.on&&Math.hypot(e.clientX-drag.x,e.clientY-drag.y)<6)return
  drag.on=true
- const p=new DOMPoint(e.clientX,e.clientY).matrixTransform(drag.matrix)
+ const p=new DOMPoint(e.clientX,e.clientY).matrixTransform(art.querySelector('svg').getScreenCTM().inverse())
  setGrade((Math.hypot(p.x-310,p.y-255)-68)/1.25)
 }
+art.ondragstart=e=>e.preventDefault()
 art.onlostpointercapture=()=>{if(drag?.on)persist();drag=null}
 art.onclick=e=>{
  const slice=e.target.closest('[data-sector],[data-form]')
