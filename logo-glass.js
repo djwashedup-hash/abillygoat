@@ -1,5 +1,5 @@
 ;(()=>{
-const EVERY=50 // seconds of rest before it plays again by itself
+const EVERY=20
 
 /* how the picture sheet is laid out. These match make_pictures.py, except RATE: made at 24 a second, played at 26, so it is over in under five
    seconds. Longer than that and a page has to offer a way to stop it */

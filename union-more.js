@@ -88,7 +88,7 @@ function pridePoll(){
  return `<div class="statement"><h2 id="prideDone" tabindex="-1">Your answers</h2><ul>${WISHES.map((w,i)=>`<li>${w} <b>${said[PRIDE.said[i]]}</b></li>`).join('')}</ul><p>With your neighbours’ answers, the ideas most people agree on would rise to the top.</p><button class="under" id="prideAgain">Start again</button></div>`
 }
 function pridePage(){
- show('02   /   Ask a neighbourhood',boothArt,'An idea: a booth with a screen and a keyboard in every neighbourhood.',
+ show('03   /   Ask a neighbourhood',boothArt,'An idea: a booth with a screen and a keyboard in every neighbourhood.',
  `<div class="eyebrow"><span class="lc">parley</span> · Example ideas</div><h1>What would make you proud of your neighbourhood?</h1>
  <p>Before any plan, we want to ask the people who live there. Everyone would add ideas and vote on each other’s. You would see what most neighbours agree on.</p>
  <div id="pride">${pridePoll()}</div>

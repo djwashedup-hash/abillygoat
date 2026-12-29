@@ -50,8 +50,6 @@ Screen time capture|Review a screen-time image for an attention check.|attention
 Boycotts|Read the demand, the evidence and the company’s response.|boycott_campaign_service
 Propose a campaign|Bring a demand forward for review.|boycott_campaign_service
 Commitments|Choose how to take part and revisit that choice.|commitment_service
-Blackout Day|Join a coordinated day of action.|blackout_card
-Day reports|Report what happened, including a switch or a barrier.|blackout_report|off
 Next month|Express a preference for the next campaign. Automatic selection depends on settings.|monthly_action_service
 Daily question|Help choose a nearer action.|todays_question_screen
 Statements and agreement|Consider ideas from other members.|deliberation_service
@@ -65,9 +63,9 @@ Public money|Look up public spending records.|public_money_screen
 Political money|Review totals connected to official records.|political_money_service
 Lobbying|Compare lobbying contacts and legislative votes. Timing alone cannot show influence.|lobbying_and_votes_screen
 Parliament|Follow bills and see how representatives voted.|parliament_bills_screen
-Contact an office|Find a representative and a way to reach them. On iPhone, call your MP or member of Congress in one tap.|official_screen
+Contact an office|Find a representative and a way to reach them. On iPhone, call your MP or member of Congress from the app.|official_screen
 Speed Dial|Find local petitions and letters to representatives.|speed_dial|soon
-Write a draft|Write a letter to your representative and send it from your own email.|speed_dial_write|soon
+Write a draft|Write a letter to your representative, then email it or copy it to send.|speed_dial_write|soon
 Representatives|Look up which office to contact.|official_screen
 Compass|See how many records and alternatives billy has found.|compass_screen
 Neighbourhood links|See the route into parley.|parley_door_host

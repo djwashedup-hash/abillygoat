@@ -67,8 +67,14 @@ logo-glass.js
 logo-glass.webp
 logos/billy-app-icon.png
 logos/parley-app-icon.png
+logos/parley-head.png
 models.js
 officials.js
+parley-bridge.js
+parley-ground.js
+parley-hall.js
+parley-in.css
+parley-in.js
 parley.css
 parley.js
 plates.js

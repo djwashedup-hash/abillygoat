@@ -67,7 +67,7 @@ function brandBody(){
 }
 function lookupPage(){
  const body=brandBody()
- show('03   /   Brand search',buildingDetail(0),'Look up a name to see the company behind it.',
+ show('02   /   Brand search',buildingDetail(0),'Look up a name to see the company behind it.',
  `<div class="eyebrow lc">billy · Public records</div><h1>Who owns what?</h1>${searchForm(body)}
  <div class="tags"><button class="under" id="clearBrand">Clear search</button><a href="#receipt">Check a receipt</a><a href="#apps">Get billy</a></div>`)
 }
@@ -107,7 +107,7 @@ function ownerPage(){
 }
 function brandPage(k,r=REAL.rows[k]){
  if(!r){
-  show('03   /   Ownership tower',buildingDetail(0),'Look up a name to see the company behind it.',
+  show('02   /   Ownership tower',buildingDetail(0),'Look up a name to see the company behind it.',
   `<div class="eyebrow lc">billy · Public records</div><h1>Search again</h1><p>billy reads each record when you open it, so a reloaded page has no search to show.</p>${searchForm()}${action('lookup','Back to the search','secondary')}`)
   return
  }
@@ -115,7 +115,7 @@ function brandPage(k,r=REAL.rows[k]){
  if(!rec||rec.state==='idle')realRecord(r.company_id)
  const st=REAL.rec[r.company_id].state
  if(st==='loading'||st==='failed'||st==='none'){
-  show('03   /   Ownership tower',buildingDetail(0),'Open a floor to read the record.',
+  show('02   /   Ownership tower',buildingDetail(0),'Open a floor to read the record.',
   `<div class="eyebrow lc">billy · Public records</div><h1>${esc(r.label)}</h1>
   ${st==='loading'?'<p role="status">Reading the record…</p>':st==='failed'?`<p role="status">billy’s records could not load just now.</p>${realRetry('recRetry')}`:'<p role="status"><b>No ownership record</b> for this name.</p>'}
   ${r.ballot?action('union','Back to the ballot','secondary'):''}${action('lookup',r.ballot?'Look up a brand':'Find another brand','secondary')}`)
@@ -124,7 +124,7 @@ function brandPage(k,r=REAL.rows[k]){
  const {chain}=REAL.rec[r.company_id]
  if(BT.rec!==r.company_id)Object.assign(BT,{tab:0,pick:-1})
  BT.rec=r.company_id;BT.ballot=!!r.ballot
- show('03   /   Ownership tower','','',
+ show('02   /   Ownership tower','','',
  `<div class="eyebrow lc">billy · Public record</div>${liveLogoOk(chain[0].logo_url)&&!r.brand?`<img class="livelogo" src="${esc(chain[0].logo_url)}" alt="" referrerpolicy="no-referrer">`:''}<h1>${esc(r.label)}</h1>${realTodayLine()}
  ${r.brand?`<p><b>${esc(r.label)}</b> is a brand of <b>${esc(chain[0].name)}</b>${realEnd(chain[0].name)} ${realSrc(r.src,r.when)}</p>`:''}
  <div id="tower">${towerHtml(r.company_id,BT.ballot)}</div>

@@ -67,7 +67,7 @@ function searchForm(body=''){
 }
 const normalizeName=t=>t.toLowerCase().replace(/[’']/g,'').trim()
 function receiptPage(){
- show('03   /   Receipt',receipt(true),'Photograph a receipt, or type a brand.',
+ show('02   /   Receipt',receipt(true),'Photograph a receipt, or type a brand.',
  `<div class="eyebrow lc">billy · Receipt</div><h1>What’s on your receipt?</h1>
  <p>Photograph your own receipt and look up a name from it. Your photo stays here.</p>
  <label for="picture">Take or choose a photo</label><input type="file" id="picture" accept="image/*" capture="environment">
@@ -94,7 +94,7 @@ const priceCard=r=>`<article class="price" data-price="${r.id}"><details><summar
  ${r.name?`<button class="row" data-budget="${r.id}"><span class="grow">Choose this · ${r.name}</span>C${money(Math.round(countedCost(r)))}<span></span></button>`:''}</article>`
 const grantCard=r=>`<article class="price" data-grant="${r.id}"><details><summary><h3>${r.title}</h3> <span class="cost"><b>up to ${priceText(r,r.up,r.up)}</b>${r.cur==='USD'?` <span>(up to ${cadRange(r,r.up,r.up)}, our math)</span>`:''}</span></summary><p>${r.what}</p>${sources(r)}</details></article>`
 function poolPage(){
- show('02   /   Shared budget',parleyPlaces(),'A check on the garden shows when you choose a raised garden bed. Select a place to explore it.',
+ show('03   /   Shared budget',parleyPlaces(),'A check on the garden shows when you choose a raised garden bed. Select a place to explore it.',
  `<div class="eyebrow lc">parley · Real prices</div><h1>What could we afford together?</h1>
  <p>Everyone who joins contributes the same amount for a year. Try different numbers. No money is collected: parley never holds or touches your money.</p>${moneyPool()}
  ${['Residents','Share joining (%)','Canadian dollars each month'].map((t,i)=>`<label>${t} <output id="v${i}"></output><input type="range" data-pool="${i}" aria-label="${t}" min="${[100,0,0][i]}" max="${[10000,100,100][i]}" step="${i?1:100}" value="${notebook.pool[i]}"></label>`).join('')}
@@ -143,7 +143,7 @@ const TWENTY=[
 const LANES=['pooled money only','pooled money, plus grants']
 function twentyPage(){
  const [year,lane]=notebook.twenty
- show('02   /   Twenty years','','One made-up neighbourhood, today to year 20.',
+ show('03   /   Twenty years','','One made-up neighbourhood, today to year 20.',
  `<div class="eyebrow lc">parley · Made-up example</div><h1>What could a pool build in twenty years?</h1>
  <p>Say you and your neighbours each put in a little money every month. This picture shows one made-up neighbourhood, from today to twenty years on, and what could go up along the way.</p>
  <p>parley is the app where neighbours take stock and decide together. The money stays with your group: parley never holds or touches it.</p>
@@ -165,7 +165,9 @@ function updateTwenty(){
  $('twentyText').innerHTML=`<span class="exlabel">Made-up example · not a budget</span><h2>${when}</h2><p>${grants?`<b>${LANES[lane][0].toUpperCase()+LANES[lane].slice(1)}.</b> `:''}${text}</p>`
 }
 const STORES={billy:[['App Store','https://apps.apple.com/app/id6766128365'],['Google Play','https://play.google.com/store/apps/details?id=com.abilli.app']],parley:[['App Store','https://apps.apple.com/us/app/parley-by-billy/id6808828003']]}
-const storeRow=(...apps)=>`<div class="stores">${apps.map(a=>`<div><img src="logos/${a}-app-icon.png" width="36" height="36" alt=""><b>Get ${a}</b>${STORES[a].map(([n,u])=>`<a href="${u}" target="_blank" rel="noopener" aria-label="Get ${a}: ${n}">${n} ↗︎</a>`).join('')}</div>`).join('')}</div>`
+const DISCORD='https://discord.gg/wbSURfHUk6'
+const storeRow=(...apps)=>`<div class="stores">${apps.map(a=>`<div><img src="logos/${a==='parley'?'parley-head':'billy-app-icon'}.png" width="44" height="44" alt=""><b>Get ${a}</b>${STORES[a].map(([n,u])=>`<a href="${u}" target="_blank" rel="noopener" aria-label="Get ${a}: ${n}">${n} ↗︎</a>`).join('')}</div>`).join('')}</div>`
+const appTop=(app,title,line)=>`<div class="app-top${app==='parley'?' parley-heading':''}"><div class="eyebrow lc">${app}</div><h1>${title}</h1><p>${line}</p>${storeRow(app).replace('</div></div>',`<a class="discord" href="${DISCORD}" target="_blank" rel="noopener" aria-label="Join us on Discord">Discord ↗︎</a></div></div>`)}</div>`
 const appLinks=`<h2 class="appname"><img src="logos/billy-app-icon.png" width="40" height="40" alt="">billy</h2><p class="sub">Collective intelligence and collective action</p><div class="tags"><a href="https://apps.apple.com/app/id6766128365" target="_blank" rel="noopener">App Store ↗︎</a><a href="https://play.google.com/store/apps/details?id=com.abilli.app" target="_blank" rel="noopener">Google Play ↗︎</a></div><h2 class="appname"><img src="logos/parley-app-icon.png" width="40" height="40" alt="">parley</h2><p class="sub">Collective agency</p><a href="https://apps.apple.com/us/app/parley-by-billy/id6808828003" target="_blank" rel="noopener">App Store ↗︎</a>`
 function updatesPage(){
  show('05   /   Following',buildingDetail(1),'Your selections stay in this tab.',
@@ -215,9 +217,8 @@ function decorate(){
  $('nav').classList.remove('open')
  $('plate').classList.toggle('show-selection',screen==='site'||screen==='place')
  const title=panel.querySelector('h1')?.textContent||$('crumb').textContent
- if(screen==='billy'&&!$('panel').querySelector('.stores')){const h=$('panel').querySelector('h1');(h?.nextElementSibling?.tagName==='P'?h.nextElementSibling:h)?.insertAdjacentHTML('afterend',storeRow('billy'))}
  $('follow').innerHTML=['updates','apps','city','union','account','brand','owner'].includes(screen)?'':followButton(route,title)
- panel.insertAdjacentHTML('beforeend',wheelThread(WHEEL_SCREENS[screen==='parley'?'parley-'+PW.stop:screen]))
+ if(screen!=='parley')panel.insertAdjacentHTML('beforeend',wheelThread(WHEEL_SCREENS[screen]))
 }
 function setupField(){
  $('menu').onclick=()=>{$('menu').setAttribute('aria-expanded',$('nav').classList.toggle('open'))}

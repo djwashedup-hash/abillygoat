@@ -5,7 +5,7 @@ const TABLE=[
  ['Kitchen scale','Where does my money go?','numbers',-1,512,420],
  ['Newspaper','What is on public record?','',3,196,262],
  ['Phone','Who do I call?','campaign',-1,206,96],
- ['Wealth Wheel','Who does this well?','wheel-0',-1,662,104]
+ ['Wealth Wheel','Who does this well?','wheel-0',-1,554,96]
 ]
 const TABLE_SLICE=[0,0,0,6,1]
 function tableWindow(w,h,lit){
@@ -50,7 +50,7 @@ function tableArt(){
  const paperSheet=(k)=>rect(0,0,66,78,white)+rect(6,62,54,10,ink)+rect(6,34,24,22,k?jade:blue)+loop(6,j=>line([34,56-j*4.4],[60,56-j*4.4],ink,1.2))+loop(6,j=>line([6,28-j*4.4],[60,28-j*4.4],ink,1.2))
  const news=flat(14,46,rect(5,-5,66,78,'#d8d2bb')+`<g class="nw">${paperSheet(1)}</g>`+paperSheet(0))
  const phone=wall(60,370,rect(96,-178,66,96,'#b9a1dd')+circle(129,-124,24,white)+loop(9,k=>circle(129+17*Math.sin(.6+k*.6),-124+17*Math.cos(.6+k*.6),3,ink))+`<g class="ph">${rect(88,-172,82,17,ink)+rect(84,-172,20,28,ink)+rect(154,-172,20,28,ink)}</g>`+`<path d="M108 -82q-8 22 6 26t4 24" fill="none" stroke="${ink}" stroke-width="2.4"/>`,true)
- const points={1:[282,362],3:[446,366],4:[232,300]}
+ const points={1:[282,362],3:[446,366],4:[232,300],5:[192,150],6:[566,150]}
  const marks=TABLE.map(([label,,,,x,y],i)=>`<g class="pick" data-table="${i}">${points[i]?line([x,y],points[i],ink,1.4):''}<circle cx="${x}" cy="${y}" r="30" fill="transparent"/>${tag(x,y,i+1,white)}</g>`).join('')
  return `<g transform="translate(-32 14) scale(.9)" class="table">
   <g class="room">${interiors.base('#e0b45f')}</g>

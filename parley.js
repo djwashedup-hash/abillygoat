@@ -1,6 +1,6 @@
-const PW_ORDER=[1,0,2,3,4,5,6]
+const PW_ORDER=[0,1,2,3,4,5,6]
 const pwAt=i=>PW_ORDER.indexOf(i)
-const PW={stop:1,shown:-1,raf:0}
+const PW={stop:0,shown:-1,raf:0}
 const PW_NAMES=['Neighbourhood','Wealth Wheel','Villages','Town hall','Common ground','Treasury','Bluesky']
 const PW_WHERE=[
  'In the app · Neighbourhoods tab',
@@ -39,14 +39,6 @@ function pwPin(a,b){
  return `<ellipse cx="${x+3}" cy="${y}" rx="19" ry="7" fill="#12372e26"/>`+
   lift(`<path d="${drop}" fill="#ee906d" stroke="${ink}" stroke-width="1.8"/><path d="${drop}" fill="url(#stippling)" opacity=".25"/>`+circle(x,y-43,9,paper))
 }
-function pwCommon(a,b){
- const [x,y]=PWG(a,b)
- const ring=(dx,c)=>`<ellipse cx="${x+dx}" cy="${y}" rx="44" ry="17" fill="${c}" stroke="${ink}" stroke-width="1.6"/>`
- const at=(px,py,c)=>`<g transform="translate(${x+px} ${y+py})">${pwPawn(c)}</g>`
- return ring(-24,'#bfe6d6')+ring(24,'#ddd2ee')+
-  `<path d="M${x} ${y-14.2}A44 17 0 0 1 ${x} ${y+14.2}A44 17 0 0 1 ${x} ${y-14.2}z" fill="#f4ce64" stroke="${ink}" stroke-width="1.6"/>`+
-  lift(at(-52,-2,'#60bea0')+at(-35,7,'#60bea0')+at(52,-2,'#b7a5d5')+at(36,7,'#b7a5d5'))
-}
 function pwWheel(a0,b0,r=34,z=7){
  const [x,y]=PWG(a0,b0),rx=r*Math.SQRT2,ry=rx*.39
  const slice=(_,i)=>{
@@ -64,7 +56,7 @@ function pwBoard(a0,b0){
  const [x,y]=PWG(a0,b0)
  const cloud=(cx,cy,r)=>`<ellipse cx="${cx}" cy="${cy}" rx="${r}" ry="${r*.45}" fill="${paper}" stroke="${ink}" stroke-width="1.1"/>`
  return wall(x+4,y+1.56,rect(6,-22,4,22,'#b98b5a')+rect(54,-22,4,22,'#b98b5a'),true)+
-  lift(slab(x,y-20,4,64,58,'#8fc4ef')+wall(x+4,y-18.44,cloud(19,-42,10)+cloud(45,-36,8)+rect(0,-19,64,19,paper)+textAt(32,-5.5,'BLUESKY',10.5,'middle',ink,'Archivo'),true))
+  lift(slab(x,y-20,4,64,58,'#8fc4ef')+wall(x+4,y-18.44,cloud(9,-40,7)+cloud(56,-32,7)+rect(0,-19,64,19,paper)+textAt(32,-5.5,'BLUESKY',10.5,'middle',ink,'Archivo')+pwMini(13.4,-79),true))
 }
 function parleyScene(sel){
  const pts=pwTrail(),d='M'+pts.map(P).join('L'),at=(a,b)=>PWG(a,b)
@@ -73,8 +65,8 @@ function parleyScene(sel){
  const village=pwHouse(14,128,'#f3dfbd','#ee906d')+pwFlag(44,118,'#f4ce64')+pwHouse(26,88,'#f3dfbd','#ee906d')+pwHouse(58,112,'#f3dfbd','#ee906d')
  const village2=pwHouse(252,128,'#e3e9f0','#739cea',26,22,17,11)+pwFlag(230,98,'#739cea')+pwHouse(240,104,'#e3e9f0','#739cea',26,22,17,11)
  const trees=(...list)=>list.map(([a,b,s])=>tree(...at(a,b),s)).join('')
- const things=[[3,hall],[5,vault],[2,village],[0,pwPin(28,34)],[-1,trees([168,174,.9])],[6,pwBoard(250,200)],[-1,trees([152,100,.8],[84,8,.8])],[1,pwWheel(128,38)],[2,village2],[4,pwCommon(202,64)]]
- const tags=[[70,172,88,230,'NEIGHBOURHOOD'],[100,420,165,341,'WEALTH WHEEL',1],[190,128,203,224,'VILLAGES'],[352,86,327,158,'TOWN HALL'],[236,432,266,361,'COMMON GROUND',1],[452,128,432,214,'TREASURY'],[566,180,526,218,'BLUESKY']]
+ const things=[[3,hall],[5,vault],[2,village],[0,pwPin(28,34)],[-1,trees([168,174,.9])],[6,pwBoard(250,200)],[-1,trees([152,100,.8],[84,8,.8])],[1,pwWheel(128,38)],[2,village2],[4,pwCommon()]]
+ const tags=[[70,172,88,230,'NEIGHBOURHOOD'],[100,420,165,341,'WEALTH WHEEL',1],[190,128,203,224,'VILLAGES'],[352,86,327,158,'TOWN HALL'],[236,432,283,352,'COMMON GROUND',1],[452,128,432,214,'TREASURY'],[566,180,526,218,'BLUESKY']]
  const [wx,wy]=pts[sel+1]
  return `<g class="pw-ground">${slab(30,300,280,280,8,'#cfe1a6')}${trail}</g>`+
   things.map(([i,body])=>i<0?`<g>${body}</g>`:`<g class="pw-stop pw-o${i===sel?' picked':''}" data-stop="${i}"><g class="pw-obj">${body}</g></g>`).join('')+
@@ -173,13 +165,12 @@ function pwStop(i){
    <p>The Social tab is where neighbours talk in public. It runs on Bluesky, so every post is a Bluesky post.</p>
    <p>Read your neighbourhood’s posts, your villages’ public feeds, or everyone’s on parley. Reading needs no account.</p>
    <p>To write, sign in to parley and connect your Bluesky account. You sign in on Bluesky’s own page. parley never sees your password. Before you post, parley shows the tags it adds.</p>
-   <p class="pw-record pw-line">No posts are shown on this page.</p>`
+   <p class="pw-record pw-line">The posts in the picture are made-up examples. No real person’s posts are shown on this page.</p>`
  ][i]()
 }
-const pwStops=i=>`<div class="pw-stops" role="group" aria-label="Stops on the walk">${PW_ORDER.map((k,n)=>`<button type="button" id="pw-stop-${k}" data-stop="${k}" aria-pressed="${k===i}"><span>${num(n+1)}</span> ${PW_NAMES[k]}</button>`).join('')}</div>${storeRow('parley')}`
+const pwStops=i=>`<div class="pw-stops" role="group" aria-label="Stops on the walk">${PW_ORDER.map((k,n)=>`<button type="button" id="pw-stop-${k}" data-stop="${k}" aria-pressed="${k===i}"><span>${num(n+1)}</span> ${PW_NAMES[k]}</button>`).join('')}</div>`
 const pwPager=k=>{const i=pwAt(k),last=PW_NAMES.length-1;return `<div class="pw-pager"><button type="button" id="pw-prev" data-pw-step="-1" ${i?'':'disabled'} aria-label="Previous">← <span class="wide">Previous</span></button><span>${i+1} of ${last+1}</span>${i<last?`<button type="button" id="pw-next" data-pw-step="1">Next: ${PW_NAMES[PW_ORDER[i+1]]} →</button>`:`<a id="pw-next" href="#apps">Get the apps →</a>`}</div>`}
-const pwHeading=()=>`<div class="parley-heading"><div class="eyebrow lc">parley · Collective agency</div><h1>Your neighbourhood</h1>
-  <p>parley is the app where neighbours take stock and decide together.</p></div>`
+const pwHeading=()=>appTop('parley','Your neighbourhood','Collective Agency')
 function pwPanel(){
  const i=PW.stop
  return `${pwHeading()}${pwStops(i)}
@@ -208,8 +199,17 @@ function parleyPage(){
  else if(location.hash==='#parley'&&PW.stop)history.replaceState(null,'','#parley-'+PW.stop)
  const from=art.querySelector('svg.pw')&&PW.shown>=0?PW.shown:PW.stop
  const held=panel.contains(document.activeElement)?document.activeElement.id:''
- show('02   /   parley',parleyScene(from),'Choose a stop on the path or by name.',pwPanel(),'pw')
+ if(!art.querySelector('svg.pw'))PWI.map=false
+ if($('pwIn')&&from===PW.stop&&pwInside()){
+  panel.innerHTML=pwPanel()+wheelThread(WHEEL_SCREENS['parley-'+PW.stop])
+  if(PW.stop===6&&!PWI.writing)pwRedo(art.contains(document.activeElement)?document.activeElement.id:'')
+  pwShowStop()
+  if(held)$(held)?.focus({preventScroll:true})
+  return
+ }
+ show('03   /   parley',parleyScene(from),'Choose a stop on the path or by name.',pwPanel()+wheelThread(WHEEL_SCREENS['parley-'+PW.stop]),'pw')
  PW.shown=PW.stop
+ pwEnter(from)
  pwMove(from,PW.stop)
  pwShowStop()
  if(held)$(held)?.focus({preventScroll:true})
@@ -217,7 +217,10 @@ function parleyPage(){
 function pwShowStop(){const s=panel.querySelector('.pw-stops'),b=$('pw-stop-'+PW.stop);if(s&&b)s.scrollLeft=b.offsetLeft-s.offsetLeft-20}
 function pwGo(i,focusId){
  i=Math.max(0,Math.min(PW_NAMES.length-1,i))
- if(i===PW.stop&&location.hash==='#parley-'+i)return
+ const again=PWI.map&&i===PW.stop
+ if(i===PW.stop&&location.hash==='#parley-'+i&&!again)return
+ PWI.map=PWI.writing=false
+ PWI.again=again
  history.replaceState(null,'','#parley-'+i)
  render(false)
  $('spoken').textContent=`Stop ${pwAt(i)+1} of ${PW_NAMES.length}: ${PW_NAMES[i]}.`

@@ -49,7 +49,7 @@ function wheelPage(){
  wheelPlacesLoad()
  if(!account.signedIn()||MYW.state!=='found'||MYW.who!==account.id())mywLoad();else mywReasons()
  if(REAL.month.state==='idle')realMonth()
- show('02   /   parley',wheel(),'Drag a slice to grade it, or press and hold the middle to join the Union.',
+ show('03   /   parley',wheel(),'Drag a slice to grade it, or press and hold the middle to join the Union.',
  `${pwHeading()}${pwStops(1)}
  <section class="pw-detail" id="pw-detail" aria-label="Stop ${pwAt(1)+1} of ${PW_NAMES.length}">
  <p class="pw-where">Real places</p><h2 id="pw-title" tabindex="-1">${forms[sector][1]}</h2>
@@ -78,6 +78,7 @@ function stepOn(){
  try{sessionStorage.setItem(STORE+'-trail',JSON.stringify(trail))}catch{}
 }
 function render(focus=true,from=null){
+ if(location.hash==='#parley'&&screen!=='place')PW.stop=0
  if(location.hash==='#parley-1'||location.hash==='#parley'&&PW.stop===1)history.replaceState(history.state,'','#wheel-'+sector)
  const moved=goneTo(location.hash.slice(1))
  if(moved)history.replaceState(history.state,'','#'+moved)
@@ -134,6 +135,7 @@ function render(focus=true,from=null){
 function clearAll(){
  notebook=startBook();lookup=featureQuery=""
  sector=0;tried=Array(8).fill(null)
+ pwForget()
 }
 const accountLabel=()=>{$('acct').textContent=account.signedIn()?'Your billy account':'Sign in'}
 function chooseSlice(i){
@@ -300,6 +302,7 @@ function setMotion(value){
  $('motion').textContent=motion?'Motion on':'Motion off'
  $('motion').setAttribute('aria-pressed',motion)
  $('motion').disabled=reduced.matches
+ if($('cg-card'))cgRun()
 }
 $('motion').onclick=()=>setMotion(!motion)
 reduced.onchange=()=>setMotion(!reduced.matches)

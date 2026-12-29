@@ -116,8 +116,8 @@ function billyHome(){
  const at=location.hash.slice(7),id=realId(at)?at:BT.id
  BT.table=!realId(at)
  if(id!==BT.id)Object.assign(BT,{id,tab:0,pick:-1})
- show('03   /   billy','','',
- `<div class="eyebrow lc">billy</div><p class="sub tagline">Collective intelligence and collective action</p><h1>Follow your money</h1>
+ show('02   /   billy','','',
+ `${appTop('billy','Follow your money','Collective intelligence and collective action')}
  ${searchForm()}
  <div id="bt-top">${billyTop()}</div>
  <div id="bt-companies" role="group" aria-label="Companies on record">${towerCompanies()}</div>

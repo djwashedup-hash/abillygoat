@@ -13,7 +13,7 @@ const loop=(n,f)=>Array.from({length:n},(_,i)=>f(i)).join('')
 const ink='#143730',paper='#faf7e8'
 function materials(){
  $('grid').innerHTML=loop(4,i=>{
-  const x=i%2?558:42,y=i<2?28:512
+  const x=i%2?558:42,y=i<2?28:498
   return line([x-8,y],[x+8,y],ink,1,.56)+line([x,y-8],[x,y+8],ink,1,.56)
  })
  $('materials').innerHTML=`
