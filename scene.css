@@ -42,3 +42,5 @@
 #flowNames span{white-space:normal;text-align:right;max-width:64vw;line-height:1.1}
 }
 @media(prefers-reduced-motion:reduce){.lscene{min-height:120vh}.lparts{height:500vh;min-height:0}}
+
+.s-needs .lsay p a{display:inline;min-height:0;padding:4px 0}
