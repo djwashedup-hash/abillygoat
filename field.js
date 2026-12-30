@@ -222,6 +222,12 @@ function decorate(){
 }
 function setupField(){
  $('menu').onclick=()=>{$('menu').setAttribute('aria-expanded',$('nav').classList.toggle('open'))}
+ $('getApps').innerHTML=storeRow('billy','parley')
+ const getShow=on=>{$('get').classList.toggle('open',on);$('getBtn').setAttribute('aria-expanded',on)}
+ $('getBtn').onclick=()=>getShow(!$('get').classList.contains('open'))
+ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&$('get').classList.contains('open')){getShow(false);$('getBtn').focus()}})
+ document.addEventListener('click',e=>{if(!e.target.closest('#getBtn'))getShow(false)})
+ $('get').addEventListener('focusout',e=>{if(e.relatedTarget&&!$('get').contains(e.relatedTarget))getShow(false)})
  const shut=()=>{$('nav').classList.remove('open');$('menu').setAttribute('aria-expanded','false')}
  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&$('nav').classList.contains('open')){shut();$('menu').focus()}})
  document.addEventListener('click',e=>{if($('nav').classList.contains('open')&&!e.target.closest('header')){e.preventDefault();e.stopPropagation();shut()}},true)

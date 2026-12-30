@@ -2,6 +2,10 @@
 #menu{display:none}
 nav{gap:clamp(14px,2vw,36px)}
 nav button{font-weight:600}
+#get{position:relative}#getBtn{white-space:nowrap}#getBtn span{display:inline-block;transition:transform .18s}#get.open #getBtn span{transform:rotate(180deg)}
+#getApps{display:none;position:absolute;right:0;top:calc(100% + 8px);z-index:20;padding:12px 18px;background:var(--paper);border:1.5px solid var(--ink)}#get.open #getApps{display:block}
+#getApps .stores{margin:0}#getApps .stores div{flex-wrap:nowrap}#getApps .stores div+div{border-top:1px solid var(--line)}#nav #getApps a{white-space:nowrap;min-height:48px;padding:0;border:0;color:var(--blue);text-decoration:underline;text-underline-offset:4px}
+@media(prefers-reduced-motion:reduce){#getBtn span{transition:none}}
 #follow{margin-left:auto;text-transform:none}
 #follow:empty{display:none}
 #motion{margin-left:auto;padding:0}
@@ -54,9 +58,11 @@ output{font-family:Mono,monospace;float:right}
 @media(max-width:1160px){
  .mast{flex-wrap:wrap;gap:12px;padding-block:6px}
  #menu{display:block;margin-left:auto;min-width:60px;text-align:center;border-left:1px solid var(--line)}
- #nav{display:none;width:100%;order:4}
+ 
+ header{position:relative;z-index:10}#nav{display:none;position:absolute;left:0;right:0;top:100%;width:auto;padding:0 4.5vw 14px;background:var(--paper);border-bottom:1.5px solid var(--ink)}
  #nav.open{display:grid;grid-template-columns:1fr 1fr;gap:0 14px}
  #nav a,#nav button{border-bottom:1px solid var(--line);min-height:48px}
+ #get{grid-column:1/-1;order:-1}#getBtn{display:none}#getApps{display:block;position:static;padding:6px 0;border:0;border-bottom:1.5px solid var(--ink)}
  .key{gap:7px;font-size:.96rem}
  .keys{column-gap:8px}
 }
@@ -105,6 +111,7 @@ output{font-family:Mono,monospace;float:right}
  footer .tags{gap:0 15px}
 }
 @media(max-width:370px){
+ #getApps .stores div{gap:0 9px}#getApps .stores img{width:34px;height:34px}#getApps .stores b{min-width:66px}#nav #getApps a{font-size:.88rem}
  .mast{gap:3px}.brand svg{width:20px}#menu,#chip{padding:0 5px}#menu{font-size:.92rem}#chip{font-size:.85rem}#acct{font-size:.8rem;letter-spacing:-.03em}
  .wrap{width:94%}
  #art svg.wheel text{font-size:25px}
